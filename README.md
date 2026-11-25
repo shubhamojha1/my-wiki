@@ -28,7 +28,9 @@ my-wiki/
 |   |-- sources/           # Standalone summaries of source documents
 |   |-- entities/          # People, papers, tools, systems, projects
 |   |-- concepts/          # Ideas, patterns, mechanisms, frameworks
-|   `-- queries/           # Saved synthesized answers
+|   |-- queries/           # Saved synthesized answers
+|   `-- problems/          # Solved LeetCode/interview problems + index table
+|-- .claude/skills/        # Agent skills (e.g. ingest-url)
 `-- .obsidian/             # Obsidian vault configuration
 ```
 
