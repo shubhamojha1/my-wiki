@@ -1,3 +1,7 @@
+## [2026-11-25] lint | Fix unresolved wikilinks, index gaps, Redlock contradiction
+
+Rewrote ~3,050 wikilinks from `[[Title]]` to `[[file-stem|Title]]` so Obsidian resolves them (files are kebab-case; Obsidian matches filenames, not `title:`). About 208 links still point to pages that don't exist yet (e.g. Write-Ahead Logging, LSM Tree, etcd, Liskov Substitution Principle). Fixed index.md structure (duplicate Entities heading, malformed Observability heading) and added 19 pages that were missing from it, which leaves 0 orphan pages. Flagged the AlgoMaster idempotency advice to use Redlock as conflicting with the Kleppmann distributed-locking source, and corrected the Idempotency concept page. Updated the AGENTS.md link rule to require the `[[stem|Title]]` form. Removed the stray rsc_section.txt scrape and the Obsidian Welcome.md note, and renamed Agents.md to AGENTS.md.
+
 ## [2026-08-09] schema | Add problems tracking
 
 Added `wiki/problems/` to the schema for logging solved LeetCode/interview problems: per-problem pages (`type: problem`, difficulty + pattern frontmatter, optimal-approach + complexity + gotcha body) plus `wiki/problems/index.md` as a single scannable table. Updated AGENTS.md with the new directory, frontmatter type, and a "Log a problem" operation. Linked from wiki/index.md. No problems logged yet — structure only.
