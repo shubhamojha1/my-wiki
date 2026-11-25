@@ -143,6 +143,18 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[harness-engineering-lecture-10-only-full-pipeline-run-counts|Lecture 10. Only a Full Pipeline Run Counts as Real Verification]] — Learn Harness Engineering: component boundary defects, architectural boundary enforcement, review feedback promotion, Electron 0/5->5/5 case study (2026)
 - [[harness-engineering-lecture-11-making-runtime-observable|Lecture 11. Making the Agent's Runtime Observable]] — Learn Harness Engineering: layered observability, task traces, sprint contracts, evaluator rubrics, Anthropic DAW case study (2026)
 - [[harness-engineering-lecture-12-leave-a-clean-handoff|Lecture 12. Leave a Clean Handoff at the End of Every Session]] — Learn Harness Engineering: five-condition clean state, cleanup loops, quality documents, harness simplification, 12-week longitudinal case study (2026)
+- [[algomaster-abstraction|Abstraction]] — AlgoMaster: hiding implementation details behind a simple interface (OOP)
+- [[algomaster-encapsulation|Encapsulation]] — AlgoMaster: bundling state with behavior and restricting direct access (OOP)
+- [[algomaster-inheritance|Inheritance]] — AlgoMaster: IS-A relationships and code reuse via subclasses (OOP)
+- [[algomaster-polymorphism|Polymorphism]] — AlgoMaster: one interface, many implementations; overloading vs overriding (OOP)
+- [[algomaster-api-gateway|API Gateway]] — AlgoMaster: single entry point acting as reverse proxy for cross-cutting concerns
+- [[algomaster-cdc|Change Data Capture (CDC)]] — AlgoMaster: capturing inserts/updates/deletes and streaming them downstream
+- [[algomaster-checksums|Checksums]] — AlgoMaster: detecting data corruption with derived check values
+- [[algomaster-dns|DNS]] — AlgoMaster: how domain names are resolved to IP addresses
+- [[algomaster-ip-address|IP Address]] — AlgoMaster: IPv4/IPv6 addressing, subnetting and CIDR, public vs private, routing
+- [[algomaster-sharding|AlgoMaster: Sharding]] — AlgoMaster: partitioning data across database nodes
+- [[redis-cluster-architecture|Redis Cluster: Architecture, Replication, Sharding and Failover]] — Sajal Jain (2019): hash slots, replicas, failover
+- [[redis-data-replication|Redis: Data Replication Explained]] — Paula Dallabetta: Redis primary-replica replication
 
 ## Entities
 
@@ -192,10 +204,8 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[SWE-bench]] — Benchmark for coding agents on real GitHub-issue tasks
 - [[Cursor]] — AI-assisted code editor; `.cursorrules` instructions, weak state management across IDE sessions
 - [[AutoGPT]] — Cautionary example of missing state management causing context accumulation and loops
-
-## Entities
-
 - [[Debezium]] — Open-source CDC platform for streaming database changes to Kafka
+
 
 ## Concepts
 
@@ -204,13 +214,23 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[graph-convolution|Graph Convolution]] — Convolution on graphs (spectral/spatial)
 - [[graph-attention|Graph Attention]] — Attention mechanism on graphs
 
-## ## ## ## Observability
+## Observability
 
 - [[distributed-tracing|Distributed Tracing]] — End-to-end request tracking across microservices via trace IDs and spans
 
 ## Disaster Recovery
 
 - [[disaster-recovery|Disaster Recovery]] — Restoring IT infrastructure after disaster events, 5-step planning, 3-2-1 rule
+- [[failover|Failover]] — Switching from a failed primary to a standby to keep the service running
+- [[single-point-of-failure|Single Point of Failure (SPOF)]] — A component whose failure takes down the whole system
+
+## Concurrency Concepts
+
+- [[processes-vs-threads|Processes vs Threads]] — Isolation vs shared memory, cost of context switches
+- [[thread-lifecycle|Thread Lifecycle]] — States a thread moves through from creation to termination
+- [[race-conditions|Race Conditions]] — Bugs caused by timing-dependent interleaving of threads
+- [[critical-sections|Critical Sections]] — Code touching shared mutable state that only one thread may run at a time
+- [[thread-safety|Thread Safety]] — Code that stays correct under concurrent access
 
 ## Microservices Patterns
 
