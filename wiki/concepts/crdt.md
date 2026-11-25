@@ -46,4 +46,4 @@ Must use appropriate data type matching application semantics.
 
 ## Use in Production
 
-CRDTs power [[Active-Active Geo Distribution]] in Redis Cloud and Redis Software, enabling multi-region write-anywhere deployments with automatic conflict resolution.
+CRDTs power [[active-active-geo-distribution|Active-Active Geo Distribution]] in Redis Cloud and Redis Software, enabling multi-region write-anywhere deployments with automatic conflict resolution.

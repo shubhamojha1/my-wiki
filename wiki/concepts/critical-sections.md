@@ -9,7 +9,7 @@ sources: [algomaster-introduction-to-concurrency, algomaster-race-conditions-and
 
 # Critical Sections
 
-A **critical section** is a region of code that accesses shared mutable state and must not be executed by more than one thread simultaneously. Failing to protect a critical section leads to [[Race Conditions]] and data corruption.
+A **critical section** is a region of code that accesses shared mutable state and must not be executed by more than one thread simultaneously. Failing to protect a critical section leads to [[race-conditions|Race Conditions]] and data corruption.
 
 ## Three Requirements (Dijkstra)
 
@@ -59,8 +59,8 @@ shared_counter += 1  # NOT atomic: read, add, write
 
 ## Related Concepts
 
-- [[Race Conditions]] — the problem critical sections prevent
-- [[Thread Safety]] — the property achieved by protecting critical sections
+- [[race-conditions|Race Conditions]] — the problem critical sections prevent
+- [[thread-safety|Thread Safety]] — the property achieved by protecting critical sections
 - [[Latch]] — a lightweight mutual exclusion primitive in databases
-- [[Distributed Lock]] — critical sections spanning multiple processes/machines
-- [[Atomic Operations]] — lock-free alternative for simple operations
+- [[distributed-lock|Distributed Lock]] — critical sections spanning multiple processes/machines
+- [[atomic-operations|Atomic Operations]] — lock-free alternative for simple operations

@@ -9,7 +9,7 @@ sources: [mixu-distributed-systems-book]
 
 # Bloom Language
 
-**Bloom** is a Ruby-embedded DSL for distributed programming built on the principles of the [[CALM Theorem]]. It enables developers to write distributed programs that automatically converge without coordination, while statically flagging the parts that do require it.
+**Bloom** is a Ruby-embedded DSL for distributed programming built on the principles of the [[calm-theorem|CALM Theorem]]. It enables developers to write distributed programs that automatically converge without coordination, while statically flagging the parts that do require it.
 
 ## Core Design Principles
 
@@ -33,12 +33,12 @@ Bloom is grounded in **Dedalus**, a temporal extension of Datalog that models di
 
 Bloom is primarily a research language demonstrating that:
 - Coordination in distributed systems can be **principled** rather than ad-hoc
-- [[CALM Theorem]] is actionable, not just theoretical
+- [[calm-theorem|CALM Theorem]] is actionable, not just theoretical
 - Many distributed programs have large monotonic cores that need no coordination
 
 ## Related Concepts
 
-- [[CALM Theorem]] — the theoretical foundation
+- [[calm-theorem|CALM Theorem]] — the theoretical foundation
 - [[CRDT]] — the data structures that make monotonic merges possible
-- [[Eventual Consistency]] — the consistency guarantee for monotonic programs
+- [[eventual-consistency|Eventual Consistency]] — the consistency guarantee for monotonic programs
 - [[Consensus]] — required only at Bloom's "points of order"

@@ -34,6 +34,6 @@ SeqScan(A)
 ## Related
 
 - [[Query Optimization]] — Creating good plans
-- [[Iterator Model]] — Plan execution
-- [[Sequential Scan]] — Leaf operator
-- [[Index Scan]] — Leaf operator
+- [[iterator-model|Iterator Model]] — Plan execution
+- [[sequential-scan|Sequential Scan]] — Leaf operator
+- [[index-scan|Index Scan]] — Leaf operator

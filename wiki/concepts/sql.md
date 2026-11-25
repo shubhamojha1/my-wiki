@@ -50,7 +50,7 @@ SELECT COUNT(*), AVG(price) FROM products;
 | Data Model | Relational (tables, rows, columns, foreign keys) | Key-value, document, column-family, graph |
 | Schema | Fixed, defined upfront, enforced | Flexible, schema-less |
 | Scalability | Vertical (scale-up) | Horizontal (scale-out) |
-| Transactions | Full [[ACID Transactions\|ACID]] | BASE (eventual consistency) |
+| Transactions | Full [[acid-transactions\|ACID]] | BASE (eventual consistency) |
 | Performance | Optimized for complex queries, joins | High-throughput at scale |
 
 ### When to Choose SQL
@@ -63,8 +63,8 @@ SELECT COUNT(*), AVG(price) FROM products;
 
 ## Related
 
-- [[Relational Model]]
-- [[Relational Algebra]]
+- [[relational-model|Relational Model]]
+- [[relational-algebra|Relational Algebra]]
 - [[Query Optimization]]
 - [[NoSQL]]
-- [[ACID Transactions]]
+- [[acid-transactions|ACID Transactions]]

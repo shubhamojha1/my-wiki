@@ -36,6 +36,6 @@ created: 2026-04-23
 
 ## Related
 
-- [[Hash Table]] — General category
-- [[Linear Hashing]] — Alternative dynamic scheme
-- [[Chained Hashing]] — Simpler dynamic scheme
+- [[hash-table|Hash Table]] — General category
+- [[linear-hashing|Linear Hashing]] — Alternative dynamic scheme
+- [[chained-hashing|Chained Hashing]] — Simpler dynamic scheme

@@ -8,7 +8,7 @@ sources: [algomaster-rate-limiting-algorithms.md]
 
 # Sliding Window Counter
 
-A hybrid rate limiting algorithm that combines [[Fixed Window Counter]] efficiency with [[Sliding Window Log]] accuracy.
+A hybrid rate limiting algorithm that combines [[fixed-window-counter|Fixed Window Counter]] efficiency with [[sliding-window-log|Sliding Window Log]] accuracy.
 
 ## How It Works
 
@@ -38,10 +38,10 @@ Window: 1 minute, Limit: 100 requests
 | Complexity | Moderate |
 
 ## Pros
-- More accurate than [[Fixed Window Counter]]
-- More memory-efficient than [[Sliding Window Log]]
+- More accurate than [[fixed-window-counter|Fixed Window Counter]]
+- More memory-efficient than [[sliding-window-log|Sliding Window Log]]
 - Smooths out boundary issues between windows
 
 ## Cons
 - Slightly more complex to implement
-- Approximation, not exact like [[Sliding Window Log]]
+- Approximation, not exact like [[sliding-window-log|Sliding Window Log]]

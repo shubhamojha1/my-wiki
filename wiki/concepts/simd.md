@@ -42,5 +42,5 @@ Modern compilers (GCC, LLVM/Polly) increasingly auto-vectorize code, but manual 
 ## Related
 
 - [[SIMT]] — Looser extension of SIMD used by GPUs
-- [[GPU Computing]] — Broader context
-- [[CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture
+- [[gpu-computing|GPU Computing]] — Broader context
+- [[cs179_2026_lec02|CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture

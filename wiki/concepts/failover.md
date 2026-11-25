@@ -69,8 +69,8 @@ Faster failover = lower RTO; synchronous replication = lower RPO.
 ## Related Concepts
 
 - [[Redundancy]] — providing the backup component
-- [[Fault Tolerance]] — broader resilience strategy
+- [[fault-tolerance|Fault Tolerance]] — broader resilience strategy
 - [[High Availability]] — the goal failover supports
-- [[Single Point of Failure]] — what failover eliminates
+- [[single-point-of-failure|Single Point of Failure]] — what failover eliminates
 - [[Heartbeat]] — the health detection mechanism
-- [[RPO RTO]] — the metrics failover is measured against
+- [[rpo-rto|RPO RTO]] — the metrics failover is measured against

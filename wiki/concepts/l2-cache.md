@@ -192,7 +192,7 @@ For inference with large batch sizes:
 
 ## Related
 
-- [[Memory Bandwidth]] — Related performance metric
-- [[Tensor Cores]] — What L2 cache feeds
-- [[RTX 4090]] — GPU with largest consumer L2
-- [[GPU Deep Learning Guide]] — Source analysis
+- [[memory-bandwidth|Memory Bandwidth]] — Related performance metric
+- [[tensor-cores|Tensor Cores]] — What L2 cache feeds
+- [[rtx-4090|RTX 4090]] — GPU with largest consumer L2
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Source analysis

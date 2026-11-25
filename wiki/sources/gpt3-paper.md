@@ -54,6 +54,6 @@ GPT-3 achieved competitive or state-of-the-art results on many benchmarks in the
 ## Related
 
 - [[GPT-3]] — The model this paper describes
-- [[Few-Shot Learning]] — The paradigm introduced
-- [[In-Context Learning]] — How the model learns from prompts
+- [[few-shot-learning|Few-Shot Learning]] — The paradigm introduced
+- [[wiki/concepts/in-context-learning|In-Context Learning]] — How the model learns from prompts
 - [[Scaling Laws]] — The relationship between model size and performance

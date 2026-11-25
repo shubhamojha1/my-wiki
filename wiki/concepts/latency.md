@@ -49,8 +49,8 @@ This makes tail latency reduction critical in high-scale systems.
 
 ## Related Concepts
 
-- [[Latency vs Throughput]] — the fundamental performance trade-off
-- [[Consistency Model]] — consistency choices affect latency
-- [[CAP Theorem]] — availability/consistency affect achievable latency
+- [[latency-throughput|Latency vs Throughput]] — the fundamental performance trade-off
+- [[consistency-model|Consistency Model]] — consistency choices affect latency
+- [[cap-theorem|CAP Theorem]] — availability/consistency affect achievable latency
 - [[CDN]] — reduces latency by serving from geographically close nodes
 - [[Caching]] — primary tool for reducing read latency

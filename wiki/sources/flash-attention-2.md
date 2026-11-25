@@ -94,7 +94,7 @@ For auto-regressive models:
 
 ## Related
 
-- [[FlashAttention-2]] — The improved algorithm
-- [[FlashAttention]] — Original algorithm
+- [[wiki/concepts/flash-attention-2|FlashAttention-2]] — The improved algorithm
+- [[wiki/concepts/flash-attention|FlashAttention]] — Original algorithm
 - [[Split-Q]] — Warp partitioning scheme
 - [[Parallelism]] — Sequence-length parallelization

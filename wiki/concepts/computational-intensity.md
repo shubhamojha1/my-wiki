@@ -286,8 +286,8 @@ ncu --metrics sm__throughput.avg.pct_of_peak_sustained, \
 
 ## Related
 
-- [[Memory Bandwidth]] — The bottleneck for low intensity
-- [[Tensor Cores]] — Compute unit for high intensity
-- [[Memory Coalescing]] — Optimizing memory access
-- [[Shared Memory]] — Enables data reuse
-- [[GPU Deep Learning Guide]] — Intensity in neural networks
+- [[memory-bandwidth|Memory Bandwidth]] — The bottleneck for low intensity
+- [[tensor-cores|Tensor Cores]] — Compute unit for high intensity
+- [[memory-coalescing|Memory Coalescing]] — Optimizing memory access
+- [[shared-memory|Shared Memory]] — Enables data reuse
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Intensity in neural networks

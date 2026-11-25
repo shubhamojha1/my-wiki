@@ -71,4 +71,4 @@ Used by [[Memcached]].
 
 ## Related Pages
 
-- [[Caching]], [[Write-Through Cache]], [[Write-Behind Cache]], [[Refresh-Ahead Cache]], [[Read-Through Cache]], [[Application Caching]], [[Memcached]]
+- [[Caching]], [[write-through-cache|Write-Through Cache]], [[write-behind-cache|Write-Behind Cache]], [[refresh-ahead-cache|Refresh-Ahead Cache]], [[read-through-cache|Read-Through Cache]], [[application-caching|Application Caching]], [[Memcached]]

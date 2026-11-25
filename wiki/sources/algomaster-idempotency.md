@@ -21,7 +21,7 @@ An operation is idempotent if re-applying it has no additional side effects.
 - **GET**: Naturally idempotent (read-only)
 - **PUT**: Idempotent (replaces resource with same state)
 - **DELETE**: Idempotent (resource deleted once; subsequent deletes are no-ops)
-- **POST**: Not naturally idempotent (creates new resource each time) — requires explicit handling via [[Idempotency Key]]
+- **POST**: Not naturally idempotent (creates new resource each time) — requires explicit handling via [[idempotency-key|Idempotency Key]]
 
 ### Strategies to Implement Idempotency
 
@@ -48,6 +48,6 @@ An operation is idempotent if re-applying it has no additional side effects.
 ### Best Practices
 - Design for idempotency from the start
 - Use locks (Redis Redlock) or optimistic concurrency control for concurrent safety
-- Implement retry with [[Exponential Backoff]]
+- Implement retry with [[exponential-backoff|Exponential Backoff]]
 - Document which API operations are idempotent
 - Test thoroughly with edge cases and failure scenarios

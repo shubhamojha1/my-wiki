@@ -112,4 +112,4 @@ The conservative combination shown above was historically common but is generall
 
 ## Related Pages
 
-- [[HTTP Caching]], [[Vary Header]], [[Conditional Request]], [[ETag]], [[Browser Caching]], [[Proxy Cache]], [[CDN]], [[Web Caching]]
+- [[http-caching|HTTP Caching]], [[vary-header|Vary Header]], [[conditional-request|Conditional Request]], [[ETag]], [[browser-caching|Browser Caching]], [[proxy-cache|Proxy Cache]], [[CDN]], [[web-caching|Web Caching]]

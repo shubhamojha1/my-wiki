@@ -8,11 +8,11 @@ sources: ["event-driven-architecture-intro"]
 
 # Event-Driven Microservices
 
-A combination of [[Microservices]] and [[Event-Driven Architecture]] where services communicate asynchronously through events rather than synchronous HTTP calls. Services react autonomously to events, promoting loose coupling, scalability, and extensibility.
+A combination of [[Microservices]] and [[event-driven-architecture|Event-Driven Architecture]] where services communicate asynchronously through events rather than synchronous HTTP calls. Services react autonomously to events, promoting loose coupling, scalability, and extensibility.
 
 ## Characteristics
 
-- **Event-Driven Communication** — Services emit and consume events through a message broker (e.g., [[Apache Kafka]])
+- **Event-Driven Communication** — Services emit and consume events through a message broker (e.g., [[apache-kafka|Apache Kafka]])
 - **Autonomous Services** — Each service reacts to events independently without waiting for responses
 - **Choreographed Workflows** — Services coordinate through event propagation rather than a central orchestrator
 - **Decoupled Lifecycles** — Services can be deployed, scaled, and modified independently
@@ -33,13 +33,13 @@ A combination of [[Microservices]] and [[Event-Driven Architecture]] where servi
 
 ## Communication
 
-Services typically deploy containers or lightweight VMs and communicate via lightweight protocols (HTTP, messaging queues, [[Event-Driven Architecture|event streams]]). The event broker (Kafka) ensures reliable delivery, ordering within partitions, and persistence.
+Services typically deploy containers or lightweight VMs and communicate via lightweight protocols (HTTP, messaging queues, [[event-driven-architecture|event streams]]). The event broker (Kafka) ensures reliable delivery, ordering within partitions, and persistence.
 
 ## Related
 
 - [[Microservices]] — The service decomposition paradigm
-- [[Event-Driven Architecture]] — The architectural pattern powering the communication
-- [[Apache Kafka]] — Most common event broker for microservices
+- [[event-driven-architecture|Event-Driven Architecture]] — The architectural pattern powering the communication
+- [[apache-kafka|Apache Kafka]] — Most common event broker for microservices
 - [[Event Sourcing]] — State management pattern for event-driven services
 - [[CQRS]] — Query model optimization alongside event-driven writes
-- [[Pub/Sub Messaging]] — The messaging model enabling event distribution
+- [[pub-sub-messaging|Pub/Sub Messaging]] — The messaging model enabling event distribution

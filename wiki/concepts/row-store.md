@@ -13,7 +13,7 @@ A **row store** (or **n-ary storage**) stores all attributes of a tuple contiguo
 
 - Each row's attributes are stored together
 - Pages contain multiple complete rows
-- Row stored sequentially in [[Heap File]] or [[Slotted Page]]
+- Row stored sequentially in [[heap-file|Heap File]] or [[slotted-page|Slotted Page]]
 
 ## Characteristics
 
@@ -38,7 +38,7 @@ A **row store** (or **n-ary storage**) stores all attributes of a tuple contiguo
 
 ## Related
 
-- [[Column Store]] — Alternative storage model
+- [[column-store|Column Store]] — Alternative storage model
 - [[Tuple]] — Unit of storage in row store
 - [[OLTP]] — Workload suited for row stores
-- [[Slotted Page]] — Page organization
+- [[slotted-page|Slotted Page]] — Page organization

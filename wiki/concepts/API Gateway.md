@@ -55,7 +55,7 @@ An **API Gateway** is a server that acts as the single entry point for all clien
 
 ## Rate Limiting Placement
 
-For a [[Distributed Rate Limiter]], the gateway is a strong placement because it rejects excess traffic before requests consume application-server capacity. It also avoids the extra per-request hop that a dedicated rate-limiter service would add after the request reaches an application server.
+For a [[distributed-rate-limiter|Distributed Rate Limiter]], the gateway is a strong placement because it rejects excess traffic before requests consume application-server capacity. It also avoids the extra per-request hop that a dedicated rate-limiter service would add after the request reaches an application server.
 
 The trade-off is context. Gateway rate limiting can use request-visible data such as:
 
@@ -80,9 +80,9 @@ Rules that depend on deeper application state, such as premium tier or account s
 ## Related Concepts
 
 - [[Rate Limiting]] — enforces request quotas
-- [[Load Balancing]] — distributes traffic across instances
+- [[load-balancing|Load Balancing]] — distributes traffic across instances
 - [[Reverse Proxy]] — shares many responsibilities with an API gateway
 - [[SSL Termination]] — often handled at the gateway
 - [[Microservices]] — API gateways are essential in microservice architectures
-- [[Service Discovery]] — gateway needs to locate services dynamically
-- [[Circuit Breaker Pattern]] — protects backends from overload
+- [[service-discovery|Service Discovery]] — gateway needs to locate services dynamically
+- [[circuit-breaker-pattern|Circuit Breaker Pattern]] — protects backends from overload

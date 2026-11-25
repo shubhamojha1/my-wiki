@@ -41,4 +41,4 @@ All this happens in milliseconds.
 ## Related Concepts
 
 - [[IP Address]] — What DNS resolves domain names to
-- [[OSI Layer 7: Application]] — DNS operates at the application layer
+- [[OSI Layer 7 Application|OSI Layer 7: Application]] — DNS operates at the application layer

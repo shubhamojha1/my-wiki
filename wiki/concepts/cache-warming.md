@@ -16,7 +16,7 @@ A cold cache (empty or recently flushed) causes:
 - High miss rate for early requests
 - Increased latency for users who hit the cache just after startup
 - Database load spikes as requests cascade through uncached data
-- Potential [[Cache Stampede]] if many requests hit simultaneously
+- Potential [[cache-stampede|Cache Stampede]] if many requests hit simultaneously
 
 ## Warming Strategies
 
@@ -79,4 +79,4 @@ Best for: applications with strong data locality (if one product is requested, r
 
 ## Related Pages
 
-- [[Caching]], [[Cache Stampede]], [[Cache Invalidation]], [[Cache-Aside]], [[Read-Through Cache]]
+- [[Caching]], [[cache-stampede|Cache Stampede]], [[cache-invalidation|Cache Invalidation]], [[Cache-Aside]], [[read-through-cache|Read-Through Cache]]

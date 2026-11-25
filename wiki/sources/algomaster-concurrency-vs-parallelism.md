@@ -50,6 +50,6 @@ Three chefs, each juggling multiple dishes, all working in parallel. Modern web 
 
 ## Related Concepts
 
-- [[Introduction to Concurrency]]
-- [[Processes vs Threads]]
-- [[Thread Safety]]
+- [[algomaster-introduction-to-concurrency|Introduction to Concurrency]]
+- [[processes-vs-threads|Processes vs Threads]]
+- [[thread-safety|Thread Safety]]

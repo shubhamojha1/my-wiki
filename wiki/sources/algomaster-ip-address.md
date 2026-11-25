@@ -62,7 +62,7 @@ Retrieved from Wayback Machine (Dec 2025). The article adds:
 ## Related Concepts
 
 - [[IP Address]] — Overview concept
-- [[OSI Layer 3: Network]] — Layer using IP addresses
+- [[OSI Layer 3 Network|OSI Layer 3: Network]] — Layer using IP addresses
 - [[CIDR Notation]] — Classless subnet notation
 - [[NAT]] — Network Address Translation
 - [[Subnet Mask]] — Network/host division

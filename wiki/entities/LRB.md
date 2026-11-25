@@ -35,4 +35,4 @@ LRB approximates the Belady (MIN) algorithm — which evicts the object accessed
 | Byte miss | Baseline | Similar |
 | Training | Offline | Online |
 
-See: [[HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]
+See: [[halp-youtube-cdn|HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]

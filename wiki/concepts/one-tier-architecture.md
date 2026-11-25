@@ -33,7 +33,7 @@ Best suited for small, standalone, offline applications.
 
 ## See Also
 
-- [[Two-Tier Architecture]]
-- [[Three-Tier Architecture]]
-- [[N-Tier Architecture]]
-- [[Client-Server Architecture]]
+- [[two-tier-architecture|Two-Tier Architecture]]
+- [[three-tier-architecture|Three-Tier Architecture]]
+- [[ntier-architecture|N-Tier Architecture]]
+- [[client-server-architecture|Client-Server Architecture]]

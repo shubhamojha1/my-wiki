@@ -67,8 +67,8 @@ Choose carefully before launch.
 
 ## Related Concepts
 
-- [[Database Sharding]] — general sharding concepts
-- [[Hash-Based Sharding]] — applies hash function to the shard key
-- [[Range-Based Sharding]] — uses key range boundaries
-- [[Consistent Hashing]] — uses shard key on a hash ring
-- [[Cross-Shard Query]] — required when queries don't include the shard key
+- [[database-sharding|Database Sharding]] — general sharding concepts
+- [[hash-based-sharding|Hash-Based Sharding]] — applies hash function to the shard key
+- [[range-based-sharding|Range-Based Sharding]] — uses key range boundaries
+- [[consistent-hashing|Consistent Hashing]] — uses shard key on a hash ring
+- [[cross-shard-query|Cross-Shard Query]] — required when queries don't include the shard key

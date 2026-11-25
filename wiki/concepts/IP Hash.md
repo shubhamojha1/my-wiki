@@ -49,6 +49,6 @@ class IPHash:
 
 ## Related Concepts
 
-- [[Load Balancing Algorithms]] — Parent concept
+- [[algomaster-load-balancing-algorithms|Load Balancing Algorithms]] — Parent concept
 - [[Sticky Session]] — Session persistence pattern
 - [[Round Robin]] — Stateless alternative

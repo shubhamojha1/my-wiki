@@ -37,6 +37,6 @@ created: 2026-04-23
 
 ## Related
 
-- [[Nested Loop Join]] — Simpler
-- [[Sort-Merge Join]] — Alternative
+- [[nested-loop-join|Nested Loop Join]] — Simpler
+- [[sort-merge-join|Sort-Merge Join]] — Alternative
 - [[Grace Hash Join]] — Partitioned version

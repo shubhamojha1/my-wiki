@@ -119,4 +119,4 @@ public class EmailService {
 
 ## Related Concepts
 
-[[Single Responsibility Principle]], [[Open/Closed Principle]], [[Liskov Substitution Principle]], [[Interface Segregation Principle]], [[Dependency Inversion Principle]]
+[[Single Responsibility Principle]], [[Open/Closed Principle]], [[Liskov Substitution Principle]], [[interface-segregation|Interface Segregation Principle]], [[dependency-inversion|Dependency Inversion Principle]]

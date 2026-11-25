@@ -54,5 +54,5 @@ x = x + FFN(LayerNorm(x))         # after feed-forward network
 ## Related Concepts
 
 - [[Transformer]] — uses skip connections in every block
-- [[Activation Function]] — skip connections work with any activation
-- [[Multi-Head Attention]] — wrapped with a skip connection
+- [[activation-function|Activation Function]] — skip connections work with any activation
+- [[multi-head-attention|Multi-Head Attention]] — wrapped with a skip connection

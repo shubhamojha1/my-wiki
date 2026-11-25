@@ -56,7 +56,7 @@ Bitmaps are sparse (mostly 0s for high-cardinality). Run-length encoding (RLE) v
 
 ## Related Concepts
 
-- [[Database Index]] — general index concepts
-- [[B+Tree]] — preferred for high-cardinality or OLTP workloads
-- [[Full-Text Index]] — uses bitmaps internally for posting lists
+- [[database-index|Database Index]] — general index concepts
+- [[b-tree|B+Tree]] — preferred for high-cardinality or OLTP workloads
+- [[full-text-index|Full-Text Index]] — uses bitmaps internally for posting lists
 - [[Columnar Storage]] — natural home for bitmap indexes

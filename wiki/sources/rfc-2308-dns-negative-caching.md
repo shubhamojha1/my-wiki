@@ -65,4 +65,4 @@ The SOA MINIMUM field was historically overloaded with three meanings. This RFC 
 
 ## Related Pages
 
-- [[DNS Negative Caching]], [[DNS]], [[DNSSEC]]
+- [[dns-negative-caching|DNS Negative Caching]], [[DNS]], [[DNSSEC]]

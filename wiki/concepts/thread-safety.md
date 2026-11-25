@@ -78,7 +78,7 @@ class Account:
 
 ## Related
 
-- [[Race Conditions]] — Incorrect behavior without thread safety
-- [[Critical Sections]] — Code requiring protection
-- [[Processes vs Threads]] — Where sharing occurs
-- [[Introduction to Concurrency]]
+- [[race-conditions|Race Conditions]] — Incorrect behavior without thread safety
+- [[critical-sections|Critical Sections]] — Code requiring protection
+- [[processes-vs-threads|Processes vs Threads]] — Where sharing occurs
+- [[algomaster-introduction-to-concurrency|Introduction to Concurrency]]

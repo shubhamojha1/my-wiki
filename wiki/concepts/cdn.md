@@ -81,7 +81,7 @@ With well-configured caching headers and CDN settings, poorly optimized server c
 
 ## AWS CloudFront
 
-[[Amazon CloudFront]] is AWS's global CDN service:
+[[amazon-cloudfront|Amazon CloudFront]] is AWS's global CDN service:
 - Edge locations worldwide for low-latency delivery
 - Caches static assets (videos, images, HTML, JS, CSS)
 - Configurable for dynamic content (fetches from origin)
@@ -99,4 +99,4 @@ With well-configured caching headers and CDN settings, poorly optimized server c
 
 ## Related Concepts
 
-[[Caching]], [[Cache Invalidation]], [[Read-Through Cache]], [[Load Balancing]], [[Amazon CloudFront]], [[HTTP Caching]], [[Proxy Cache]], [[Browser Caching]]
+[[Caching]], [[cache-invalidation|Cache Invalidation]], [[read-through-cache|Read-Through Cache]], [[load-balancing|Load Balancing]], [[amazon-cloudfront|Amazon CloudFront]], [[http-caching|HTTP Caching]], [[proxy-cache|Proxy Cache]], [[browser-caching|Browser Caching]]

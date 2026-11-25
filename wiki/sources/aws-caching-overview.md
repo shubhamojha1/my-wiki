@@ -60,11 +60,11 @@ Comprehensive overview of caching concepts, AWS caching services, use cases, and
 
 ## Key AWS Caching Services
 
-- [[Amazon ElastiCache]] — managed Redis & Memcached
-- [[Amazon CloudFront]] — global CDN
-- [[Amazon Route 53]] — DNS resolution
+- [[amazon-elasticache|Amazon ElastiCache]] — managed Redis & Memcached
+- [[amazon-cloudfront|Amazon CloudFront]] — global CDN
+- [[amazon-route-53|Amazon Route 53]] — DNS resolution
 - Amazon API Gateway — API response caching
 
 ## Related Pages
 
-- [[Caching]], [[CDN]], [[DNS Caching]], [[In-Memory Cache]], [[Memcached]], [[Redis]]
+- [[Caching]], [[CDN]], [[DNS Caching]], [[in-memory-cache|In-Memory Cache]], [[Memcached]], [[Redis]]

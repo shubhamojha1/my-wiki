@@ -59,4 +59,4 @@ In-memory caching excels when:
 
 ## Related Concepts
 
-[[Caching]], [[LRU]], [[Memcached]], [[Redis]], [[Cache Eviction Policy]]
+[[Caching]], [[LRU]], [[Memcached]], [[Redis]], [[cache-eviction|Cache Eviction Policy]]

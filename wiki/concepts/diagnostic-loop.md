@@ -14,7 +14,7 @@ The lecture recommends treating each failure as a signal. If the same model keep
 
 ## Related
 
-- [[Harness Engineering]]
-- [[Harness-Induced Failure]]
-- [[Agent State Management]]
-- [[Definition of Done]]
+- [[harness-engineering|Harness Engineering]]
+- [[harness-induced-failure|Harness-Induced Failure]]
+- [[agent-state-management|Agent State Management]]
+- [[definition-of-done|Definition of Done]]

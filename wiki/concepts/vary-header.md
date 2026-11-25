@@ -89,4 +89,4 @@ Public caches (CDNs, proxies) serve multiple users with different preferences. V
 
 ## Related Pages
 
-- [[Cache-Control]], [[HTTP Caching]], [[Conditional Request]], [[ETag]], [[Browser Caching]], [[CDN]], [[Proxy Cache]]
+- [[Cache-Control]], [[http-caching|HTTP Caching]], [[conditional-request|Conditional Request]], [[ETag]], [[browser-caching|Browser Caching]], [[CDN]], [[proxy-cache|Proxy Cache]]

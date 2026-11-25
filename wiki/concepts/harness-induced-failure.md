@@ -12,13 +12,13 @@ Harness-induced failure is when a model has enough capability to solve a task, b
 
 Lecture 01 uses controlled experiments to make this concrete: the same model can fail in a bare prompt-only setup and succeed when the harness adds planning, generation, evaluation, verification, and state persistence.
 
-[[Lecture 09. Preventing Agents from Declaring Victory Too Early|Lecture 09]] revisits this exact experiment — same model (Opus 4.5), same 2D retro game editor task — and supplies concrete figures: a single bare-run agent took 20 minutes and $9 with core features not working; three agents (planner + generator + evaluator, see [[Worker/Checker Separation]]) took 6 hours and $200 with core features working. The harnessed run cost roughly 22x more and took 18x longer, and was the only one that actually worked.
+[[harness-engineering-lecture-09-preventing-premature-victory-declarations|Lecture 09]] revisits this exact experiment — same model (Opus 4.5), same 2D retro game editor task — and supplies concrete figures: a single bare-run agent took 20 minutes and $9 with core features not working; three agents (planner + generator + evaluator, see [[worker-checker-separation|Worker/Checker Separation]]) took 6 hours and $200 with core features working. The harnessed run cost roughly 22x more and took 18x longer, and was the only one that actually worked.
 
 ## Related
 
-- [[Harness Engineering]]
+- [[harness-engineering|Harness Engineering]]
 - [[Anthropic]]
 - [[Codex]]
-- [[Verification Gap]]
-- [[Diagnostic Loop]]
-- [[Worker/Checker Separation]]
+- [[verification-gap|Verification Gap]]
+- [[diagnostic-loop|Diagnostic Loop]]
+- [[worker-checker-separation|Worker/Checker Separation]]

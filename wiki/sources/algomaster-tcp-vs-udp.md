@@ -74,8 +74,8 @@ Many large-scale systems use a **hybrid approach**: TCP for auth/API calls, UDP 
 
 ## Related Concepts
 
-- [[OSI Layer 4: Transport]] — Layer using TCP/UDP
-- [[HTTP/3]] — Uses QUIC (UDP)
+- [[OSI Layer 4 Transport|OSI Layer 4: Transport]] — Layer using TCP/UDP
+- [[HTTP 3|HTTP/3]] — Uses QUIC (UDP)
 - [[TCP]] — Detailed concept
 - [[UDP]] — Detailed concept
 

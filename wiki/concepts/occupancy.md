@@ -365,7 +365,7 @@ __shared__ float bigTile[65536];  // 256 KB > 228 KB limit!
 
 ## Related
 
-- [[Warp Scheduler]] — Hardware that uses occupancy
+- [[warp-scheduler|Warp Scheduler]] — Hardware that uses occupancy
 - [[ILP]] — Can compensate for lower occupancy
-- [[Register Spilling]] — Destroyer of performance
-- [[Shared Memory]] — Affects occupancy limits
+- [[register-spilling|Register Spilling]] — Destroyer of performance
+- [[shared-memory|Shared Memory]] — Affects occupancy limits

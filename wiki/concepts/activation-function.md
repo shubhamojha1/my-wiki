@@ -67,5 +67,5 @@ An **activation function** introduces non-linearity into a neural network. Witho
 
 - [[Transformer]] — uses GELU and SwiGLU
 - [[Self-Attention]] — uses Softmax for attention weights
-- [[Skip Connection]] — helps with gradient flow independent of activation choice
-- [[Multi-Head Attention]] — Softmax inside each attention head
+- [[skip-connection|Skip Connection]] — helps with gradient flow independent of activation choice
+- [[multi-head-attention|Multi-Head Attention]] — Softmax inside each attention head

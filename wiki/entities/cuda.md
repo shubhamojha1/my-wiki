@@ -12,7 +12,7 @@ Compute Unified Device Architecture. NVIDIA's parallel computing platform and AP
 
 ## Overview
 
-CUDA provides a C/C++ extension for writing GPU code, abstracting away hardware details while exposing GPU parallelism. It is the primary tool used in [[CS 179: Introduction to GPU Programming - Lecture 1|CS 179]] at Caltech.
+CUDA provides a C/C++ extension for writing GPU code, abstracting away hardware details while exposing GPU parallelism. It is the primary tool used in [[cs179_2026_lec01|CS 179]] at Caltech.
 
 ## Key Concepts
 
@@ -50,6 +50,6 @@ void addKernel(float *A, float *B, float *C) {
 
 ## Related
 
-- [[GPU Computing]] — The broader paradigm
-- [[Kernel (GPU)]] — Functions executed on the GPU
-- [[CS 179: Introduction to GPU Programming - Lecture 1]] — Source course
+- [[gpu-computing|GPU Computing]] — The broader paradigm
+- [[kernel-gpu|Kernel (GPU)]] — Functions executed on the GPU
+- [[cs179_2026_lec01|CS 179: Introduction to GPU Programming - Lecture 1]] — Source course

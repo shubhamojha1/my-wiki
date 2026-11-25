@@ -17,15 +17,15 @@ EDA is a software design pattern where systems detect, process, manage, and reac
 ### Core Components
 
 - **Event Producers**: Generate events representing activity or state changes
-- **Event Broker**: Captures, stores, filters, augments, and distributes events (e.g., [[Apache Kafka]])
+- **Event Broker**: Captures, stores, filters, augments, and distributes events (e.g., [[apache-kafka|Apache Kafka]])
 - **Event Consumers**: Interested components that react to events asynchronously
 
 ### Key Patterns
 
 - [[Event Sourcing]] — Captures all state changes as an immutable event sequence
 - [[CQRS]] — Separates read and update operations for improved performance and scalability
-- [[Pub/Sub Messaging]] — Asynchronous publish-subscribe communication model
-- [[Event-Driven Microservices]] — Microservices communicating via events for loose coupling
+- [[pub-sub-messaging|Pub/Sub Messaging]] — Asynchronous publish-subscribe communication model
+- [[event-driven-microservices|Event-Driven Microservices]] — Microservices communicating via events for loose coupling
 
 ### Related Paradigms
 
@@ -52,8 +52,8 @@ E-commerce order processing, IoT data collection, user registration/auth, notifi
 
 ## Technology Stack
 
-- **[[Apache Kafka]]** — Distributed event streaming platform acting as the event broker
-- **[[Apache Flink]]** — Stream processing framework for event-time processing and stateful computations
+- **[[apache-kafka|Apache Kafka]]** — Distributed event streaming platform acting as the event broker
+- **[[apache-flink|Apache Flink]]** — Stream processing framework for event-time processing and stateful computations
 - **[[Confluent]]** — Managed platform extending Kafka and Flink with schema registry, monitoring, connectors, and security
 
 ## Source

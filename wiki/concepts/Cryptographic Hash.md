@@ -57,5 +57,5 @@ SHA-256 is **fast** — that's a weakness for passwords (GPU can try 10⁹ guess
 - [[SHA-256]] — current standard for general cryptographic hashing
 - [[MD5]] — broken; avoid for security purposes
 - [[HMAC]] — keyed variant for message authentication
-- [[Merkle Tree]] — data structure built from crypto hashes
+- [[merkle-tree|Merkle Tree]] — data structure built from crypto hashes
 - [[Checksums]] — non-cryptographic checksums for error detection (CRC, Adler)

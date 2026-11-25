@@ -18,14 +18,14 @@ Redis is an in-memory data structure store, used as database, cache and message 
 
 ## Redis Cluster
 
-[[Redis Cluster]] provides:
+[[redis-cluster|Redis Cluster]] provides:
 - Automatic data sharding across nodes
 - High availability via slave replication
 - Automatic failover when masters fail
 
 ## Rate Limiting Use
 
-Redis is a common backing store for a [[Distributed Rate Limiter]] because it provides fast shared state for counters and [[Token Bucket]] fields. A gateway can store a per-client bucket as a Redis hash containing `tokens` and `last_refill`, with `EXPIRE` used to clean up idle buckets.
+Redis is a common backing store for a [[distributed-rate-limiter|Distributed Rate Limiter]] because it provides fast shared state for counters and [[token-bucket|Token Bucket]] fields. A gateway can store a per-client bucket as a Redis hash containing `tokens` and `last_refill`, with `EXPIRE` used to clean up idle buckets.
 
 The important correctness point is atomicity. A naive flow that reads with `HMGET`, calculates locally, and writes with `MULTI/EXEC` can still race because the read occurs outside the transaction. Redis Lua scripts execute atomically and can wrap the entire read-calculate-update decision.
 
@@ -44,4 +44,4 @@ Adds monitoring and automatic failover
 Active-passive with hash-based sharding
 
 ### Active-Active Geo Distribution
-Multi-region deployment using [[Active-Active Geo Distribution]] — all nodes accept writes, CRDT-based conflict resolution, zero cross-region write latency. Available in Redis Cloud and Redis Software.
+Multi-region deployment using [[active-active-geo-distribution|Active-Active Geo Distribution]] — all nodes accept writes, CRDT-based conflict resolution, zero cross-region write latency. Available in Redis Cloud and Redis Software.

@@ -9,7 +9,7 @@ aliases: ["Multi-Tier Architecture"]
 
 # N-Tier Architecture
 
-An extension of the [[Three-Tier Architecture]] model that adds **specialized layers** for specific responsibilities such as caching, load balancing, authentication, analytics, or API gateways. Each layer focuses on one concern and communicates only with adjacent layers.
+An extension of the [[three-tier-architecture|Three-Tier Architecture]] model that adds **specialized layers** for specific responsibilities such as caching, load balancing, authentication, analytics, or API gateways. Each layer focuses on one concern and communicates only with adjacent layers.
 
 ## Common Layers
 
@@ -45,10 +45,10 @@ N-tier architecture is a natural precursor and complement to [[Microservices]] â
 
 ## See Also
 
-- [[One-Tier Architecture]]
-- [[Two-Tier Architecture]]
-- [[Three-Tier Architecture]]
-- [[Client-Server Architecture]]
-- [[Load Balancing]]
+- [[one-tier-architecture|One-Tier Architecture]]
+- [[two-tier-architecture|Two-Tier Architecture]]
+- [[three-tier-architecture|Three-Tier Architecture]]
+- [[client-server-architecture|Client-Server Architecture]]
+- [[load-balancing|Load Balancing]]
 - [[Caching]]
 - [[API Gateway]]

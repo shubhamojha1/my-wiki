@@ -47,8 +47,8 @@ With 3 masters:
 
 ## Rate Limiting Use
 
-[[Distributed Rate Limiter]] designs use Redis Cluster when one Redis instance cannot handle the write rate. Rate-limit checks are write-heavy because every request updates a counter or token bucket.
+[[distributed-rate-limiter|Distributed Rate Limiter]] designs use Redis Cluster when one Redis instance cannot handle the write rate. Rate-limit checks are write-heavy because every request updates a counter or token bucket.
 
 Redis Cluster maps keys into 16,384 hash slots and distributes those slots across masters. For rate limiting, the key must be derived from the enforcement identity, such as user ID, IP address, or API key, so all requests for the same client reach the same bucket. Splitting one client's bucket across shards breaks global enforcement.
 
-Cluster replication and failover reduce the need to enter a [[Rate Limiter Failure Mode]], but the application still needs a policy for Redis unavailability.
+Cluster replication and failover reduce the need to enter a [[rate-limiter-failure-mode|Rate Limiter Failure Mode]], but the application still needs a policy for Redis unavailability.

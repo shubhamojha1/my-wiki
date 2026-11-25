@@ -59,5 +59,5 @@ Empirically, different heads specialize in different linguistic patterns, increa
 
 - [[Self-Attention]] — the single-head building block
 - [[Transformer]] — the architecture that uses MHA
-- [[Flash Attention]] — memory-efficient algorithm for computing MHA
-- [[Positional Encoding]] — combined with input before MHA
+- [[wiki/concepts/flash-attention|Flash Attention]] — memory-efficient algorithm for computing MHA
+- [[positional-encoding|Positional Encoding]] — combined with input before MHA

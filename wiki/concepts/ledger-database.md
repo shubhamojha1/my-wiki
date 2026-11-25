@@ -62,6 +62,6 @@ Changing record 2 changes its hash, which invalidates record 3's hash, and so on
 ## Related Concepts
 
 - [[Event Sourcing]] — similar append-only pattern but for reconstructing state, not auditability
-- [[Merkle Tree]] — data structure used to anchor ledger digests
+- [[merkle-tree|Merkle Tree]] — data structure used to anchor ledger digests
 - [[Cryptographic Hash]] — the building block of tamper detection
 - [[Write-Ahead Logging]] — append-only log but not tamper-evident

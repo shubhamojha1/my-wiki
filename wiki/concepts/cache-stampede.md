@@ -84,7 +84,7 @@ cache.get(key, ttl=3600, refresh_ahead=True)
 ```
 
 ### 5. Request Coalescing (Edge Cache)
-A popular pattern for live/real-time content where multiple clients request the same uncached object simultaneously. The first request is forwarded to origin; subsequent requests are **queued at the edge** until the response arrives, then all are served from cache. See [[Edge Cache]] for Facebook's production implementation.
+A popular pattern for live/real-time content where multiple clients request the same uncached object simultaneously. The first request is forwarded to origin; subsequent requests are **queued at the edge** until the response arrives, then all are served from cache. See [[edge-cache|Edge Cache]] for Facebook's production implementation.
 
 ### 6. Global Cache Lock / Bulkhead
 Limit concurrent recomputations with a semaphore:
@@ -111,7 +111,7 @@ When Facebook launched Live for Mentions (2015), public figures with millions of
 3. **Request coalescing** at both edge and origin layers — queuing concurrent requests for the same uncached segment
 4. **Result:** live stream servers received only a tiny fraction of the potential thundering herd
 
-See [[Edge Cache]].
+See [[edge-cache|Edge Cache]].
 
 ## Detection
 
@@ -122,4 +122,4 @@ Key metrics to monitor for stampede risk:
 
 ## Related Pages
 
-- [[Caching]], [[Cache Invalidation]], [[Cache Warming]], [[Read-Through Cache]], [[Refresh-Ahead Cache]], [[Cache-Control]], [[Edge Cache]]
+- [[Caching]], [[cache-invalidation|Cache Invalidation]], [[cache-warming|Cache Warming]], [[read-through-cache|Read-Through Cache]], [[refresh-ahead-cache|Refresh-Ahead Cache]], [[Cache-Control]], [[edge-cache|Edge Cache]]

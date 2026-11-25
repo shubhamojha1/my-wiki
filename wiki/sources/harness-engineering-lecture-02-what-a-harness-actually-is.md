@@ -8,7 +8,7 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Lecture 02. What a Harness Actually Is
 
-Source: [[Learn Harness Engineering]] by [[Walking Labs]]. Follow-up to [[Lecture 01. Strong Models Don't Mean Reliable Execution]].
+Source: [[learn-harness-engineering|Learn Harness Engineering]] by [[walking-labs|Walking Labs]]. Follow-up to [[harness-engineering-lecture-01-strong-models-dont-mean-reliable-execution|Lecture 01. Strong Models Don't Mean Reliable Execution]].
 
 ## Thesis
 
@@ -39,7 +39,7 @@ A complete harness needs all five; missing any one produces an incomplete harnes
 
 - **Provide maps, not manuals**: `AGENTS.md` should be a directory (~100 lines), not an encyclopedia — push detail into a `docs/` folder.
 - **Constrain through rules, not micromanagement**: enforce invariants with executable rules rather than enumerating every instruction.
-- **Remove one component at a time**: ablate subsystems sequentially, holding the model fixed, to measure each one's marginal contribution — see [[Controlled Variable Exclusion Test]].
+- **Remove one component at a time**: ablate subsystems sequentially, holding the model fixed, to measure each one's marginal contribution — see [[controlled-variable-exclusion-test|Controlled Variable Exclusion Test]].
 
 ## Case Study: Staged Harness Rollout
 
@@ -52,7 +52,7 @@ A ~20,000-line TypeScript + React frontend project, same model throughout:
 | 3 | Explicit verification commands listed | 80% |
 | 4 | Progress-file templates introduced | 80-100% |
 
-The model never changed. The entire 20% → ~100% improvement came from harness changes — a second concrete data point (alongside lecture 01's Anthropic/OpenAI examples) for [[Capability Gap]].
+The model never changed. The entire 20% → ~100% improvement came from harness changes — a second concrete data point (alongside lecture 01's Anthropic/OpenAI examples) for [[capability-gap|Capability Gap]].
 
 ## Exercises
 
@@ -62,12 +62,12 @@ The model never changed. The entire 20% → ~100% improvement came from harness 
 
 ## Related Pages
 
-- [[Harness Engineering]]
-- [[Controlled Variable Exclusion Test]]
-- [[Capability Gap]]
+- [[harness-engineering|Harness Engineering]]
+- [[controlled-variable-exclusion-test|Controlled Variable Exclusion Test]]
+- [[capability-gap|Capability Gap]]
 - [[Codex]]
 - [[Cursor]]
 - [[AutoGPT]]
-- [[Learn Harness Engineering]]
-- [[Walking Labs]]
-- [[Lecture 01. Strong Models Don't Mean Reliable Execution]]
+- [[learn-harness-engineering|Learn Harness Engineering]]
+- [[walking-labs|Walking Labs]]
+- [[harness-engineering-lecture-01-strong-models-dont-mean-reliable-execution|Lecture 01. Strong Models Don't Mean Reliable Execution]]

@@ -47,7 +47,7 @@ P2P networks expected to integrate with AI/ML for distributed processing, connec
 
 ## Contrast
 
-Contrasts with [[Client-Server Architecture]] where a central server controls resource distribution.
+Contrasts with [[client-server-architecture|Client-Server Architecture]] where a central server controls resource distribution.
 
 ## Source
 

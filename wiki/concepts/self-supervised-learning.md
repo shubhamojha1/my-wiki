@@ -69,5 +69,5 @@ Self-supervised pretraining obeys power-law scaling: performance on downstream t
 - [[Transformer]] — the architecture most SSL pretraining uses
 - [[BERT]] — MLM-based language pretraining
 - [[GPT]] — CLM-based language pretraining
-- [[Vision Transformer (ViT)]] — vision model often pretrained with SSL
-- [[In-Context Learning]] — downstream capability enabled by SSL pretraining
+- [[vision-transformer|Vision Transformer (ViT)]] — vision model often pretrained with SSL
+- [[wiki/concepts/in-context-learning|In-Context Learning]] — downstream capability enabled by SSL pretraining

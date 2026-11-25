@@ -29,5 +29,5 @@ API keys are opaque — the server must look them up (typically in a database or
 ## Related Concepts
 
 - [[JWT]] — the alternative credential mechanism, used for user sessions rather than application identification
-- [[Authentication vs. Authorization]] — an API key is an authentication mechanism; it doesn't by itself determine authorization
+- [[authentication-vs-authorization|Authentication vs. Authorization]] — an API key is an authentication mechanism; it doesn't by itself determine authorization
 - [[Rate Limiting]] — API key is a common client-identification key for per-client rate limits

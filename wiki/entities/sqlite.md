@@ -18,7 +18,7 @@ created: 2026-04-23
 
 ## Architecture
 
-SQLite uses a [[Heap File]] organization where pages are stored sequentially in a single file. It includes:
+SQLite uses a [[heap-file|Heap File]] organization where pages are stored sequentially in a single file. It includes:
 - **Page cache**: In-memory buffer of pages
 - **B-Tree indexes**: For fast lookups
 - **WAL mode**: Write-Ahead Logging for concurrent reads/writes
@@ -33,6 +33,6 @@ SQLite uses a [[Heap File]] organization where pages are stored sequentially in 
 
 ## Related
 
-- [[Heap File]] — Storage organization
-- [[Database Page]] — Storage unit
+- [[heap-file|Heap File]] — Storage organization
+- [[database-page|Database Page]] — Storage unit
 - [[BusTub]] — CMU's educational DBMS (similar architecture)

@@ -43,11 +43,11 @@ Risks:
 
 The Hello Interview social-media design chooses fail-closed. Its reasoning is that rate-limit failures often happen during high traffic, when protection is most important. For payment or high-security systems, fail-closed can also be the safer default. For low-risk public APIs, fail-open may be acceptable if backend capacity is resilient.
 
-The better answer is to reduce the likelihood of this choice through [[Redis Cluster]] failover, replication, monitoring, and clear alerts.
+The better answer is to reduce the likelihood of this choice through [[redis-cluster|Redis Cluster]] failover, replication, monitoring, and clear alerts.
 
 ## Related Concepts
 
-- [[Distributed Rate Limiter]]
+- [[distributed-rate-limiter|Distributed Rate Limiter]]
 - [[Availability]]
-- [[Fault Tolerance]]
-- [[Circuit Breaker Pattern]]
+- [[fault-tolerance|Fault Tolerance]]
+- [[circuit-breaker-pattern|Circuit Breaker Pattern]]

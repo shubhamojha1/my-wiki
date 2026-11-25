@@ -101,4 +101,4 @@ new AlertService(new SmsNotifier()).alert("Hi");
 
 ## Related Concepts
 
-[[Method Overriding]], [[Method Overloading]], [[Interface]], [[Abstract Class]]
+[[method-overriding|Method Overriding]], [[method-overloading|Method Overloading]], [[Interface]], [[abstract-class|Abstract Class]]

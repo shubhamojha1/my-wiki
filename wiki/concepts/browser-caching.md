@@ -85,7 +85,7 @@ Setting `max-age=86400` on an HTML file means the browser will not request it fo
 
 ### The Vary Header in Browsers
 
-Unlike public caches, each browser cache stores representations matching only its own user's preferences. The [[Vary Header]] has minimal impact on browser caches because there is naturally only one representation per URI per user in the private cache.
+Unlike public caches, each browser cache stores representations matching only its own user's preferences. The [[vary-header|Vary Header]] has minimal impact on browser caches because there is naturally only one representation per URI per user in the private cache.
 
 ## Best Practices
 
@@ -98,4 +98,4 @@ Unlike public caches, each browser cache stores representations matching only it
 
 ## Related Pages
 
-- [[HTTP Caching]], [[Proxy Cache]], [[CDN]], [[Web Caching]], [[Caching]], [[Cache-Control]], [[Conditional Request]], [[ETag]], [[HTTP]], [[Cache Invalidation]], [[TLS]]
+- [[http-caching|HTTP Caching]], [[proxy-cache|Proxy Cache]], [[CDN]], [[web-caching|Web Caching]], [[Caching]], [[Cache-Control]], [[conditional-request|Conditional Request]], [[ETag]], [[HTTP]], [[cache-invalidation|Cache Invalidation]], [[TLS]]

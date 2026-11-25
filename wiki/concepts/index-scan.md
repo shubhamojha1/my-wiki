@@ -32,7 +32,7 @@ Query: WHERE age = 30
 | Variant | Description | When Used |
 |---------|-------------|-----------|
 | **Index Scan** | Traverse B+Tree; fetch each row from heap | Selective filter; non-covering index |
-| **Index-Only Scan** | All needed columns in the index; no heap access | [[Covering Index]] |
+| **Index-Only Scan** | All needed columns in the index; no heap access | [[covering-index\|Covering Index]] |
 | **Index Range Scan** | Traverse leaf pages for a key range | `BETWEEN`, `>=`, `<` predicates |
 | **Index Skip Scan** | Skip the leading index column; enumerate distinct leading values | Query on non-leading column (MySQL 8+, Oracle) |
 | **Bitmap Index Scan** | Build bitmap of row IDs from index, then fetch heap pages | Multiple indexes combined (PostgreSQL) |
@@ -64,8 +64,8 @@ The planner switches from index scan to sequential scan when K is large (many ma
 
 ## Related Concepts
 
-- [[B+Tree]] — the standard index structure traversed
-- [[Sequential Scan]] — alternative access method (no index)
-- [[Covering Index]] — enables index-only scan
-- [[Clustered Index]] — determines if heap fetch is needed
-- [[Secondary Index]] — typically requires heap fetch after index traversal
+- [[b-tree|B+Tree]] — the standard index structure traversed
+- [[sequential-scan|Sequential Scan]] — alternative access method (no index)
+- [[covering-index|Covering Index]] — enables index-only scan
+- [[clustered-index|Clustered Index]] — determines if heap fetch is needed
+- [[secondary-index|Secondary Index]] — typically requires heap fetch after index traversal

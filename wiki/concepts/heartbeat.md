@@ -51,7 +51,7 @@ Heartbeats typically carry:
 
 ## Related
 
-- [[Failure Detector]] — Abstraction using timeouts and heartbeats
-- [[Gossip Protocol]] — Heartbeats as part of gossip-based membership
+- [[failure-detector|Failure Detector]] — Abstraction using timeouts and heartbeats
+- [[gossip-protocol|Gossip Protocol]] — Heartbeats as part of gossip-based membership
 - [[Split-Brain]] — Network partition scenario heartbeats can't resolve alone
-- [[Sloppy Quorum]] — Handling failures without strict consistency
+- [[sloppy-quorum|Sloppy Quorum]] — Handling failures without strict consistency

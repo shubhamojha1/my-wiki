@@ -37,6 +37,6 @@ created: 2026-04-23
 ## Related
 
 - [[OLAP]] — Analytical processing
-- [[Row Store]] — Better suited for OLTP
-- [[ACID]] — Transaction properties
+- [[row-store|Row Store]] — Better suited for OLTP
+- [[acid-transactions|ACID]] — Transaction properties
 - [[Transaction]] — Unit of work

@@ -62,7 +62,7 @@ sources: ["algomaster-load-balancing-algorithms"]
 
 ## Related Concepts
 
-- [[Load Balancing]] — Parent concept
+- [[load-balancing|Load Balancing]] — Parent concept
 - [[Health Check]] — Server health monitoring
 - [[Sticky Session]] — Session persistence
 

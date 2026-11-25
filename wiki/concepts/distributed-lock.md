@@ -15,7 +15,7 @@ A **distributed lock** ensures that among several nodes trying to do the same pi
 | Use Case | Failure Cost | Tolerance | Approach |
 |----------|-------------|-----------|----------|
 | **Efficiency** | Redundant work, extra cost | Forgiving | Single-node Redis SET NX |
-| **Correctness** | Data corruption, safety violation | Zero tolerance | Consensus system + [[Fencing Token]] |
+| **Correctness** | Data corruption, safety violation | Zero tolerance | Consensus system + [[fencing-token\|Fencing Token]] |
 
 ## The Process Pause Problem
 
@@ -36,7 +36,7 @@ A client holding a lock may pause (GC, page fault, network delay) long enough fo
 
 ## Related
 
-- [[Fencing Token]] — Monotonically increasing numbers for safe lock usage
+- [[fencing-token|Fencing Token]] — Monotonically increasing numbers for safe lock usage
 - [[Redlock]] — Redis-based distributed lock algorithm (controversial)
 - [[Consensus]] — Required for fault-tolerant lock services
 - [[ZooKeeper]] — Popular lock service with fencing support

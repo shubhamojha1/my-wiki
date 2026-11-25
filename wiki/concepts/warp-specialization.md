@@ -273,8 +273,8 @@ Result: Perfect overlap
 
 ## Related Concepts
 
-- [[FlashAttention-3]] — Uses warp specialization
+- [[wiki/concepts/flash-attention-3|FlashAttention-3]] — Uses warp specialization
 - [[TMA]] — Tensor Memory Accelerator
 - [[WGMMA]] — Warpgroup MMA
 - [[Asynchrony]] — Underlying principle
-- [[CUDA Synchronization]] — Barrier synchronization
+- [[cuda-synchronization|CUDA Synchronization]] — Barrier synchronization

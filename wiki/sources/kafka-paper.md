@@ -45,5 +45,5 @@ This paper established the core design patterns that made Kafka the backbone of 
 
 ## Related
 
-- [[Apache Kafka]] — The open-source project that evolved from this paper
-- [[Distributed Commit Log]] — The architectural pattern underlying Kafka
+- [[apache-kafka|Apache Kafka]] — The open-source project that evolved from this paper
+- [[distributed-commit-log|Distributed Commit Log]] — The architectural pattern underlying Kafka

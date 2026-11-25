@@ -268,7 +268,7 @@ In attention, O = softmax(QK^T) @ V:
 
 ## Related
 
-- [[FlashAttention-2]] — Algorithm using Split-Q
-- [[FlashAttention]] — Original algorithm with Split-K
-- [[Warp Scheduler]] — Hardware that manages warps
-- [[Shared Memory]] — Where Split-K communication happens
+- [[wiki/concepts/flash-attention-2|FlashAttention-2]] — Algorithm using Split-Q
+- [[wiki/concepts/flash-attention|FlashAttention]] — Original algorithm with Split-K
+- [[warp-scheduler|Warp Scheduler]] — Hardware that manages warps
+- [[shared-memory|Shared Memory]] — Where Split-K communication happens

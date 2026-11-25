@@ -55,6 +55,6 @@ Optimal `k ≈ (m/n) × ln(2)`
 
 ## Related
 
-- [[Counting Bloom Filter]] — Variant supporting deletions via counters
-- [[Hash Table]] — Exact but memory-intensive alternative
+- [[counting-bloom-filter|Counting Bloom Filter]] — Variant supporting deletions via counters
+- [[hash-table|Hash Table]] — Exact but memory-intensive alternative
 - [[Caching]] — Common application domain

@@ -8,7 +8,7 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Agent State ACID Principles
 
-The lecture borrows the database [[ACID Transactions|ACID]] model as an analogy for managing agent state — not a claim that agent state is a database transaction, but a mapping onto the same four concerns:
+The lecture borrows the database [[acid-transactions|ACID]] model as an analogy for managing agent state — not a claim that agent state is a database transaction, but a mapping onto the same four concerns:
 
 | Property | Database meaning | Agent state meaning |
 |---|---|---|
@@ -17,14 +17,14 @@ The lecture borrows the database [[ACID Transactions|ACID]] model as an analogy 
 | Isolation | Concurrent transactions don't interfere | Separate progress files or branches so concurrent agent sessions don't race on the same state |
 | Durability | Committed data survives failures | Critical knowledge is persisted in git-tracked files, not ephemeral session memory |
 
-This gives [[Agent State Management]] a concrete checklist instead of a vague "preserve progress" mandate: does state survive a crash (durability), does concurrent work collide (isolation), can you verify the claimed state is real (consistency), and is each update atomic enough to not leave the repo half-updated (atomicity)?
+This gives [[agent-state-management|Agent State Management]] a concrete checklist instead of a vague "preserve progress" mandate: does state survive a crash (durability), does concurrent work collide (isolation), can you verify the claimed state is real (consistency), and is each update atomic enough to not leave the repo half-updated (atomicity)?
 
-[[Lecture 12. Leave a Clean Handoff at the End of Every Session|Lecture 12]] names the same atomicity property again from the session-boundary angle as **session integrity**: a session either leaves all five [[Harness Initialization Flow|clean-state conditions]] true, or it's treated as incomplete — no partial credit, the same all-or-nothing framing as atomicity above, just applied to an entire session rather than a single commit.
+[[harness-engineering-lecture-12-leave-a-clean-handoff|Lecture 12]] names the same atomicity property again from the session-boundary angle as **session integrity**: a session either leaves all five [[harness-initialization-flow|clean-state conditions]] true, or it's treated as incomplete — no partial credit, the same all-or-nothing framing as atomicity above, just applied to an entire session rather than a single commit.
 
 ## Related
 
-- [[ACID Transactions]]
-- [[Agent State Management]]
-- [[System of Record]]
-- [[Harness Engineering]]
-- [[Harness Initialization Flow]]
+- [[acid-transactions|ACID Transactions]]
+- [[agent-state-management|Agent State Management]]
+- [[system-of-record|System of Record]]
+- [[harness-engineering|Harness Engineering]]
+- [[harness-initialization-flow|Harness Initialization Flow]]

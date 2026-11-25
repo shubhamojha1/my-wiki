@@ -98,4 +98,4 @@ public boolean advanceStatus() {
 
 ## Related Concepts
 
-[[Type Safety]], [[State Machine]], [[Class]], [[Constants]]
+[[type-safety|Type Safety]], [[state-machine|State Machine]], [[Class]], [[Constants]]

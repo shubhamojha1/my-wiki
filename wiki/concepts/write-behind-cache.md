@@ -51,4 +51,4 @@ sources: ["https://github.com/donnemartin/system-design-primer#cache"]
 
 ## Related Pages
 
-- [[Caching]], [[Cache-Aside]], [[Write-Through Cache]], [[Refresh-Ahead Cache]], [[Application Caching]]
+- [[Caching]], [[Cache-Aside]], [[write-through-cache|Write-Through Cache]], [[refresh-ahead-cache|Refresh-Ahead Cache]], [[application-caching|Application Caching]]

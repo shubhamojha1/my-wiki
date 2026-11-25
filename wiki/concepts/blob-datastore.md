@@ -34,4 +34,4 @@ A **blob datastore** (Binary Large Object) is designed for storing, managing, an
 ## Related
 
 - [[CDN]] — Often paired with blob datastores for delivery
-- [[Key-Value Store]] — Similar key-based access, but for blobs
+- [[key-value-store|Key-Value Store]] — Similar key-based access, but for blobs

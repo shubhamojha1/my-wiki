@@ -66,5 +66,5 @@ void addKernel(float *A, float *B, float *C, int N) {
 ## Related
 
 - [[CUDA]] — Platform where kernels are defined
-- [[GPU Computing]] — The paradigm kernels enable
-- [[CS 179: Introduction to GPU Programming - Lecture 1]] — Source lecture
+- [[gpu-computing|GPU Computing]] — The paradigm kernels enable
+- [[cs179_2026_lec01|CS 179: Introduction to GPU Programming - Lecture 1]] — Source lecture

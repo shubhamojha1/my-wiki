@@ -18,6 +18,6 @@ Associate Professor of Database Systems at Carnegie Mellon University. He teache
 
 ## Related
 
-- [[CMU 15-445: Relational Model & Algebra - Lecture 1]]
-- [[Relational Model]]
-- [[Relational Algebra]]
+- [[cmu_15-445_lec01|CMU 15-445: Relational Model & Algebra - Lecture 1]]
+- [[relational-model|Relational Model]]
+- [[relational-algebra|Relational Algebra]]

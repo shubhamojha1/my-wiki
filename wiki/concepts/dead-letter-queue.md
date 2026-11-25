@@ -59,7 +59,7 @@ Without a DLQ:
 
 ## Related Concepts
 
-- [[Message Queue]] — the main queue DLQ backs up
-- [[Exponential Backoff]] — retry strategy before DLQ
+- [[message-queue|Message Queue]] — the main queue DLQ backs up
+- [[exponential-backoff|Exponential Backoff]] — retry strategy before DLQ
 - [[Idempotency]] — ensures replayed messages are safe to reprocess
-- [[Dead Letter Queue]] — also applies to event-driven architectures
+- [[dead-letter-queue|Dead Letter Queue]] — also applies to event-driven architectures

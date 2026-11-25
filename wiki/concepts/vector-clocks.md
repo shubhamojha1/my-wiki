@@ -9,7 +9,7 @@ sources: [mixu-distributed-systems-book, "Dynamo Amazon's Highly Available Key-V
 
 # Vector Clocks
 
-**Vector clocks** extend [[Lamport Clocks]] with a per-node counter array, enabling precise causal ordering and detection of concurrent (unrelated) events. Where Lamport clocks can only say "event A might have caused event B," vector clocks can definitively determine causality.
+**Vector clocks** extend [[lamport-clocks|Lamport Clocks]] with a per-node counter array, enabling precise causal ordering and detection of concurrent (unrelated) events. Where Lamport clocks can only say "event A might have caused event B," vector clocks can definitively determine causality.
 
 ## Structure
 
@@ -65,7 +65,7 @@ Compare: [1,2,0] (B's event) vs [0,0,1] (C's event):
 
 ## Related Concepts
 
-- [[Lamport Clocks]] — simpler predecessor; cannot detect concurrency
-- [[Partial Order]] — the ordering vector clocks capture
+- [[lamport-clocks|Lamport Clocks]] — simpler predecessor; cannot detect concurrency
+- [[partial-order|Partial Order]] — the ordering vector clocks capture
 - [[CRDT]] — leverages causal history for merge
 - [[Dynamo]] — canonical use case

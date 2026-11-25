@@ -54,7 +54,7 @@ TIMED_WAITING → RUNNABLE (timeout, notified)
 
 ## Related
 
-- [[algomaster-Processes vs Threads]]
-- [[Thread Safety]]
-- [[Race Conditions]]
-- [[Critical Sections]]
+- [[algomaster-processes-vs-threads|algomaster-Processes vs Threads]]
+- [[thread-safety|Thread Safety]]
+- [[race-conditions|Race Conditions]]
+- [[critical-sections|Critical Sections]]

@@ -71,4 +71,4 @@ PE(pos, 2i+1) = cos(pos / 10000^(2i/d_model))
 
 - [[Transformer]] — the architecture that requires positional encoding
 - [[Self-Attention]] — the permutation-invariant operation PE addresses
-- [[Multi-Head Attention]] — where RoPE/ALiBi are applied per head
+- [[multi-head-attention|Multi-Head Attention]] — where RoPE/ALiBi are applied per head

@@ -44,9 +44,9 @@ Network partitions are **inevitable** in any distributed system — hardware fai
 
 ## Related Concepts
 
-- [[Consistency Model]] — spectrum of consistency guarantees
-- [[Eventual Consistency]] — the consistency model chosen by AP systems
+- [[consistency-model|Consistency Model]] — spectrum of consistency guarantees
+- [[eventual-consistency|Eventual Consistency]] — the consistency model chosen by AP systems
 - [[Availability]] — uptime and responsiveness
-- [[Network Partition]] — the failure scenario CAP reasons about
-- [[Quorum (Distributed)]] — mechanism to tune the CP/AP trade-off
-- [[ACID Transactions]] — different meaning of "consistency"
+- [[network-partition|Network Partition]] — the failure scenario CAP reasons about
+- [[quorum-distributed|Quorum (Distributed)]] — mechanism to tune the CP/AP trade-off
+- [[acid-transactions|ACID Transactions]] — different meaning of "consistency"

@@ -32,7 +32,7 @@ A **disk-oriented DBMS** is a database management system architecture that assum
 
 ## Related
 
-- [[Storage Manager]] — Manages disk I/O
-- [[Buffer Pool]] — Memory cache for disk pages
-- [[Database Page]] — Unit of disk I/O
+- [[storage-manager|Storage Manager]] — Manages disk I/O
+- [[buffer-pool|Buffer Pool]] — Memory cache for disk pages
+- [[database-page|Database Page]] — Unit of disk I/O
 - [[Write-Ahead Logging]] — Durability mechanism

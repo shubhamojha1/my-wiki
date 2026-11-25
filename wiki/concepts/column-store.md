@@ -48,7 +48,7 @@ A **column store** (or **decomposition storage**) stores each attribute in a sep
 
 ## Related
 
-- [[Row Store]] — Alternative storage model
+- [[row-store|Row Store]] — Alternative storage model
 - [[OLAP]] — Workload suited for column stores
-- [[Data Compression]] — Benefits from columnar storage
+- [[data-compression|Data Compression]] — Benefits from columnar storage
 - [[Late Materialization]] — Optimization technique

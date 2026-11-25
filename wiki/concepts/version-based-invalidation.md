@@ -64,10 +64,10 @@ Use `updated_at` timestamps instead of counters. Works naturally with databases 
 | Strategy | Storage Overhead | Consistency | Cache Hit Impact |
 |----------|-----------------|-------------|------------------|
 | TTL | None | Eventual (time-bound) | Hit rate drops after TTL |
-| [[Tag-Based Invalidation\|Tag-based]] | Tag index | Strong on invalidate | Minimal |
+| [[tag-based-invalidation\|Tag-based]] | Tag index | Strong on invalidate | Minimal |
 | Version-based | Version store | Strong on read | Minimal (if version checked efficiently) |
 | Purge | None | Strong on invalidate | Miss on next read after purge |
 
 ## Related Pages
 
-- [[Cache Invalidation]], [[Tag-Based Invalidation]], [[Caching]]
+- [[cache-invalidation|Cache Invalidation]], [[tag-based-invalidation|Tag-Based Invalidation]], [[Caching]]

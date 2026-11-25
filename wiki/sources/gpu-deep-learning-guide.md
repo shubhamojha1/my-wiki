@@ -138,15 +138,15 @@ Enables algorithms like RigL and Sparse Momentum to achieve actual speedups.
 
 - [[H100]] — Hopper architecture flagship
 - [[A100]] — Ampere data center GPU
-- [[RTX 4090]] — Ada Lovelace consumer flagship
-- [[RTX 3090]] — Ampere consumer flagship
-- [[Tensor Cores]] — The core hardware feature
+- [[rtx-4090|RTX 4090]] — Ada Lovelace consumer flagship
+- [[rtx-3090|RTX 3090]] — Ampere consumer flagship
+- [[tensor-cores|Tensor Cores]] — The core hardware feature
 
 ## Related Concepts
 
-- [[Tensor Cores]] — Specialized matrix multiplication hardware
-- [[Memory Bandwidth]] — Critical for feeding Tensor Cores
+- [[tensor-cores|Tensor Cores]] — Specialized matrix multiplication hardware
+- [[memory-bandwidth|Memory Bandwidth]] — Critical for feeding Tensor Cores
 - [[BF16]] — Stable 16-bit format
 - [[TF32]] — Fast 32-bit format
 - [[FP8]] — 8-bit float (RTX 40/H100)
-- [[Sparse Network Training]] — 2x speedup via structured sparsity
+- [[sparse-network-training|Sparse Network Training]] — 2x speedup via structured sparsity

@@ -56,10 +56,10 @@ sources: ["https://medium.com/@shivanimutke2501/day-48-system-design-concept-cac
 
 | Strategy | Write Path | Read Path | Cache Churn |
 |----------|-----------|-----------|-------------|
-| [[Write-Through Cache\|Write-Through]] | Cache + DB | Cache hit | High (all writes cached) |
-| [[Write-Around Cache\|Write-Around]] | DB only | Cache miss → load from DB | Low (reads cached) |
-| [[Write-Behind Cache\|Write-Behind]] | Cache (async DB) | Cache hit | High |
+| [[write-through-cache\|Write-Through]] | Cache + DB | Cache hit | High (all writes cached) |
+| [[write-around-cache\|Write-Around]] | DB only | Cache miss → load from DB | Low (reads cached) |
+| [[write-behind-cache\|Write-Behind]] | Cache (async DB) | Cache hit | High |
 
 ## Related Pages
 
-- [[Caching]], [[Write-Through Cache]], [[Write-Behind Cache]], [[Cache-Aside]], [[Cache Invalidation]]
+- [[Caching]], [[write-through-cache|Write-Through Cache]], [[write-behind-cache|Write-Behind Cache]], [[Cache-Aside]], [[cache-invalidation|Cache Invalidation]]

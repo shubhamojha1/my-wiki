@@ -91,4 +91,4 @@ A modern web application:
 
 ## Related Pages
 
-- [[HTTP Caching]], [[Browser Caching]], [[Proxy Cache]], [[CDN]], [[Web Caching]], [[Caching]], [[DNS Caching]], [[HTTP]], [[HTTPS]], [[TLS]], [[TCP]]
+- [[http-caching|HTTP Caching]], [[browser-caching|Browser Caching]], [[proxy-cache|Proxy Cache]], [[CDN]], [[web-caching|Web Caching]], [[Caching]], [[DNS Caching]], [[HTTP]], [[HTTPS]], [[TLS]], [[TCP]]

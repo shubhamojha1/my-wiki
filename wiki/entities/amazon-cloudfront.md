@@ -32,4 +32,4 @@ Amazon CloudFront is a global CDN service that accelerates delivery of websites,
 
 ## Related Pages
 
-- [[CDN]], [[Caching]], [[Web Caching]]
+- [[CDN]], [[Caching]], [[web-caching|Web Caching]]

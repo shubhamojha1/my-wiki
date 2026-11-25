@@ -59,4 +59,4 @@ The article uses a diagram convention:
 
 ## Related Concepts
 
-[[Load Balancing]], [[Horizontal Scalability]], [[Redundancy]], [[Caching]], [[Application Caching]], [[Database Caching]], [[In-Memory Cache]], [[CDN]], [[Cache Invalidation]], [[Read-Through Cache]], [[Write-Through Cache]], [[Offline Processing]], [[Message Queue]], [[Scheduling Periodic Tasks]], [[Map-Reduce]], [[Platform Layer]]
+[[load-balancing|Load Balancing]], [[horizontal-scalability|Horizontal Scalability]], [[Redundancy]], [[Caching]], [[application-caching|Application Caching]], [[database-caching|Database Caching]], [[in-memory-cache|In-Memory Cache]], [[CDN]], [[cache-invalidation|Cache Invalidation]], [[read-through-cache|Read-Through Cache]], [[write-through-cache|Write-Through Cache]], [[offline-processing|Offline Processing]], [[message-queue|Message Queue]], [[scheduling-periodic-tasks|Scheduling Periodic Tasks]], [[Map-Reduce]], [[platform-layer|Platform Layer]]

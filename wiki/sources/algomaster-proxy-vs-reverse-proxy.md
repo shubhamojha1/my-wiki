@@ -87,7 +87,7 @@ Round-robin is the default. Other algorithms include `ip_hash`, `least_conn`.
 
 ## Related Concepts
 
-- [[Load Balancing]] — distribute traffic
+- [[load-balancing|Load Balancing]] — distribute traffic
 - [[SSL Termination]] — offload encryption
 - [[WAF]] — Web Application Firewall
 

@@ -83,8 +83,8 @@ TLS 1.3 enables **0-RTT** for repeat connections.
 
 - [[TLS]] — Encryption protocol
 - [[HTTPS]] — HTTP over TLS
-- [[HTTP/2]] — HTTP version 2
-- [[HTTP/3]] — HTTP version 3 over QUIC
+- [[HTTP 2|HTTP/2]] — HTTP version 2
+- [[HTTP 3|HTTP/3]] — HTTP version 3 over QUIC
 
 ## Source
 

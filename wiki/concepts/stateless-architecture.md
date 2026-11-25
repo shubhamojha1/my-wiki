@@ -39,7 +39,7 @@ Operations produce the same result regardless of how many times they're executed
 - [[CDN]] / caching layers — responses cacheable since they depend only on request params
 
 ## Related
-- [[Stateful Architecture]] — The contrasting design
-- [[Session Management]] — Externalizing state to keep app servers stateless
+- [[stateful-architecture|Stateful Architecture]] — The contrasting design
+- [[session-management|Session Management]] — Externalizing state to keep app servers stateless
 - [[REST API]] — The canonical stateless API style
-- [[System Design Trade-Offs]] — Trade-off #10: Stateful vs Stateless
+- [[system-design-trade-offs|System Design Trade-Offs]] — Trade-off #10: Stateful vs Stateless

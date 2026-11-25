@@ -8,7 +8,7 @@ sources: [Kafka.pdf]
 
 # Apache Kafka
 
-An open-source distributed publish-subscribe messaging system originally developed at LinkedIn, based on the design described in the 2011 paper "[[Kafka: A Distributed Messaging System for Log Processing]]".
+An open-source distributed publish-subscribe messaging system originally developed at LinkedIn, based on the design described in the 2011 paper "[[kafka-paper|Kafka: A Distributed Messaging System for Log Processing]]".
 
 ## Overview
 
@@ -39,21 +39,21 @@ Kafka's commit log design enables:
 
 ## Role in Event-Driven Architecture
 
-Kafka is the most widely adopted event broker for [[Event-Driven Architecture]]. It provides the foundational plumbing for EDA by acting as a highly scalable, fault-tolerant event storage and distribution layer:
+Kafka is the most widely adopted event broker for [[event-driven-architecture|Event-Driven Architecture]]. It provides the foundational plumbing for EDA by acting as a highly scalable, fault-tolerant event storage and distribution layer:
 
 - **Event Source of Truth** — Durable append-only log for event persistence
 - **Asynchronous Decoupling** — Producers and consumers operate independently via topics
 - **Ordered Delivery** — Partition-based ordering guarantees within event streams
 - **Replay Capability** — Consumers can reprocess events from any point in the log
 
-Paired with [[Apache Flink]] for stream processing and [[Confluent]] for managed operations, Kafka forms the backbone of modern EDA implementations.
+Paired with [[apache-flink|Apache Flink]] for stream processing and [[Confluent]] for managed operations, Kafka forms the backbone of modern EDA implementations.
 
 ## Related Concepts
 
-- [[Distributed Commit Log]] — The architectural pattern
-- [[Pub/Sub Messaging]] — The messaging paradigm
-- [[Log Aggregation]] — Original use case at LinkedIn
-- [[Event-Driven Architecture]] — The architectural pattern Kafka powers
+- [[distributed-commit-log|Distributed Commit Log]] — The architectural pattern
+- [[pub-sub-messaging|Pub/Sub Messaging]] — The messaging paradigm
+- [[log-aggregation|Log Aggregation]] — Original use case at LinkedIn
+- [[event-driven-architecture|Event-Driven Architecture]] — The architectural pattern Kafka powers
 - [[Event Sourcing]] — State management via immutable event logs
 - [[CQRS]] — Read/write separation enabled by Kafka topics
-- [[Event-Driven Microservices]] — Microservices communication via Kafka
+- [[event-driven-microservices|Event-Driven Microservices]] — Microservices communication via Kafka

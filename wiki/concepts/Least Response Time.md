@@ -50,6 +50,6 @@ class LeastResponseTime:
 
 ## Related Concepts
 
-- [[Load Balancing Algorithms]] — Parent concept
+- [[algomaster-load-balancing-algorithms|Load Balancing Algorithms]] — Parent concept
 - [[Least Connections]] — Connection-count-based alternative
 - [[Round Robin]] — Simpler stateless alternative

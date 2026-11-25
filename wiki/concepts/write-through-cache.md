@@ -77,4 +77,4 @@ def update_user(user_id, data):
 
 ## Related Concepts
 
-[[Caching]], [[Cache-Aside]], [[Write-Behind Cache]], [[Refresh-Ahead Cache]], [[Read-Through Cache]], [[Cache Invalidation]]
+[[Caching]], [[Cache-Aside]], [[write-behind-cache|Write-Behind Cache]], [[refresh-ahead-cache|Refresh-Ahead Cache]], [[read-through-cache|Read-Through Cache]], [[cache-invalidation|Cache Invalidation]]

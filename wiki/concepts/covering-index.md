@@ -78,8 +78,8 @@ The `INCLUDE` columns are stored only in leaf pages, keeping interior nodes smal
 
 ## Related Concepts
 
-- [[Database Index]] — general index concepts
-- [[Secondary Index]] — non-covering; requires heap lookup
-- [[Index Scan]] — the access method used for covering queries
-- [[Partial Index]] — covers a subset of rows; can be combined with covering
-- [[Clustered Index]] — the table itself is the index; always "covering" for primary key lookups
+- [[database-index|Database Index]] — general index concepts
+- [[secondary-index|Secondary Index]] — non-covering; requires heap lookup
+- [[index-scan|Index Scan]] — the access method used for covering queries
+- [[partial-index|Partial Index]] — covers a subset of rows; can be combined with covering
+- [[clustered-index|Clustered Index]] — the table itself is the index; always "covering" for primary key lookups

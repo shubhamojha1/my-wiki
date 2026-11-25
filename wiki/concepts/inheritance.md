@@ -76,4 +76,4 @@ Avoid inheriting just to reuse code. If there's no natural "is-a" relationship, 
 
 ## Related Concepts
 
-[[Class]], [[Polymorphism]], [[Method Overriding]], [[Composition]]
+[[Class]], [[Polymorphism]], [[method-overriding|Method Overriding]], [[Composition]]

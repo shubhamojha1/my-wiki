@@ -37,4 +37,4 @@ DO UPDATE SET stock = stock + EXCLUDED.stock;
 - Inventory management
 - Counter increments
 - Merging data from external sources
-- [[Event Idempotency]] in [[Message Queue]] consumers
+- [[event-idempotency|Event Idempotency]] in [[message-queue|Message Queue]] consumers

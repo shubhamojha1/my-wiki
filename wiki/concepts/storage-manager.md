@@ -13,7 +13,7 @@ The **storage manager** is the DBMS component responsible for managing the physi
 
 - **File management**: Create, read, write, delete database files
 - **Space allocation**: Allocate/deallocate pages
-- **Buffer management**: Manage the [[Buffer Pool]] (moving data between disk and memory)
+- **Buffer management**: Manage the [[buffer-pool|Buffer Pool]] (moving data between disk and memory)
 - **Crash recovery**: Ensure durability of writes
 
 ## Key Operations
@@ -33,7 +33,7 @@ The storage manager typically uses WAL to ensure durability:
 
 ## Related
 
-- [[Database Page]] — Unit of storage
-- [[Buffer Pool]] — Memory cache
-- [[Disk-Oriented DBMS]] — Architecture using storage manager
+- [[database-page|Database Page]] — Unit of storage
+- [[buffer-pool|Buffer Pool]] — Memory cache
+- [[disk-oriented-dbms|Disk-Oriented DBMS]] — Architecture using storage manager
 - [[Write-Ahead Logging]] — Durability mechanism

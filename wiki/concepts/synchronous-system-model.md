@@ -44,7 +44,7 @@ Most real distributed systems assume **partial synchrony**: the system is asynch
 
 ## Related Concepts
 
-- [[Asynchronous System Model]] — the opposite, pessimistic model
-- [[System Model]] — the broader framing of distributed system assumptions
-- [[FLP Impossibility Result]] — applies to the async model; solvable in synchronous
-- [[Failure Detector]] — synchronous model enables perfect failure detectors
+- [[asynchronous-system-model|Asynchronous System Model]] — the opposite, pessimistic model
+- [[system-model|System Model]] — the broader framing of distributed system assumptions
+- [[flp-impossibility|FLP Impossibility Result]] — applies to the async model; solvable in synchronous
+- [[failure-detector|Failure Detector]] — synchronous model enables perfect failure detectors

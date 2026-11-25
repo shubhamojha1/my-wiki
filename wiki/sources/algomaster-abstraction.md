@@ -118,4 +118,4 @@ controller.play();  // Still works! No controller changes
 
 ## Related Concepts
 
-[[Abstract Class]], [[Interface]], [[Public API]], [[Encapsulation]]
+[[abstract-class|Abstract Class]], [[Interface]], [[public-api|Public API]], [[Encapsulation]]

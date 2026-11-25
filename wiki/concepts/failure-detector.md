@@ -37,4 +37,4 @@ Even weak failure detector (⋄W) can solve consensus in async systems.
 ## Related
 
 - [[Heartbeat]] — The mechanism used by failure detectors
-- [[Gossip Protocol]] — Heartbeat dissemination at scale
+- [[gossip-protocol|Gossip Protocol]] — Heartbeat dissemination at scale

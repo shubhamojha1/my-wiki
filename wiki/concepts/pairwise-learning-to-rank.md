@@ -38,4 +38,4 @@ HALP uses pairwise comparisons to select eviction candidates:
 - Training: ~ms per mini-batch
 - Retrain interval: every 1024 training samples
 
-See: [[HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]
+See: [[halp-youtube-cdn|HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]

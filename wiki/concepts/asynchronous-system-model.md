@@ -21,7 +21,7 @@ The **asynchronous system model** makes no timing assumptions: processes execute
 ## Implications
 
 Because no timing assumptions can be made:
-- The [[FLP Impossibility Result]] applies: consensus cannot be solved deterministically with even one crash
+- The [[flp-impossibility|FLP Impossibility Result]] applies: consensus cannot be solved deterministically with even one crash
 - Timeout-based failure detection is fundamentally unreliable
 - Algorithms must be designed for **safety** even when liveness cannot be guaranteed
 
@@ -44,8 +44,8 @@ Practical algorithms like [[Raft]] and [[Paxos]] assume partial synchrony: they 
 
 ## Related Concepts
 
-- [[Synchronous System Model]] — the opposite extreme
-- [[System Model]] — the broader framing of distributed system assumptions
-- [[FLP Impossibility Result]] — key theorem about async systems
-- [[Failure Detector]] — tool for approximating crash detection in async models
+- [[synchronous-system-model|Synchronous System Model]] — the opposite extreme
+- [[system-model|System Model]] — the broader framing of distributed system assumptions
+- [[flp-impossibility|FLP Impossibility Result]] — key theorem about async systems
+- [[failure-detector|Failure Detector]] — tool for approximating crash detection in async models
 - [[Raft]] — practical algorithm designed for partial synchrony

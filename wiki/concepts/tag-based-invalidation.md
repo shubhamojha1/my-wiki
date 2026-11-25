@@ -48,4 +48,4 @@ This removes all cached entries tagged with `category:electronics` — products,
 
 ## Related Pages
 
-- [[Cache Invalidation]], [[Version-Based Invalidation]], [[Caching]]
+- [[cache-invalidation|Cache Invalidation]], [[version-based-invalidation|Version-Based Invalidation]], [[Caching]]

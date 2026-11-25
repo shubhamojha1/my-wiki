@@ -34,6 +34,6 @@ created: 2026-04-23
 
 ## Related
 
-- [[Hash Table]] — The data structure
-- [[Linear Probe Hashing]] — Alternative static scheme
-- [[Extendible Hashing]] — Dynamic version
+- [[hash-table|Hash Table]] — The data structure
+- [[linear-probe-hashing|Linear Probe Hashing]] — Alternative static scheme
+- [[extendible-hashing|Extendible Hashing]] — Dynamic version

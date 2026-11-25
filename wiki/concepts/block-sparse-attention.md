@@ -305,8 +305,8 @@ sparse_mask = content_router(Q)  # Learn which blocks matter
 
 ## Related
 
-- [[FlashAttention]] — Base algorithm
+- [[wiki/concepts/flash-attention|FlashAttention]] — Base algorithm
 - [[IO-Awareness]] — Why it's fast
 - [[Attention]] — Base mechanism
-- [[Sparse Network Training]] — Related sparsity concept
-- [[FlashAttention Paper]] — Source paper
+- [[sparse-network-training|Sparse Network Training]] — Related sparsity concept
+- [[wiki/sources/flash-attention|FlashAttention Paper]] — Source paper

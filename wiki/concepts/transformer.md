@@ -39,4 +39,4 @@ The **Transformer** is a deep learning architecture based entirely on self-atten
 - [[Self-Attention]] — Core mechanism
 - [[GPT]] — Generative transformer
 - [[BERT]] — Bidirectional encoder
-- [[Vision Transformer]] — Vision application
+- [[vision-transformer|Vision Transformer]] — Vision application

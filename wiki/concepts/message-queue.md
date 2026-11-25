@@ -125,4 +125,4 @@ def post_tweet(tweet):
 
 ## Related Concepts
 
-[[Offline Processing]], [[Scheduling Periodic Tasks]], [[RabbitMQ]], [[Load Balancing]]
+[[offline-processing|Offline Processing]], [[scheduling-periodic-tasks|Scheduling Periodic Tasks]], [[RabbitMQ]], [[load-balancing|Load Balancing]]

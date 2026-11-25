@@ -338,7 +338,7 @@ void flash_attention_3_kernel(...) {
 
 ## Related
 
-- [[FlashAttention-3]] — Uses GEMM-softmax overlap
-- [[Warp Specialization]] — Related technique
+- [[wiki/concepts/flash-attention-3|FlashAttention-3]] — Uses GEMM-softmax overlap
+- [[warp-specialization|Warp Specialization]] — Related technique
 - [[Softmax]] — The operation being overlapped
 - [[WGMMA]] — Matrix multiply being scheduled

@@ -57,5 +57,5 @@ SSH remote development setup for accessing Barr lab GPU machine.
 
 ## Related
 
-- [[Prefix Sum]] — Parallel algorithm concept
-- [[GPU Computing]] — Broader context
+- [[prefix-sum|Prefix Sum]] — Parallel algorithm concept
+- [[gpu-computing|GPU Computing]] — Broader context

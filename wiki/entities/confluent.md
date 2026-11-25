@@ -8,7 +8,7 @@ sources: ["event-driven-architecture-intro"]
 
 # Confluent
 
-A data streaming platform built around [[Apache Kafka]], offering both on-premise (Confluent Platform) and fully managed cloud (Confluent Cloud) deployments. Confluent provides a comprehensive set of tools for building, managing, and scaling [[Event-Driven Architecture]] systems.
+A data streaming platform built around [[apache-kafka|Apache Kafka]], offering both on-premise (Confluent Platform) and fully managed cloud (Confluent Cloud) deployments. Confluent provides a comprehensive set of tools for building, managing, and scaling [[event-driven-architecture|Event-Driven Architecture]] systems.
 
 ## Key Offerings
 
@@ -37,11 +37,11 @@ A data streaming platform built around [[Apache Kafka]], offering both on-premis
 
 ## Role in EDA
 
-Confluent addresses the key challenges of [[Event-Driven Architecture]] implementation: complexity management via a unified platform, schema evolution through Schema Registry, debugging through observability tools, and event ordering/consistency via Kafka's partitioned commit log.
+Confluent addresses the key challenges of [[event-driven-architecture|Event-Driven Architecture]] implementation: complexity management via a unified platform, schema evolution through Schema Registry, debugging through observability tools, and event ordering/consistency via Kafka's partitioned commit log.
 
 ## Related
 
-- [[Apache Kafka]]
-- [[Apache Flink]]
-- [[Event-Driven Architecture]]
-- [[Pub/Sub Messaging]]
+- [[apache-kafka|Apache Kafka]]
+- [[apache-flink|Apache Flink]]
+- [[event-driven-architecture|Event-Driven Architecture]]
+- [[pub-sub-messaging|Pub/Sub Messaging]]

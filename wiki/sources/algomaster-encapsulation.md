@@ -115,4 +115,4 @@ public class PaymentProcessor {
 
 ## Related Concepts
 
-[[Access Modifiers]], [[Private]], [[Public]], [[Getter Setter Pattern]], [[Data Validation]]
+[[access-modifiers|Access Modifiers]], [[Private]], [[Public]], [[getter-setter|Getter Setter Pattern]], [[data-validation|Data Validation]]

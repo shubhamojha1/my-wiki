@@ -100,4 +100,4 @@ EmailService service = new EmailService(client);
 
 ## Related Concepts
 
-[[Interface]], [[Dependency Injection]], [[SOLID]], [[Loose Coupling]]
+[[Interface]], [[dependency-injection|Dependency Injection]], [[solid-principles|SOLID]], [[Loose Coupling]]

@@ -63,7 +63,7 @@ With RLE, a `WHERE status = 'active'` query can:
 
 ## Related Concepts
 
-- [[Data Compression]] — the broader compression category
+- [[data-compression|Data Compression]] — the broader compression category
 - [[Dictionary Encoding]] — alternative compression for low-cardinality string columns
-- [[Column Store]] — the storage format where RLE is most effective
-- [[Bitmap Index]] — uses WAH (run-length encoded bitmaps) internally
+- [[column-store|Column Store]] — the storage format where RLE is most effective
+- [[bitmap-index|Bitmap Index]] — uses WAH (run-length encoded bitmaps) internally

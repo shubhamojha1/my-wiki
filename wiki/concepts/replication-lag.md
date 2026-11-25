@@ -63,7 +63,7 @@ If lag = 30 seconds and primary fails, up to 30 seconds of committed writes may 
 
 ## Related Concepts
 
-- [[Primary-Backup Replication]] — the topology where lag arises
-- [[Asynchronous Replication]] — root cause of lag
-- [[Synchronous Replication]] — eliminates lag at the cost of write latency
+- [[primary-backup-replication|Primary-Backup Replication]] — the topology where lag arises
+- [[replication-async|Asynchronous Replication]] — root cause of lag
+- [[replication-sync|Synchronous Replication]] — eliminates lag at the cost of write latency
 - [[Failover]] — lag determines RPO on failover

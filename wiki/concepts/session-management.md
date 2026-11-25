@@ -87,5 +87,5 @@ Expiry:    Redis TTL auto-expires inactive sessions (e.g., 30 minutes idle)
 
 - [[Caching]] — the general caching pattern session stores leverage
 - [[Redis]] — most popular session store
-- [[Idempotency Key]] — different from session; tracks per-operation state
-- [[OSI Layer 5: Session]] — the OSI concept of connection sessions (different from HTTP sessions)
+- [[idempotency-key|Idempotency Key]] — different from session; tracks per-operation state
+- [[OSI Layer 5 Session|OSI Layer 5: Session]] — the OSI concept of connection sessions (different from HTTP sessions)

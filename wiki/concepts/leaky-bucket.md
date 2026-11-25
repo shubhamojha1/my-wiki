@@ -25,7 +25,7 @@ A rate limiting algorithm that processes requests at a constant rate, smoothing 
 | Memory | O(n) where n = queue size |
 | Smoothness | Guaranteed smooth output |
 
-## vs [[Token Bucket]]
+## vs [[token-bucket|Token Bucket]]
 
 | Token Bucket | Leaky Bucket |
 |--------------|--------------|

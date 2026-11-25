@@ -49,11 +49,11 @@ Concurrency is tricky to get right:
 
 ## Related Concepts
 
-- [[Concurrency vs Parallelism]] — Key distinction between structuring vs executing
-- [[Processes vs Threads]] — Units of execution for concurrency
-- [[Race Conditions]] — Incorrect behavior from unsynchronized concurrent access
-- [[Critical Sections]] — Code sections accessing shared resources
-- [[Thread Safety]] — Correct behavior under concurrent access
+- [[wiki/concepts/concurrency-vs-parallelism|Concurrency vs Parallelism]] — Key distinction between structuring vs executing
+- [[processes-vs-threads|Processes vs Threads]] — Units of execution for concurrency
+- [[race-conditions|Race Conditions]] — Incorrect behavior from unsynchronized concurrent access
+- [[critical-sections|Critical Sections]] — Code sections accessing shared resources
+- [[thread-safety|Thread Safety]] — Correct behavior under concurrent access
 
 ## Course Context
 

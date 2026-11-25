@@ -56,7 +56,7 @@ NoSQL databases typically follow the **BASE** model:
 - **Soft state** — the system state may change over time (even without input)
 - **Eventual consistency** — the system will become consistent over time
 
-This is the inverse trade-off from [[ACID Transactions]]: availability and partition tolerance over strong consistency.
+This is the inverse trade-off from [[acid-transactions|ACID Transactions]]: availability and partition tolerance over strong consistency.
 
 ## When to Choose NoSQL
 
@@ -68,8 +68,8 @@ This is the inverse trade-off from [[ACID Transactions]]: availability and parti
 
 ## Interview Default
 
-In a system design interview specifically, relational is the default and NoSQL is the exception — resist reaching for an exotic model to look sophisticated. A scoped interview problem rarely has genuinely evolving schemas (the main reason to pick document stores) or graph-native access patterns (see [[Graph Database]]'s interview caution). Justify a NoSQL choice against one of the "When to Choose" criteria above, explicitly, rather than defaulting to it. See [[Data Modeling]] for the full interview framework.
+In a system design interview specifically, relational is the default and NoSQL is the exception — resist reaching for an exotic model to look sophisticated. A scoped interview problem rarely has genuinely evolving schemas (the main reason to pick document stores) or graph-native access patterns (see [[graph-database|Graph Database]]'s interview caution). Justify a NoSQL choice against one of the "When to Choose" criteria above, explicitly, rather than defaulting to it. See [[data-modeling|Data Modeling]] for the full interview framework.
 
 ## Related Pages
 
-- [[SQL]], [[ACID Transactions]], [[CAP Theorem]], [[Document Database]], [[Vector Database]], [[Redis]], [[Memcached]], [[Data Modeling]]
+- [[SQL]], [[acid-transactions|ACID Transactions]], [[cap-theorem|CAP Theorem]], [[document-database|Document Database]], [[vector-database|Vector Database]], [[Redis]], [[Memcached]], [[data-modeling|Data Modeling]]

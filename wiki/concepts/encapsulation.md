@@ -69,4 +69,4 @@ public class RateLimiter {
 
 ## Related Concepts
 
-[[Class]], [[Access Modifiers]], [[Private]], [[Public]], [[Abstraction]]
+[[Class]], [[access-modifiers|Access Modifiers]], [[Private]], [[Public]], [[Abstraction]]

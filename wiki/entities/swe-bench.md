@@ -14,6 +14,6 @@ The lecture uses the SWE-bench Verified pass rate as a reminder that benchmark s
 
 ## Related
 
-- [[Capability Gap]]
-- [[Harness Engineering]]
-- [[Verification Gap]]
+- [[capability-gap|Capability Gap]]
+- [[harness-engineering|Harness Engineering]]
+- [[verification-gap|Verification Gap]]

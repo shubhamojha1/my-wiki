@@ -31,4 +31,4 @@ Documents the origin and variations of the famous quote by Phil Karlton:
 
 ## Related Pages
 
-- [[Cache Invalidation]], [[Martin Fowler]]
+- [[cache-invalidation|Cache Invalidation]], [[martin-fowler|Martin Fowler]]

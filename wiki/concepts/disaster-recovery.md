@@ -43,7 +43,7 @@ sources: [gcp-disaster-recovery]
 
 ## Related
 
-- [[RPO and RTO]] — Key DR metrics
-- [[Data Replication]] — DR relies on replication
+- [[rpo-rto|RPO and RTO]] — Key DR metrics
+- [[data-replication|Data Replication]] — DR relies on replication
 - [[High Availability]] — Related but HA handles smaller-scale failures
 - [[Backup]] — Data backup as a DR component

@@ -35,5 +35,5 @@ Quick UDP Internet Connections combines TLS and transport in one protocol.
 ## Related Concepts
 
 - [[HTTP]] — Previous versions
-- [[HTTP/2]] — Version over TCP
+- [[HTTP 2|HTTP/2]] — Version over TCP
 - [[UDP]] — Transport protocol

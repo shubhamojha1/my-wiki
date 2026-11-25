@@ -71,6 +71,6 @@ Processes require TLB flush + page table switch → more cache misses.
 
 ## Related Concepts
 
-- [[algomaster-Concurrency vs Parallelism]]
-- [[Thread Safety]]
-- [[Race Conditions]]
+- [[algomaster-concurrency-vs-parallelism|algomaster-Concurrency vs Parallelism]]
+- [[thread-safety|Thread Safety]]
+- [[race-conditions|Race Conditions]]

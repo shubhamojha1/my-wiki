@@ -25,7 +25,7 @@ A consensus algorithm must satisfy all four:
 - Nodes may crash at any time
 - Messages may be delayed arbitrarily (in asynchronous models)
 - No global clock; nodes cannot agree on real time
-- The [[FLP Impossibility Result]] proves it cannot be solved deterministically in a fully asynchronous system with even one crash
+- The [[flp-impossibility|FLP Impossibility Result]] proves it cannot be solved deterministically in a fully asynchronous system with even one crash
 
 ## Applications
 
@@ -36,17 +36,17 @@ Consensus is the foundation for many distributed primitives:
 | Leader election | Agree on which node is leader |
 | Atomic broadcast | All nodes deliver the same messages in the same order |
 | Distributed lock | Agree on which process holds the lock |
-| Database transactions | [[Two-Phase Commit]] for coordinating distributed commits |
+| Database transactions | [[two-phase-commit\|Two-Phase Commit]] for coordinating distributed commits |
 | Replication | Log replication in [[Raft]], [[Paxos]], [[Zab]] |
 
 ## Practical Solutions
 
-Real systems escape [[FLP Impossibility Result]] by assuming **partial synchrony** (the network is eventually well-behaved):
+Real systems escape [[flp-impossibility|FLP Impossibility Result]] by assuming **partial synchrony** (the network is eventually well-behaved):
 
 - **[[Paxos]]** — the classic solution; safety always, liveness when timing allows
 - **[[Raft]]** — designed for understandability; leader-based log replication
 - **[[Zab]]** — used in ZooKeeper; optimized for primary-backup replication
-- **[[Two-Phase Commit]]** — simpler but blocking; coordinator is SPOF
+- **[[two-phase-commit|Two-Phase Commit]]** — simpler but blocking; coordinator is SPOF
 
 ## Safety vs. Liveness
 
@@ -54,9 +54,9 @@ Under poor network conditions, practical consensus algorithms prioritize **safet
 
 ## Related Concepts
 
-- [[FLP Impossibility Result]] — proves consensus is impossible in pure async systems
+- [[flp-impossibility|FLP Impossibility Result]] — proves consensus is impossible in pure async systems
 - [[Raft]] — practical consensus algorithm
 - [[Paxos]] — classic consensus algorithm
-- [[CAP Theorem]] — related impossibility result for storage
-- [[Quorum (Distributed)]] — mechanism used to achieve consensus
+- [[cap-theorem|CAP Theorem]] — related impossibility result for storage
+- [[quorum-distributed|Quorum (Distributed)]] — mechanism used to achieve consensus
 - [[Leader Election]] — a specific consensus problem instance

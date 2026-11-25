@@ -67,7 +67,7 @@ ICL emerges at scale and improves sharply at large model sizes (10B+ parameters)
 
 ## Related Concepts
 
-- [[Few-Shot Learning]] — the prompting paradigm ICL enables
+- [[few-shot-learning|Few-Shot Learning]] — the prompting paradigm ICL enables
 - [[Transformer]] — the architecture that makes ICL possible (attention over context)
 - [[Prompt Engineering]] — designing demonstrations that maximize ICL performance
-- [[Self-Supervised Learning]] — how models are pre-trained to be ICL-capable
+- [[self-supervised-learning|Self-Supervised Learning]] — how models are pre-trained to be ICL-capable

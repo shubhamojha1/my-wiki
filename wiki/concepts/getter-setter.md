@@ -111,4 +111,4 @@ Only expose what callers actually need.
 
 ## Related Concepts
 
-[[Encapsulation]], [[Private]], [[Public]], [[Data Validation]]
+[[Encapsulation]], [[Private]], [[Public]], [[data-validation|Data Validation]]

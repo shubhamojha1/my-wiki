@@ -8,17 +8,17 @@ sources: ["https://www.hellointerview.com/learn/system-design/problem-breakdowns
 
 # ZooKeeper
 
-ZooKeeper is a distributed coordination service used for configuration management, service coordination, leader election, and lock-like patterns. In [[Dynamic Rate Limit Configuration]], it is useful because clients can watch configuration znodes and receive notifications when rules change.
+ZooKeeper is a distributed coordination service used for configuration management, service coordination, leader election, and lock-like patterns. In [[dynamic-rate-limit-configuration|Dynamic Rate Limit Configuration]], it is useful because clients can watch configuration znodes and receive notifications when rules change.
 
 ## Rate Limiter Use
 
-For a [[Distributed Rate Limiter]], ZooKeeper can hold rate-limit rules and push updates to API gateways quickly. This avoids waiting for the next polling interval when operators need to reduce or raise limits during incidents, launches, or traffic spikes.
+For a [[distributed-rate-limiter|Distributed Rate Limiter]], ZooKeeper can hold rate-limit rules and push updates to API gateways quickly. This avoids waiting for the next polling interval when operators need to reduce or raise limits during incidents, launches, or traffic spikes.
 
 The trade-off is operational complexity: gateways must handle session loss, missed notifications, partial rollout, and fallback to a cached configuration.
 
 ## Related Concepts
 
-- [[Dynamic Rate Limit Configuration]]
-- [[Distributed Lock]]
-- [[Fencing Token]]
+- [[dynamic-rate-limit-configuration|Dynamic Rate Limit Configuration]]
+- [[distributed-lock|Distributed Lock]]
+- [[fencing-token|Fencing Token]]
 - [[ZAB]]

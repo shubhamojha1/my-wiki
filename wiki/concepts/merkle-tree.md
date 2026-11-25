@@ -45,14 +45,14 @@ Divergences are found in **O(log n)** comparisons, not O(n) full scans.
 ## Use Cases
 
 - **[[Dynamo]]** — anti-entropy replica synchronization using Merkle trees to identify diverged key ranges
-- **[[Gossip Protocol]]** — anti-entropy passes Merkle tree root hashes to detect out-of-sync nodes
+- **[[gossip-protocol|Gossip Protocol]]** — anti-entropy passes Merkle tree root hashes to detect out-of-sync nodes
 - **Git** — commit objects form a Merkle DAG; comparing SHA hashes identifies changed blobs
 - **Blockchain** — transactions are arranged in a Merkle tree; the root (Merkle root) is stored in block headers
 - **Certificate Transparency** — append-only log of TLS certificates uses Merkle trees for tamper evidence
 
 ## Related Concepts
 
-- [[Gossip Protocol]] — uses Merkle trees for anti-entropy
+- [[gossip-protocol|Gossip Protocol]] — uses Merkle trees for anti-entropy
 - [[Dynamo]] — uses Merkle trees for replica repair
 - [[Cryptographic Hash]] — the building block of every node
-- [[Data Replication]] — Merkle trees make replication efficient
+- [[data-replication|Data Replication]] — Merkle trees make replication efficient

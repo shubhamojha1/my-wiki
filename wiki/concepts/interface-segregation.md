@@ -86,4 +86,4 @@ public class ModernAudioPlayer implements AudioPlayer, Downloadable {
 
 ## Related Concepts
 
-[[Interface]], [[SOLID]], [[Liskov Substitution Principle]], [[Single Responsibility Principle]]
+[[Interface]], [[solid-principles|SOLID]], [[Liskov Substitution Principle]], [[Single Responsibility Principle]]

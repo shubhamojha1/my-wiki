@@ -74,6 +74,6 @@ This is why SQL (declarative) outperforms procedural data access.
 
 ## Related Concepts
 
-- [[Relational Model]]
+- [[relational-model|Relational Model]]
 - [[SQL]]
 - [[Query Optimization]]

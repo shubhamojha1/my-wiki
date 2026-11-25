@@ -13,7 +13,7 @@ Event-Driven Architecture (EDA) is a software design pattern where systems detec
 ## How It Works
 
 1. **Event Producers** generate events representing occurrences or state changes
-2. Events are published to an **event broker** (e.g., [[Apache Kafka]])
+2. Events are published to an **event broker** (e.g., [[apache-kafka|Apache Kafka]])
 3. The broker filters, augments, and distributes events to interested consumers
 4. **Event Consumers** react asynchronously — processing, transforming, or triggering downstream actions
 
@@ -28,8 +28,8 @@ Event-Driven Architecture (EDA) is a software design pattern where systems detec
 
 - [[Event Sourcing]] — Recording state changes as immutable event sequences
 - [[CQRS]] — Separating read and write operations for scalability
-- [[Pub/Sub Messaging]] — One-to-many asynchronous event distribution
-- [[Event-Driven Microservices]] — Microservices communicating through events
+- [[pub-sub-messaging|Pub/Sub Messaging]] — One-to-many asynchronous event distribution
+- [[event-driven-microservices|Event-Driven Microservices]] — Microservices communicating through events
 - **Event-Driven Programming (EDP)** — Code-level paradigm for event response
 
 ## Advantages
@@ -48,8 +48,8 @@ Event-Driven Architecture (EDA) is a software design pattern where systems detec
 
 ## Common Technologies
 
-- [[Apache Kafka]] — Distributed event streaming broker
-- [[Apache Flink]] — Stream processing with event-time semantics
+- [[apache-kafka|Apache Kafka]] — Distributed event streaming broker
+- [[apache-flink|Apache Flink]] — Stream processing with event-time semantics
 - [[Confluent]] — Managed EDA platform
 
 ## Use Cases
@@ -59,4 +59,4 @@ E-commerce order processing, IoT data collection, stock trading, real-time analy
 ## Cross-References
 
 - [[Microservices]] — Independent service deployment (often combined with EDA)
-- [[Distributed Commit Log]] — The append-only log underlying Kafka's implementation
+- [[distributed-commit-log|Distributed Commit Log]] — The append-only log underlying Kafka's implementation

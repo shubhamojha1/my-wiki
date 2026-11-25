@@ -18,7 +18,7 @@ A binary relation ≤ is a partial order if:
 - **Antisymmetric**: if `a ≤ b` and `b ≤ a`, then `a = b`
 - **Transitive**: if `a ≤ b` and `b ≤ c`, then `a ≤ c`
 
-Unlike [[Total Order]], partial order does **not** require totality — some pairs `(a, b)` have neither `a ≤ b` nor `b ≤ a`.
+Unlike [[total-order|Total Order]], partial order does **not** require totality — some pairs `(a, b)` have neither `a ≤ b` nor `b ≤ a`.
 
 ## Concurrency
 
@@ -47,14 +47,14 @@ Two branches from a common ancestor have no definite order — they represent di
 Distributed systems inherently produce only a partial order of events because:
 - Nodes observe events locally without global coordination
 - Network communication establishes causal links but not between all events
-- Achieving [[Total Order]] requires coordination (expensive)
+- Achieving [[total-order|Total Order]] requires coordination (expensive)
 
-[[Lamport Clocks]] and [[Vector Clocks]] both capture partial order information. Vector clocks additionally allow detecting whether two events are concurrent.
+[[lamport-clocks|Lamport Clocks]] and [[vector-clocks|Vector Clocks]] both capture partial order information. Vector clocks additionally allow detecting whether two events are concurrent.
 
 ## Related Concepts
 
-- [[Total Order]] — stronger ordering where every pair is comparable
-- [[Lamport Clocks]] — assign timestamps consistent with partial order
-- [[Vector Clocks]] — detect concurrency in partial orders
+- [[total-order|Total Order]] — stronger ordering where every pair is comparable
+- [[lamport-clocks|Lamport Clocks]] — assign timestamps consistent with partial order
+- [[vector-clocks|Vector Clocks]] — detect concurrency in partial orders
 - [[Causal Consistency]] — consistency model based on partial order
 - [[CRDT]] — data structures designed to merge concurrent (unordered) updates

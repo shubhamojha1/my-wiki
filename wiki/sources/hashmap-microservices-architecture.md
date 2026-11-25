@@ -44,9 +44,9 @@ A microservices architecture structures an application as a collection of **loos
 ## Related Wiki Pages
 
 - [[Microservices]] — core concept page
-- [[N-Tier Architecture]] — precursor pattern
-- [[Client-Server Architecture]] — foundational model
-- [[Circuit Breaker Pattern]] — fault tolerance for microservices
-- [[Service Discovery]] — runtime service location
-- [[Distributed Tracing]] — end-to-end request tracking
-- [[Martin Fowler]] — co-author of seminal microservices article
+- [[ntier-architecture|N-Tier Architecture]] — precursor pattern
+- [[client-server-architecture|Client-Server Architecture]] — foundational model
+- [[circuit-breaker-pattern|Circuit Breaker Pattern]] — fault tolerance for microservices
+- [[service-discovery|Service Discovery]] — runtime service location
+- [[distributed-tracing|Distributed Tracing]] — end-to-end request tracking
+- [[martin-fowler|Martin Fowler]] — co-author of seminal microservices article

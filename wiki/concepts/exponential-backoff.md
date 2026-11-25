@@ -36,4 +36,4 @@ delay = base_delay * 2^attempt + random_jitter
 
 ## Use With
 
-Always pair with a max retry limit and a [[Dead Letter Queue]] to handle permanently failing events.
+Always pair with a max retry limit and a [[dead-letter-queue|Dead Letter Queue]] to handle permanently failing events.

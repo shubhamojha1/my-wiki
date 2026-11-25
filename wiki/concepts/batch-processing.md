@@ -8,7 +8,7 @@ sources: ["batch-vs-stream-processing", "offline-processing"]
 
 # Batch Processing
 
-A data processing approach where data is collected over a period of time and processed in bulk at scheduled intervals. One of the two fundamental data processing paradigms, contrasted with [[Stream Processing]].
+A data processing approach where data is collected over a period of time and processed in bulk at scheduled intervals. One of the two fundamental data processing paradigms, contrasted with [[stream-processing|Stream Processing]].
 
 ## Key Characteristics
 
@@ -40,7 +40,7 @@ A data processing approach where data is collected over a period of time and pro
 
 ## Related
 
-- [[Stream Processing]] — The real-time alternative
-- [[Offline Processing]] — Broader category including batch and scheduled workloads
+- [[stream-processing|Stream Processing]] — The real-time alternative
+- [[offline-processing|Offline Processing]] — Broader category including batch and scheduled workloads
 - [[Map-Reduce]] — The processing model underlying Hadoop batch jobs
 - [[ETL]] — Extract, Transform, Load pipelines commonly run as batch jobs

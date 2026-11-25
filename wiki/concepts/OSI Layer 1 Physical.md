@@ -53,7 +53,7 @@ Layer 1  Physical   ← here (bits over wire/air/fiber)
 
 ## Related Concepts
 
-- [[OSI Model]] — the 7-layer framework
-- [[OSI Layer 2: Data Link]] — adds framing and error detection above Layer 1
+- [[algomaster-osi-model|OSI Model]] — the 7-layer framework
+- [[OSI Layer 2 Data Link|OSI Layer 2: Data Link]] — adds framing and error detection above Layer 1
 - [[Parity Bit]] — simple error detection scheme for physical transmission
 - [[CRC]] — stronger error detection used in Ethernet frames

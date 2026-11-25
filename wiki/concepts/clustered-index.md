@@ -45,8 +45,8 @@ Because rows are physically ordered, a range scan like `WHERE id BETWEEN 50 AND 
 
 ## Related Concepts
 
-- [[B+Tree]] — the underlying structure
-- [[Primary Index]] — often implemented as the clustered index
-- [[Secondary Index]] — stores clustered key as row locator
-- [[Database Page]] — physical leaf pages hold the actual rows
-- [[Index-Organized Table]] — Oracle term for clustered index table
+- [[b-tree|B+Tree]] — the underlying structure
+- [[primary-index|Primary Index]] — often implemented as the clustered index
+- [[secondary-index|Secondary Index]] — stores clustered key as row locator
+- [[database-page|Database Page]] — physical leaf pages hold the actual rows
+- [[index-organized-table|Index-Organized Table]] — Oracle term for clustered index table

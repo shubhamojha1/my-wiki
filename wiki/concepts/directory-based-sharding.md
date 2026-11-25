@@ -63,7 +63,7 @@ Direct lookup on every request is too slow. Solutions:
 
 ## Related Concepts
 
-- [[Database Sharding]] — general sharding concepts
-- [[Hash-Based Sharding]] — deterministic, no directory needed
-- [[Shard Key]] — the key looked up in the directory
-- [[Cross-Shard Query]] — still possible if directory routes to multiple shards
+- [[database-sharding|Database Sharding]] — general sharding concepts
+- [[hash-based-sharding|Hash-Based Sharding]] — deterministic, no directory needed
+- [[shard-key|Shard Key]] — the key looked up in the directory
+- [[cross-shard-query|Cross-Shard Query]] — still possible if directory routes to multiple shards

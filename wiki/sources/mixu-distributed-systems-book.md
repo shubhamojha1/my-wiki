@@ -53,4 +53,4 @@ Two consequences of distribution that distributed programming must handle:
 - [[Paxos]] - consensus algorithm
 - [[Raft]] - consensus algorithm
 - [[ZAB]] - Zookeeper atomic broadcast
-- [[Two-Phase Commit]] - distributed transaction protocol
+- [[two-phase-commit|Two-Phase Commit]] - distributed transaction protocol

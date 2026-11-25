@@ -58,5 +58,5 @@ WHERE rank = 2;
 
 ## Related
 
-- [[GROUP BY]] — Collapses rows into groups
+- [[group-by|GROUP BY]] — Collapses rows into groups
 - [[SQL]]

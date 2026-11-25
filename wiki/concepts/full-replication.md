@@ -68,7 +68,7 @@ This limits full replication to write rates the network and replicas can sustain
 
 ## Related Concepts
 
-- [[Primary-Backup Replication]] — topology that uses full replication
-- [[Partial Replication]] — replicate only selected data or hot data
-- [[Replication Lag]] — the delay between primary write and replica visibility
-- [[Database Sharding]] — alternative to handle write scale instead of full replication
+- [[primary-backup-replication|Primary-Backup Replication]] — topology that uses full replication
+- [[partial-replication|Partial Replication]] — replicate only selected data or hot data
+- [[replication-lag|Replication Lag]] — the delay between primary write and replica visibility
+- [[database-sharding|Database Sharding]] — alternative to handle write scale instead of full replication

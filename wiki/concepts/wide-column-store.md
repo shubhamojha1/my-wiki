@@ -33,6 +33,6 @@ A **wide-column store** is a NoSQL database that organizes data into tables with
 
 ## Related
 
-- [[Column Store]] — OLAP-oriented, different architecture
-- [[Document Database]] — Similar flexibility, different storage model
-- [[Key-Value Store]] — Wide-column can be seen as 2D key-value
+- [[column-store|Column Store]] — OLAP-oriented, different architecture
+- [[document-database|Document Database]] — Similar flexibility, different storage model
+- [[key-value-store|Key-Value Store]] — Wide-column can be seen as 2D key-value

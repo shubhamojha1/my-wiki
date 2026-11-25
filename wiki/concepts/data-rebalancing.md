@@ -33,6 +33,6 @@ sources: [algomaster-sharding]
 
 ## Related
 
-- [[Database Sharding]] — General concept
-- [[Consistent Hashing]] — Minimizes remapping during rebalancing
-- [[Cross-Shard Query]] — Related operational challenge
+- [[database-sharding|Database Sharding]] — General concept
+- [[consistent-hashing|Consistent Hashing]] — Minimizes remapping during rebalancing
+- [[cross-shard-query|Cross-Shard Query]] — Related operational challenge

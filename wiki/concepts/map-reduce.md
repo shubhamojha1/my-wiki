@@ -82,4 +82,4 @@ Ad-hoc SQL queries work for small systems but fail when:
 
 ## Related Concepts
 
-[[Offline Processing]], [[Hadoop]], [[Scalability]], [[Horizontal Scalability]]
+[[offline-processing|Offline Processing]], [[Hadoop]], [[Scalability]], [[horizontal-scalability|Horizontal Scalability]]

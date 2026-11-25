@@ -32,5 +32,5 @@ Database → Debezium Connector → Kafka Topic → Downstream Consumers
 ## Related Concepts
 
 - [[Change Data Capture (CDC)]] — The pattern Debezium implements
-- [[Apache Kafka]] — Streaming backbone for Debezium events
+- [[apache-kafka|Apache Kafka]] — Streaming backbone for Debezium events
 - [[Kafka Connect]] — Framework Debezium runs on

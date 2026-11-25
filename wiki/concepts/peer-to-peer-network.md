@@ -25,7 +25,7 @@ Peers discover each other using mechanisms like centralized directories, distrib
 
 ## Advantages
 
-- Resilience: no [[Single Point of Failure]]
+- Resilience: no [[single-point-of-failure|Single Point of Failure]]
 - Cost-effective: no expensive central server infrastructure
 - Efficient resource utilization via distributed load
 - Faster downloads via multi-source fetching (e.g., BitTorrent)
@@ -39,7 +39,7 @@ Peers discover each other using mechanisms like centralized directories, distrib
 - Legal exposure (used for copyright infringement historically)
 - Complex distributed management (addressing, discovery, trust)
 
-## vs [[Client-Server Architecture]]
+## vs [[client-server-architecture|Client-Server Architecture]]
 
 | Aspect | Client-Server | Peer-to-Peer |
 |--------|--------------|--------------|
@@ -61,8 +61,8 @@ Peers discover each other using mechanisms like centralized directories, distrib
 
 ## Related
 
-- [[Client-Server Architecture]] — The contrasting centralized model
+- [[client-server-architecture|Client-Server Architecture]] — The contrasting centralized model
 - [[Decentralized Systems]] — Broader category including P2P
-- [[Gossip Protocol]] — Often used for peer discovery in P2P networks
+- [[gossip-protocol|Gossip Protocol]] — Often used for peer discovery in P2P networks
 - [[Distributed Hash Table]] — Common peer discovery mechanism
 - [[Consensus]] — Used in P2P cryptocurrency networks

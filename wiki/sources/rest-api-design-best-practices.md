@@ -30,7 +30,7 @@ A practical guide to REST API design based on real-world experience building and
 - **Use meaningful status codes**: Never return `200 OK` with error details in body — breaks trust between API and consumers
 - **Be consistent**: Same method should return same status code across all endpoints
 - **Standard pattern**: GET → 200, PUT → 200, POST → 201, PATCH → 200, DELETE → 204
-- **[[HTTP 202 Accepted]]**: Useful when resource will be created asynchronously (e.g., after job completion)
+- **[[http-202|HTTP 202 Accepted]]**: Useful when resource will be created asynchronously (e.g., after job completion)
 - **401 vs 403**: 401 = not authenticated (missing/invalid credentials), 403 = authenticated but no permissions
 
 ### Error Handling

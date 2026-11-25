@@ -43,7 +43,7 @@ When `R + W > N`, every read set and write set must overlap by at least one node
 ## Strict vs. Sloppy Quorum
 
 - **Strict quorum**: Reads and writes must involve exactly the N designated replicas. No substitutions.
-- **[[Sloppy Quorum]]** (Dynamo): Reads/writes use any N healthy nodes; deferred delivery via [[Hinted Handoff]] ensures eventual consistency.
+- **[[sloppy-quorum|Sloppy Quorum]]** (Dynamo): Reads/writes use any N healthy nodes; deferred delivery via [[hinted-handoff|Hinted Handoff]] ensures eventual consistency.
 
 ## Real-World Settings
 
@@ -54,7 +54,7 @@ When `R + W > N`, every read set and write set must overlap by at least one node
 
 ## Related Concepts
 
-- [[Sloppy Quorum]] — quorum with stand-in nodes for higher availability
-- [[CAP Theorem]] — quorum settings affect the C/A trade-off
-- [[Replication (Distributed)]] — the broader replication context
+- [[sloppy-quorum|Sloppy Quorum]] — quorum with stand-in nodes for higher availability
+- [[cap-theorem|CAP Theorem]] — quorum settings affect the C/A trade-off
+- [[replication-distributed|Replication (Distributed)]] — the broader replication context
 - [[Dynamo]] — popularized tunable quorums

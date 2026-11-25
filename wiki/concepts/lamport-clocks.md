@@ -40,7 +40,7 @@ Lamport clocks cannot detect concurrency. If `C(a) < C(b)`, you cannot tell whet
 - `a` happened before `b` (causally related), or
 - `a` and `b` are concurrent (happened independently)
 
-This is the key weakness that [[Vector Clocks]] address.
+This is the key weakness that [[vector-clocks|Vector Clocks]] address.
 
 ## Example
 
@@ -55,13 +55,13 @@ P2 sends at C=2. P1 receives and sets C=max(1,2)+1=3. Now we know the send happe
 ## Use Case
 
 Lamport clocks are the foundation for:
-- [[Vector Clocks]] — per-process counters that detect concurrency
+- [[vector-clocks|Vector Clocks]] — per-process counters that detect concurrency
 - Distributed debugging and logging (ordering events across nodes)
 - Some database systems for ordering transactions
 
 ## Related Concepts
 
-- [[Vector Clocks]] — extension that distinguishes causality from concurrency
-- [[Partial Order]] — the ordering Lamport clocks provide
-- [[Total Order]] — what Lamport clocks cannot fully provide across all processes
+- [[vector-clocks|Vector Clocks]] — extension that distinguishes causality from concurrency
+- [[partial-order|Partial Order]] — the ordering Lamport clocks provide
+- [[total-order|Total Order]] — what Lamport clocks cannot fully provide across all processes
 - [[Causal Consistency]] — consistency model built on happened-before

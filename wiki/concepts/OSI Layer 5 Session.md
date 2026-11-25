@@ -59,8 +59,8 @@ Layer 1  Physical
 
 ## Related Concepts
 
-- [[OSI Model]] — the full 7-layer framework
-- [[OSI Layer 4: Transport]] — provides the underlying connection Session uses
-- [[OSI Layer 6: Presentation]] — data format/encryption layer above Session
+- [[algomaster-osi-model|OSI Model]] — the full 7-layer framework
+- [[OSI Layer 4 Transport|OSI Layer 4: Transport]] — provides the underlying connection Session uses
+- [[OSI Layer 6 Presentation|OSI Layer 6: Presentation]] — data format/encryption layer above Session
 - [[TLS]] — handles session establishment and resumption in modern stacks
-- [[WebSocket]] — maintains a persistent application session
+- [[websockets|WebSocket]] — maintains a persistent application session

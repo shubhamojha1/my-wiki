@@ -16,8 +16,8 @@ HTTP caching operates at three tiers:
 
 | Tier | Examples | Location | Control |
 |------|----------|----------|---------|
-| [[Browser Caching]] | Chrome, Firefox disk cache | Client device | Cache-Control headers |
-| [[Proxy Cache]] | Varnish, Squid, Nginx | Between client and origin | Cache-Control + config |
+| [[browser-caching\|Browser Caching]] | Chrome, Firefox disk cache | Client device | Cache-Control headers |
+| [[proxy-cache\|Proxy Cache]] | Varnish, Squid, Nginx | Between client and origin | Cache-Control + config |
 | [[CDN]] | CloudFront, Akamai, Fastly | Edge servers globally | Cache-Control + management UI |
 
 ## Universal HTTP Semantics
@@ -77,13 +77,13 @@ See [[Cache-Control]] for full details on each directive.
 **Two distinct mechanisms that serve different purposes:**
 
 - **Freshness control** — happens entirely in the cache; based solely on time (`max-age`, `s-maxage`)
-- **Validation** — happens at the origin server; based on [[ETag]] and `Last-Modified` timestamps via [[Conditional Request]]
+- **Validation** — happens at the origin server; based on [[ETag]] and `Last-Modified` timestamps via [[conditional-request|Conditional Request]]
 
 A resource can be **fresh** (within its TTL) but **outdated in content** — the cache will not contact the origin until the timer expires. Setting `max-age=86400` on an HTML page means users may see stale content for up to 24 hours with no way to force a refresh.
 
 ## The Vary Header
 
-The [[Vary Header]] tells caches which request headers were used to generate different representations of the same URI:
+The [[vary-header|Vary Header]] tells caches which request headers were used to generate different representations of the same URI:
 
 ```
 Vary: Accept-Language, Accept-Encoding
@@ -108,4 +108,4 @@ This holds because all proxies implement the same HTTP caching specification tra
 
 ## Related Pages
 
-- [[Browser Caching]], [[Proxy Cache]], [[CDN]], [[Cache-Control]], [[Vary Header]], [[Conditional Request]], [[ETag]], [[Web Caching]], [[Caching]], [[HTTP]], [[Cache Invalidation]], [[DNS Caching]], [[TLS]]
+- [[browser-caching|Browser Caching]], [[proxy-cache|Proxy Cache]], [[CDN]], [[Cache-Control]], [[vary-header|Vary Header]], [[conditional-request|Conditional Request]], [[ETag]], [[web-caching|Web Caching]], [[Caching]], [[HTTP]], [[cache-invalidation|Cache Invalidation]], [[DNS Caching]], [[TLS]]

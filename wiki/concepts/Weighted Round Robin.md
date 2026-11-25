@@ -63,5 +63,5 @@ Server1 receives 5x the traffic of Server2 or Server3.
 
 ## Related Concepts
 
-- [[Load Balancing Algorithms]] — Parent concept
+- [[algomaster-load-balancing-algorithms|Load Balancing Algorithms]] — Parent concept
 - [[Round Robin]] — Basic version without weights

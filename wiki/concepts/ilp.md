@@ -308,7 +308,7 @@ ncu --metrics sm__warps_executed.avg.pct_of_peak_sustained \
 
 ## Related
 
-- [[Instruction Dependencies]] — What limits ILP
-- [[Warp Scheduler]] — Hardware that exploits ILP
+- [[instruction-dependencies|Instruction Dependencies]] — What limits ILP
+- [[warp-scheduler|Warp Scheduler]] — Hardware that exploits ILP
 - [[Occupancy]] — Trade-off with ILP
-- [[Register Spilling]] — When ILP exceeds resources
+- [[register-spilling|Register Spilling]] — When ILP exceeds resources

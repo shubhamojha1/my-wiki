@@ -38,22 +38,22 @@ An architectural style that structures an application as a collection of **loose
 - **Domain-Driven Design** — decompose along domain boundaries
 - **Smart Endpoints, Dumb Pipes** — services are intelligent; communication channels are simple (HTTP/REST or async messaging)
 - **CI/CD** — continuous integration and delivery for each service
-- **Observability** — centralized logging, [[Distributed Tracing]], metrics, health checks
-- **Design for Failure** — [[Circuit Breaker Pattern]], retries, timeouts, bulkheads
+- **Observability** — centralized logging, [[distributed-tracing|Distributed Tracing]], metrics, health checks
+- **Design for Failure** — [[circuit-breaker-pattern|Circuit Breaker Pattern]], retries, timeouts, bulkheads
 - **Service Discovery** — dynamic location of services at runtime ([Service Discovery]])
 
 ## Relationship to Other Patterns
 
-Microservices extend the [[N-Tier Architecture]] concept by fully decomposing the application layer into independently deployable units. They contrast with monolithic architecture where all functionality is deployed as a single unit.
+Microservices extend the [[ntier-architecture|N-Tier Architecture]] concept by fully decomposing the application layer into independently deployable units. They contrast with monolithic architecture where all functionality is deployed as a single unit.
 
 ## See Also
 
-- [[Serverless Architecture]] — serverless as a deployment model for microservices
-- [[Client-Server Architecture]]
-- [[N-Tier Architecture]]
-- [[Service Discovery]]
-- [[Circuit Breaker Pattern]]
-- [[Distributed Tracing]]
+- [[serverless-architecture|Serverless Architecture]] — serverless as a deployment model for microservices
+- [[client-server-architecture|Client-Server Architecture]]
+- [[ntier-architecture|N-Tier Architecture]]
+- [[service-discovery|Service Discovery]]
+- [[circuit-breaker-pattern|Circuit Breaker Pattern]]
+- [[distributed-tracing|Distributed Tracing]]
 - [[API Gateway]]
-- [[Message Queue]]
-- [[Martin Fowler]]
+- [[message-queue|Message Queue]]
+- [[martin-fowler|Martin Fowler]]

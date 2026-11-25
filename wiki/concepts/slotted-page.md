@@ -42,8 +42,8 @@ Deleting a tuple marks its slot as invalid (offset = -1 or a sentinel). The spac
 
 ## Related Concepts
 
-- [[Database Page]] — the fixed-size unit containing the slotted layout
+- [[database-page|Database Page]] — the fixed-size unit containing the slotted layout
 - [[Tuple]] — the row data stored in each slot
-- [[Heap File]] — unordered collection of slotted pages
-- [[Buffer Pool]] — caches pages in memory before writes reach disk
-- [[Frame (Buffer Pool)]] — the in-memory slot that holds one page
+- [[heap-file|Heap File]] — unordered collection of slotted pages
+- [[buffer-pool|Buffer Pool]] — caches pages in memory before writes reach disk
+- [[frame-buffer-pool|Frame (Buffer Pool)]] — the in-memory slot that holds one page

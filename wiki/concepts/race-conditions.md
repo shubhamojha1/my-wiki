@@ -39,6 +39,6 @@ if balance >= withdrawal:  # Check
 
 ## Related
 
-- [[Critical Sections]] — Code where races occur
-- [[Thread Safety]] — Correct behavior
-- [[algomaster-Processes vs Threads]]
+- [[critical-sections|Critical Sections]] — Code where races occur
+- [[thread-safety|Thread Safety]] — Correct behavior
+- [[algomaster-processes-vs-threads|algomaster-Processes vs Threads]]

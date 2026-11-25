@@ -179,9 +179,9 @@ Global Mem:   300-600 ns (60-120x)
 
 ## Related
 
-- [[Memory Coalescing]] — Optimizing global memory access
-- [[Bank Conflicts]] — Shared memory optimization
-- [[Register Spilling]] — When registers overflow
-- [[Computational Intensity]] — Balancing compute and memory
-- [[GPU Deep Learning Guide]] — How memory affects DL performance
-- [[L2 Cache]] — Detailed cache analysis
+- [[memory-coalescing|Memory Coalescing]] — Optimizing global memory access
+- [[bank-conflicts|Bank Conflicts]] — Shared memory optimization
+- [[register-spilling|Register Spilling]] — When registers overflow
+- [[computational-intensity|Computational Intensity]] — Balancing compute and memory
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — How memory affects DL performance
+- [[l2-cache|L2 Cache]] — Detailed cache analysis

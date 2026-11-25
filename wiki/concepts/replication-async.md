@@ -30,13 +30,13 @@ Asynchronous replication (also: lazy, passive, pull) responds immediately and re
 
 ## Risk
 - Divergence possible
-- Reads may return different results ([[Replication Lag]])
+- Reads may return different results ([[replication-lag|Replication Lag]])
 - Global constraints cannot be enforced
-- Primary failure during lag causes data loss (higher [[RPO and RTO|RPO]])
+- Primary failure during lag causes data loss (higher [[rpo-rto|RPO]])
 
 ## Related
 
-- [[Data Replication]] — General concept
-- [[Replication Lag]] — Staleness window
-- [[RPO and RTO]] — Recovery metrics
-- [[Synchronous Replication]] — Alternative approach
+- [[data-replication|Data Replication]] — General concept
+- [[replication-lag|Replication Lag]] — Staleness window
+- [[rpo-rto|RPO and RTO]] — Recovery metrics
+- [[replication-sync|Synchronous Replication]] — Alternative approach

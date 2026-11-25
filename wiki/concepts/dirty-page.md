@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Dirty Page
 
-A **dirty page** is a database page that has been modified in the [[Buffer Pool]] (RAM) but whose changes have not yet been written back to disk. The on-disk version is stale; the in-memory version is authoritative until flushed.
+A **dirty page** is a database page that has been modified in the [[buffer-pool|Buffer Pool]] (RAM) but whose changes have not yet been written back to disk. The on-disk version is stale; the in-memory version is authoritative until flushed.
 
 ## Lifecycle
 
@@ -59,8 +59,8 @@ Most production DBMSes use **Steal + No-Force** with WAL for maximum performance
 
 ## Related Concepts
 
-- [[Buffer Pool]] — holds dirty pages in RAM
-- [[Page Table]] — tracks the dirty flag per frame
+- [[buffer-pool|Buffer Pool]] — holds dirty pages in RAM
+- [[page-table|Page Table]] — tracks the dirty flag per frame
 - [[Write-Ahead Logging]] — WAL must reach disk before the dirty page does
 - [[Checkpoint]] — the event that flushes all dirty pages and truncates the WAL
-- [[Frame (Buffer Pool)]] — the memory slot containing the dirty page
+- [[frame-buffer-pool|Frame (Buffer Pool)]] — the memory slot containing the dirty page

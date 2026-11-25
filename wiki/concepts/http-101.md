@@ -42,4 +42,4 @@ The `Sec-WebSocket-Key` / `Sec-WebSocket-Accept` exchange prevents caching proxi
 - [[WebSockets]] — the protocol established after HTTP 101
 - [[HTTP]] — the protocol that initiates the upgrade
 - [[TCP]] — the underlying connection that is repurposed
-- [[Frame (WebSocket)]] — the data unit used after the upgrade
+- [[frame-websocket|Frame (WebSocket)]] — the data unit used after the upgrade

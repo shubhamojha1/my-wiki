@@ -29,7 +29,7 @@ For abuse:
 
 - Temporarily block IPs or API keys after repeated limit violations.
 - Use upstream DDoS protection such as Cloudflare or AWS Shield.
-- Filter malicious traffic before it reaches the [[Distributed Rate Limiter]].
+- Filter malicious traffic before it reaches the [[distributed-rate-limiter|Distributed Rate Limiter]].
 
 ## Design Note
 
@@ -38,6 +38,6 @@ IP-based rate limits should account for shared IPs. Authenticated user or API-ke
 ## Related Concepts
 
 - [[Rate Limiting]]
-- [[Distributed Rate Limiter]]
-- [[Redis Cluster]]
+- [[distributed-rate-limiter|Distributed Rate Limiter]]
+- [[redis-cluster|Redis Cluster]]
 - [[DDoS Protection]]

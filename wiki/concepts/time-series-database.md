@@ -77,6 +77,6 @@ GROUP BY bucket, host ORDER BY bucket;
 
 ## Related Concepts
 
-- [[Wide-Column Store]] — Cassandra used at scale for time-series data
+- [[wide-column-store|Wide-Column Store]] — Cassandra used at scale for time-series data
 - [[OLAP]] — analytical workloads share window-query patterns with TSDB
-- [[Data Compression]] — essential for TSDB efficiency (Gorilla, delta-of-delta)
+- [[data-compression|Data Compression]] — essential for TSDB efficiency (Gorilla, delta-of-delta)

@@ -19,7 +19,7 @@ Command Query Responsibility Segregation (CQRS) is a pattern that separates read
 
 ## Relationship to Event-Driven Architecture
 
-CQRS is commonly paired with [[Event Sourcing]] in [[Event-Driven Architecture]] systems. Events captured by event sourcing feed into CQRS, where the write model processes commands and produces events, while read models consume those events to build optimized query projections.
+CQRS is commonly paired with [[Event Sourcing]] in [[event-driven-architecture|Event-Driven Architecture]] systems. Events captured by event sourcing feed into CQRS, where the write model processes commands and produces events, while read models consume those events to build optimized query projections.
 
 ## Benefits
 
@@ -37,5 +37,5 @@ CQRS is commonly paired with [[Event Sourcing]] in [[Event-Driven Architecture]]
 ## Related
 
 - [[Event Sourcing]] — Often used together with CQRS
-- [[Event-Driven Architecture]] — The architectural context for CQRS usage
-- [[Apache Kafka]] — Commonly used as the event bus bridging commands and queries
+- [[event-driven-architecture|Event-Driven Architecture]] — The architectural context for CQRS usage
+- [[apache-kafka|Apache Kafka]] — Commonly used as the event bus bridging commands and queries

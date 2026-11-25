@@ -62,7 +62,7 @@ A French user traveling to the US still has their data on the EU shard. Solution
 
 ## Related Concepts
 
-- [[Database Sharding]] — general sharding concepts
-- [[Range-Based Sharding]] — often combined with geo (region + range within region)
-- [[Hash-Based Sharding]] — alternative that prioritizes even distribution
-- [[Cross-Shard Query]] — challenge that arises with any sharding approach
+- [[database-sharding|Database Sharding]] — general sharding concepts
+- [[range-based-sharding|Range-Based Sharding]] — often combined with geo (region + range within region)
+- [[hash-based-sharding|Hash-Based Sharding]] — alternative that prioritizes even distribution
+- [[cross-shard-query|Cross-Shard Query]] — challenge that arises with any sharding approach

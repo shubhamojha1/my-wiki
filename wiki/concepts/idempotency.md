@@ -25,10 +25,10 @@ In distributed systems, network failures are common. If a client times out waiti
 
 ## Implementation Strategies
 
-1. **[[Idempotency Key]]** — Client sends unique ID; server tracks and deduplicates
+1. **[[idempotency-key|Idempotency Key]]** — Client sends unique ID; server tracks and deduplicates
 2. **[[Upsert]]** — Database operation that updates if exists or inserts if new
 3. **Unique Constraints** — DB-level prevention of duplicate entries
-4. **Message Deduplication** — Log of processed message IDs in [[Message Queue]] systems
+4. **Message Deduplication** — Log of processed message IDs in [[message-queue|Message Queue]] systems
 
 ## Challenges
 
@@ -40,7 +40,7 @@ In distributed systems, network failures are common. If a client times out waiti
 ## Best Practices
 
 - Design for idempotency from the start
-- Use [[Exponential Backoff]] for retries
+- Use [[exponential-backoff|Exponential Backoff]] for retries
 - Use locks or optimistic concurrency control for concurrent safety
 - Document idempotent operations in API specs
 - Test with simulated network failures and concurrent requests

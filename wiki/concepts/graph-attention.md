@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Graph Attention
 
-**Graph attention** is a [[Graph Neural Network]] aggregation strategy that assigns learned importance weights to each neighbor during message passing, rather than treating all neighbors equally (as in [[Graph Convolution]]).
+**Graph attention** is a [[graph-neural-network|Graph Neural Network]] aggregation strategy that assigns learned importance weights to each neighbor during message passing, rather than treating all neighbors equally (as in [[graph-convolution|Graph Convolution]]).
 
 ## Motivation
 
@@ -65,8 +65,8 @@ Graph attention is a special case of message passing; GCN convolution is a speci
 
 ## Related Concepts
 
-- [[Graph Neural Network]] — the parent framework
-- [[Graph Convolution]] — fixed-weight alternative
-- [[Message Passing]] — the general mechanism GAT instantiates
-- [[Multi-Head Attention]] — the attention mechanism adapted for graphs
+- [[graph-neural-network|Graph Neural Network]] — the parent framework
+- [[graph-convolution|Graph Convolution]] — fixed-weight alternative
+- [[message-passing|Message Passing]] — the general mechanism GAT instantiates
+- [[multi-head-attention|Multi-Head Attention]] — the attention mechanism adapted for graphs
 - [[Self-Attention]] — the underlying operation

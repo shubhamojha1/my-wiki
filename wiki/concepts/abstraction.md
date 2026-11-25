@@ -59,4 +59,4 @@ public class S3Storage extends CloudStorage {
 
 ## Related Concepts
 
-[[Interface]], [[Abstract Class]], [[Encapsulation]], [[Polymorphism]]
+[[Interface]], [[abstract-class|Abstract Class]], [[Encapsulation]], [[Polymorphism]]

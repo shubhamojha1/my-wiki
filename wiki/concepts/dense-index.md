@@ -47,8 +47,8 @@ A lookup for key K requires only one index traversal (O(log n) in the B-tree) fo
 
 ## Related Concepts
 
-- [[Sparse Index]] — one entry per block; requires sorted data
-- [[Database Index]] — general index concepts
-- [[Secondary Index]] — always dense (no sort order to exploit)
-- [[B+Tree]] — its leaf level is a dense index
-- [[Partial Index]] — dense over a row subset
+- [[sparse-index|Sparse Index]] — one entry per block; requires sorted data
+- [[database-index|Database Index]] — general index concepts
+- [[secondary-index|Secondary Index]] — always dense (no sort order to exploit)
+- [[b-tree|B+Tree]] — its leaf level is a dense index
+- [[partial-index|Partial Index]] — dense over a row subset

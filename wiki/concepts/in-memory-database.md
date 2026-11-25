@@ -38,6 +38,6 @@ An **in-memory database** stores data primarily in main memory (RAM) rather than
 
 ## Related
 
-- [[Key-Value Store]] — Many in-memory DBs use key-value model
-- [[In-Memory Cache]] — Same principle, focused on caching
+- [[key-value-store|Key-Value Store]] — Many in-memory DBs use key-value model
+- [[in-memory-cache|In-Memory Cache]] — Same principle, focused on caching
 - [[Redis]] — Leading in-memory data structure store

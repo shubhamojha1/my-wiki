@@ -63,7 +63,7 @@ True exactly-once delivery (the message system guarantees it arrives exactly onc
 ## Related Concepts
 
 - [[Idempotency]] — the general property
-- [[Idempotency Key]] — the unique identifier tracked per operation
-- [[Deduplication Store]] — the data structure holding processed IDs
-- [[Dead Letter Queue]] — handles events that fail even after dedup/retry
+- [[idempotency-key|Idempotency Key]] — the unique identifier tracked per operation
+- [[deduplication-store|Deduplication Store]] — the data structure holding processed IDs
+- [[dead-letter-queue|Dead Letter Queue]] — handles events that fail even after dedup/retry
 - [[Webhooks]] — a common source of at-least-once event delivery

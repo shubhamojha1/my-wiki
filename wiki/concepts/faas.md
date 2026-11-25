@@ -13,7 +13,7 @@ A cloud computing paradigm that enables developers to deploy individual **functi
 
 ## Core Concept
 
-FaaS is the execution model at the heart of [[Serverless Architecture]]. Developers write functions that are triggered by events (HTTP requests, file uploads, database changes, scheduled tasks) and the cloud provider automatically provisions compute resources, executes the function, scales it based on demand, and releases resources when done.
+FaaS is the execution model at the heart of [[serverless-architecture|Serverless Architecture]]. Developers write functions that are triggered by events (HTTP requests, file uploads, database changes, scheduled tasks) and the cloud provider automatically provisions compute resources, executes the function, scales it based on demand, and releases resources when done.
 
 ## Key Characteristics
 
@@ -41,6 +41,6 @@ FaaS is the execution model at the heart of [[Serverless Architecture]]. Develop
 
 ## See Also
 
-- [[Serverless Architecture]]
+- [[serverless-architecture|Serverless Architecture]]
 - [[Microservices]]
-- [[Event-Driven Architecture]]
+- [[event-driven-architecture|Event-Driven Architecture]]

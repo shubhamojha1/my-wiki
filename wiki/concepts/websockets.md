@@ -14,8 +14,8 @@ A communication protocol for full-duplex, bidirectional communication over a sin
 
 WebSocket connection begins with an [[HTTP]] handshake:
 1. Client sends HTTP GET request with `Upgrade: websocket` header
-2. Server responds with [[HTTP 101]] (Switching Protocols)
-3. Connection upgrades to WebSocket protocol; both parties send [[Frame (WebSocket)]] messages
+2. Server responds with [[http-101|HTTP 101]] (Switching Protocols)
+3. Connection upgrades to WebSocket protocol; both parties send [[frame-websocket|Frame (WebSocket)]] messages
 
 ## Advantages
 - **Persistent connection** — No reconnection overhead per message
@@ -63,7 +63,7 @@ WebSocket connection begins with an [[HTTP]] handshake:
 - **Socket.io** — Library abstracting WebSockets with automatic fallback to long polling for cross-browser compatibility.
 
 ## See Also
-- [[Frame (WebSocket)]]
-- [[HTTP 101]]
+- [[frame-websocket|Frame (WebSocket)]]
+- [[http-101|HTTP 101]]
 - [[Polling]]
 - [[Long-Polling]]

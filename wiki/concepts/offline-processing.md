@@ -36,10 +36,10 @@ Processing that must occur periodically:
 
 ## Enabling Technologies
 
-- [[Message Queue]] — Decouples producers from consumers
-- [[Scheduling Periodic Tasks]] — Cron + queue workers
+- [[message-queue|Message Queue]] — Decouples producers from consumers
+- [[scheduling-periodic-tasks|Scheduling Periodic Tasks]] — Cron + queue workers
 - [[Map-Reduce]] — Large-scale batch processing
 
 ## Related Concepts
 
-[[Message Queue]], [[Scheduling Periodic Tasks]], [[Map-Reduce]], [[Scalability]], [[Batch Processing]]
+[[message-queue|Message Queue]], [[scheduling-periodic-tasks|Scheduling Periodic Tasks]], [[Map-Reduce]], [[Scalability]], [[batch-processing|Batch Processing]]

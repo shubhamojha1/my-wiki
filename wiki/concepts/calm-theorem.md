@@ -46,12 +46,12 @@ This means:
 
 ## Bloom Language
 
-[[Bloom Language]] is a Ruby DSL built on CALM. It uses static analysis to identify which parts of a program are monotonic (coordination-free) and flags non-monotonic "points of order" that require coordination. This lets developers minimize coordination to only what is strictly necessary.
+[[bloom-language|Bloom Language]] is a Ruby DSL built on CALM. It uses static analysis to identify which parts of a program are monotonic (coordination-free) and flags non-monotonic "points of order" that require coordination. This lets developers minimize coordination to only what is strictly necessary.
 
 ## Related Concepts
 
 - [[CRDT]] — monotonic data structures that embody CALM
-- [[Bloom Language]] — language designed around CALM analysis
-- [[Eventual Consistency]] — the consistency model achievable by monotonic programs
+- [[bloom-language|Bloom Language]] — language designed around CALM analysis
+- [[eventual-consistency|Eventual Consistency]] — the consistency model achievable by monotonic programs
 - [[Consensus]] — required for non-monotonic computations
-- [[Relational Algebra]] — monotonic operations (selection, projection, join, union)
+- [[relational-algebra|Relational Algebra]] — monotonic operations (selection, projection, join, union)

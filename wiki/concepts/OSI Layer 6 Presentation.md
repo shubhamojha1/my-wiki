@@ -34,7 +34,7 @@ sources: ["algomaster-osi-model"]
 
 ## Related Concepts
 
-- [[OSI Model]] — The 7-layer framework this layer belongs to
+- [[algomaster-osi-model|OSI Model]] — The 7-layer framework this layer belongs to
 - [[TLS]] — Transport Layer Security
-- [[OSI Layer 5: Session]] — The layer below
-- [[OSI Layer 7: Application]] — The layer above
+- [[OSI Layer 5 Session|OSI Layer 5: Session]] — The layer below
+- [[OSI Layer 7 Application|OSI Layer 7: Application]] — The layer above

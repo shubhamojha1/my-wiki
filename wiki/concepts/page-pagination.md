@@ -23,7 +23,7 @@ GET /books?page=1&page_size=10
 
 Returns items 1–10. Next page: `page=2&page_size=10` returns items 11–20.
 
-## Combined with [[Query String Filtering]]
+## Combined with [[query-string-filtering|Query String Filtering]]
 
 ```
 GET /books?published=true&page=2&page_size=10
@@ -39,11 +39,11 @@ GET /books?published=true&page=2&page_size=10
 - Items may shift between pages if data changes during pagination
 
 ## Alternatives
-- [[Cursor-Based Pagination]] — better for real-time data, no page shifting
+- [[cursor-based-pagination|Cursor-Based Pagination]] — better for real-time data, no page shifting
 - **Offset pagination**: `offset` + `limit` (similar but 0-indexed)
 
 ## Related Concepts
 
-- [[Cursor-Based Pagination]] — the alternative for high-write/real-time datasets
-- [[Query String Filtering]] — often combined with pagination parameters
+- [[cursor-based-pagination|Cursor-Based Pagination]] — the alternative for high-write/real-time datasets
+- [[query-string-filtering|Query String Filtering]] — often combined with pagination parameters
 - [[REST API]] — the usual context for this pattern

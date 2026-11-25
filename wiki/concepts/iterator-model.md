@@ -62,7 +62,7 @@ Modern analytical databases (DuckDB, Velox) use vectorized execution with batche
 
 ## Related Concepts
 
-- [[Query Plan]] — the tree of iterator operators
+- [[query-plan|Query Plan]] — the tree of iterator operators
 - [[Vectorized Execution]] — the modern batch-oriented evolution
-- [[Hash Join]] — common pipeline-breaking operator
-- [[Sequential Scan]] — the leaf iterator reading pages from disk
+- [[hash-join|Hash Join]] — common pipeline-breaking operator
+- [[sequential-scan|Sequential Scan]] — the leaf iterator reading pages from disk

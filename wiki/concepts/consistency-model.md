@@ -29,7 +29,7 @@ Implemented via consensus protocols like [[Paxos]] and [[Raft]].
 ### Trade-offs
 - Simple application logic, predictable behavior
 - Higher latency (coordination overhead)
-- Reduced availability during network partitions ([[CAP Theorem]])
+- Reduced availability during network partitions ([[cap-theorem|CAP Theorem]])
 
 ### When to Use
 Banking, inventory management, distributed locking, unique ID generation — any system where inconsistencies cause incorrect decisions or data loss.
@@ -79,7 +79,7 @@ Stronger guarantees within an eventually consistent system:
 
 ## Related
 
-- [[Eventual Consistency]] — Detailed model
-- [[CAP Theorem]] — The consistency/availability trade-off
+- [[eventual-consistency|Eventual Consistency]] — Detailed model
+- [[cap-theorem|CAP Theorem]] — The consistency/availability trade-off
 - [[CRDT]] — Conflict-free data types for eventual consistency
 - [[Paxos]], [[Raft]] — Consensus protocols for strong consistency

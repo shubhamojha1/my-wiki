@@ -358,9 +358,9 @@ Uses CUTLASS primitives for:
 
 ## Related
 
-- [[FlashAttention-2]] — Previous version
-- [[Warp Specialization]] — Producer-consumer asynchrony
-- [[GEMM-Softmax Overlap]] — Pingpong scheduling
-- [[FP8 Attention]] — Low-precision techniques
+- [[wiki/concepts/flash-attention-2|FlashAttention-2]] — Previous version
+- [[warp-specialization|Warp Specialization]] — Producer-consumer asynchrony
+- [[gemm-softmax-overlap|GEMM-Softmax Overlap]] — Pingpong scheduling
+- [[fp8-attention|FP8 Attention]] — Low-precision techniques
 - [[TMA]] — Tensor Memory Accelerator
 - [[WGMMA]] — Warpgroup Matrix Multiply-Accumulate

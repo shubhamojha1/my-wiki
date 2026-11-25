@@ -54,4 +54,4 @@ public class ImageProcessor {
 
 ## Related Principles
 
-[[DRY Principle]], [[KISS Principle]]
+[[dry-principle|DRY Principle]], [[kiss-principle|KISS Principle]]

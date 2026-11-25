@@ -31,7 +31,7 @@ GET /books?author=Cagan&genre=fiction
 GET /books?min_price=10&max_price=50
 ```
 
-## Combined with [[Page Pagination]]
+## Combined with [[page-pagination|Page Pagination]]
 
 ```
 GET /books?published=true&page=2&page_size=10

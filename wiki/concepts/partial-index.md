@@ -54,11 +54,11 @@ The optimizer can use a partial index for a query **only if the query's WHERE cl
 |-----------|--------|------|---------|
 | Full index | All rows | Large | General queries |
 | Partial index | Filtered rows | Small | Specific high-frequency queries |
-| [[Filtered Index]] | Same as partial | Small | Term used in SQL Server |
+| [[filtered-index\|Filtered Index]] | Same as partial | Small | Term used in SQL Server |
 
 ## Related Concepts
 
-- [[Database Index]] — general concept
-- [[Filtered Index]] — SQL Server terminology for same concept
+- [[database-index|Database Index]] — general concept
+- [[filtered-index|Filtered Index]] — SQL Server terminology for same concept
 - [[B-Tree]] — typical underlying structure
-- [[Covering Index]] — another optimization; includes query columns in index
+- [[covering-index|Covering Index]] — another optimization; includes query columns in index

@@ -9,7 +9,7 @@ sources: [algomaster-bloom-filters]
 
 # Counting Bloom Filter
 
-A **Counting Bloom Filter (CBF)** extends the standard [[Bloom Filter]] by replacing each single bit with a small integer counter (typically 3–4 bits). This enables **deletion**, which a standard Bloom Filter cannot support.
+A **Counting Bloom Filter (CBF)** extends the standard [[bloom-filter|Bloom Filter]] by replacing each single bit with a small integer counter (typically 3–4 bits). This enables **deletion**, which a standard Bloom Filter cannot support.
 
 ## Why Standard Bloom Filters Can't Delete
 
@@ -53,5 +53,5 @@ With 4-bit counters: max count per position = 15. Counter overflow (inserting th
 
 ## Related Concepts
 
-- [[Bloom Filter]] — the standard filter CBF extends
-- [[Deduplication Store]] — alternative for exact membership (no false positives)
+- [[bloom-filter|Bloom Filter]] — the standard filter CBF extends
+- [[deduplication-store|Deduplication Store]] — alternative for exact membership (no false positives)

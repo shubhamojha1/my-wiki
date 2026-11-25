@@ -42,5 +42,5 @@ Kafka implements this via:
 
 ## See Also
 
-- [[Apache Kafka]]
+- [[apache-kafka|Apache Kafka]]
 - [[Log Processing]]

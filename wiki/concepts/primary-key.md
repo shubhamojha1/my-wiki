@@ -43,6 +43,6 @@ Most DBMSs support auto-generated primary keys:
 
 ## Related
 
-- [[Foreign Key]] — References primary key in another table
-- [[Relational Model]]
-- [[Relational Algebra]]
+- [[foreign-key|Foreign Key]] — References primary key in another table
+- [[relational-model|Relational Model]]
+- [[relational-algebra|Relational Algebra]]

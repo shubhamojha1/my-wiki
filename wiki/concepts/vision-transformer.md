@@ -58,5 +58,5 @@ Image (224×224) → 14×14 grid of 16×16 patches (196 tokens)
 
 - [[Transformer]] — the base architecture
 - [[Self-Attention]] — the core mechanism
-- [[Multi-Head Attention]] — used in each transformer block
-- [[Positional Encoding]] — required since patches have no order
+- [[multi-head-attention|Multi-Head Attention]] — used in each transformer block
+- [[positional-encoding|Positional Encoding]] — required since patches have no order

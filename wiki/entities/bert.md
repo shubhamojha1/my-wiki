@@ -31,5 +31,5 @@ created: 2026-04-23
 ## Related
 
 - [[Transformer]] — Architecture
-- [[Self-Supervised Learning]] — Pretraining
+- [[self-supervised-learning|Self-Supervised Learning]] — Pretraining
 - [[GPT]] — Different approach (decoder-only)

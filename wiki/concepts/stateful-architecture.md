@@ -15,7 +15,7 @@ A system design where the server retains client or process data (state) across m
 ### Sticky Sessions
 Load balancer pins a client to a specific server after the first request, using in-memory session storage on that server.
 
-**Trade-off**: Simple but creates a [[Single Point of Failure]] — if the server fails, the user's session data is lost. Inflexible for scaling (can't redistribute traffic).
+**Trade-off**: Simple but creates a [[single-point-of-failure|Single Point of Failure]] — if the server fails, the user's session data is lost. Inflexible for scaling (can't redistribute traffic).
 
 ### Centralized Session Store
 Session data lives in an external shared store (e.g., [[Redis]]). Any server can handle any request by reading/writing to the shared store.
@@ -38,7 +38,7 @@ Session data lives in an external shared store (e.g., [[Redis]]). Any server can
 - Messaging apps (WhatsApp, Slack: active sessions, message history)
 
 ## Related
-- [[Stateless Architecture]] — The contrasting design
-- [[Session Management]] — Techniques for handling state at scale
+- [[stateless-architecture|Stateless Architecture]] — The contrasting design
+- [[session-management|Session Management]] — Techniques for handling state at scale
 - [[Redis]] — Common centralized session store
-- [[System Design Trade-Offs]] — Trade-off #10: Stateful vs Stateless
+- [[system-design-trade-offs|System Design Trade-Offs]] — Trade-off #10: Stateful vs Stateless

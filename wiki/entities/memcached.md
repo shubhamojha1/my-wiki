@@ -59,4 +59,4 @@ Memory access is orders of magnitude faster than disk access. A typical Memcache
 
 ## Related Concepts
 
-[[In-Memory Cache]], [[Caching]], [[LRU]], [[Cache Invalidation]], [[Application Caching]], [[Read-Through Cache]]
+[[in-memory-cache|In-Memory Cache]], [[Caching]], [[LRU]], [[cache-invalidation|Cache Invalidation]], [[application-caching|Application Caching]], [[read-through-cache|Read-Through Cache]]

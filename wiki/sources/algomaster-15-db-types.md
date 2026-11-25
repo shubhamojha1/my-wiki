@@ -18,16 +18,16 @@ A survey of 15 database types covering their data models, use cases, examples, a
 
 ## Types Covered
 
-- [[Relational Model|Relational (RDBMS)]] — Tables with SQL, ACID, foreign keys
-- [[Key-Value Store]] — Simple key-value pairs, high throughput
-- [[Document Database]] — Semi-structured JSON/BSON documents
-- [[Graph Database]] — Nodes, edges, and traversals
-- [[Wide-Column Store]] — Dynamic columns, distributed at scale
-- [[In-Memory Database]] — RAM-resident for microsecond latency
-- [[Time-Series Database]] — Timestamped data points
+- [[relational-model|Relational (RDBMS)]] — Tables with SQL, ACID, foreign keys
+- [[key-value-store|Key-Value Store]] — Simple key-value pairs, high throughput
+- [[document-database|Document Database]] — Semi-structured JSON/BSON documents
+- [[graph-database|Graph Database]] — Nodes, edges, and traversals
+- [[wide-column-store|Wide-Column Store]] — Dynamic columns, distributed at scale
+- [[in-memory-database|In-Memory Database]] — RAM-resident for microsecond latency
+- [[time-series-database|Time-Series Database]] — Timestamped data points
 - Object-Oriented Database — Objects with attributes and methods
 - Blob Datastore — Large unstructured binary data
 - Ledger Database — Immutable append-only records
 - Hierarchical Database — Tree-structured parent-child records
-- [[Vector Database]] — High-dimensional similarity search
-- [[Embedded Database]] — Tightly integrated into applications
+- [[vector-database|Vector Database]] — High-dimensional similarity search
+- [[embedded-database|Embedded Database]] — Tightly integrated into applications

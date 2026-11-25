@@ -30,7 +30,7 @@ In Facebook's live video architecture (2015):
 
 ### Request Coalescing at the Edge
 
-When a live video segment is not yet in cache (first request for a new segment), the edge cache uses **request coalescing** to prevent a [[Cache Stampede]]:
+When a live video segment is not yet in cache (first request for a new segment), the edge cache uses **request coalescing** to prevent a [[cache-stampede|Cache Stampede]]:
 
 1. First request arrives → cache miss → forwarded to origin
 2. Subsequent requests for same segment → **queued at edge**
@@ -40,7 +40,7 @@ When a live video segment is not yet in cache (first request for a new segment),
 
 ## Edge Cache vs Browser Cache vs Proxy Cache
 
-| Aspect | Edge Cache | [[Browser Caching\|Browser Cache]] | [[Proxy Cache]] |
+| Aspect | Edge Cache | [[browser-caching\|Browser Cache]] | [[proxy-cache\|Proxy Cache]] |
 |--------|-----------|-------------------|-----------------|
 | Location | Edge data centers worldwide | User's device | Near origin servers |
 | Serves | All users in a region | Single user | Local app servers |
@@ -63,4 +63,4 @@ When a live video segment is not yet in cache (first request for a new segment),
 
 ## Related Pages
 
-- [[CDN]], [[Cache Stampede]], [[Proxy Cache]], [[Browser Caching]], [[Caching]], [[Amazon CloudFront]]
+- [[CDN]], [[cache-stampede|Cache Stampede]], [[proxy-cache|Proxy Cache]], [[browser-caching|Browser Caching]], [[Caching]], [[amazon-cloudfront|Amazon CloudFront]]

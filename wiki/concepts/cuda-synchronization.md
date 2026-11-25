@@ -311,7 +311,7 @@ cudaThreadSynchronize();
 
 ## Related
 
-- [[Shared Memory]] — Where inter-thread communication happens
-- [[Atomic Operations]] — For fine-grained synchronization
-- [[Warp Scheduler]] — Related to thread scheduling
+- [[shared-memory|Shared Memory]] — Where inter-thread communication happens
+- [[atomic-operations|Atomic Operations]] — For fine-grained synchronization
+- [[warp-scheduler|Warp Scheduler]] — Related to thread scheduling
 - [[Deadlock]] — Synchronization pitfall

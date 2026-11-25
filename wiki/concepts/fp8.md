@@ -179,7 +179,7 @@ FP8 training is **emerging but not yet mainstream**:
 ## Related
 
 - [[BF16]] — More stable alternative
-- [[Tensor Cores]] — FP8 hardware support
+- [[tensor-cores|Tensor Cores]] — FP8 hardware support
 - [[H100]] — Best FP8 performance
-- [[RTX 4090]] — Consumer FP8 option
-- [[GPU Deep Learning Guide]] — Source analysis
+- [[rtx-4090|RTX 4090]] — Consumer FP8 option
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Source analysis

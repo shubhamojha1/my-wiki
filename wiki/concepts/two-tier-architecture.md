@@ -37,7 +37,7 @@ Suitable for internal tools or apps with a small user base and limited traffic.
 
 ## See Also
 
-- [[One-Tier Architecture]]
-- [[Three-Tier Architecture]]
-- [[N-Tier Architecture]]
-- [[Client-Server Architecture]]
+- [[one-tier-architecture|One-Tier Architecture]]
+- [[three-tier-architecture|Three-Tier Architecture]]
+- [[ntier-architecture|N-Tier Architecture]]
+- [[client-server-architecture|Client-Server Architecture]]

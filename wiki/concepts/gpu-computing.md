@@ -54,5 +54,5 @@ GPUs evolved from fixed-function graphics pipelines to programmable shader-based
 ## Related
 
 - [[CUDA]] — Primary platform for GPU computing (NVIDIA)
-- [[Kernel (GPU)]] — Parallel functions executed on GPU
-- [[CS 179: Introduction to GPU Programming - Lecture 1]] — Course introducing these concepts
+- [[kernel-gpu|Kernel (GPU)]] — Parallel functions executed on GPU
+- [[cs179_2026_lec01|CS 179: Introduction to GPU Programming - Lecture 1]] — Course introducing these concepts

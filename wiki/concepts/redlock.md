@@ -30,10 +30,10 @@ sources: [kleppmann-distributed-locking]
 ## Recommendation
 
 - For **efficiency** locks: single Redis node (SET NX) — simpler, cheaper
-- For **correctness** locks: use [[ZooKeeper]]/[[etcd]] with [[Fencing Token|fencing tokens]]
+- For **correctness** locks: use [[ZooKeeper]]/[[etcd]] with [[fencing-token|fencing tokens]]
 
 ## Related
 
-- [[Distributed Lock]] — General locking concept
-- [[Fencing Token]] — Missing feature in Redlock
+- [[distributed-lock|Distributed Lock]] — General locking concept
+- [[fencing-token|Fencing Token]] — Missing feature in Redlock
 - [[Redis]] — Platform Redlock is built on

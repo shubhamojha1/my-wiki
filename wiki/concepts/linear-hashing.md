@@ -36,6 +36,6 @@ created: 2026-04-23
 
 ## Related
 
-- [[Hash Table]] — General category
-- [[Extendible Hashing]] — Alternative dynamic scheme
-- [[Chained Hashing]] — Basis for implementation
+- [[hash-table|Hash Table]] — General category
+- [[extendible-hashing|Extendible Hashing]] — Alternative dynamic scheme
+- [[chained-hashing|Chained Hashing]] — Basis for implementation

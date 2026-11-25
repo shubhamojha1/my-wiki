@@ -44,5 +44,5 @@ Epochs solve the **split-brain** problem: when a network partition causes a new 
 - [[Consensus]] — the problem epochs help solve
 - [[Raft]] — uses terms as epochs
 - [[Paxos]] — uses ballot numbers similarly
-- [[Lamport Clocks]] — another mechanism for logical time ordering
+- [[lamport-clocks|Lamport Clocks]] — another mechanism for logical time ordering
 - [[Leader Election]] — the process by which epochs change

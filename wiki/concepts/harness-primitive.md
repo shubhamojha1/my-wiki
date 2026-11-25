@@ -8,9 +8,9 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Harness Primitive
 
-A harness primitive is a machine-readable artifact that other harness components — not just humans — read from and depend on to function. [[Lecture 08. Use Feature Lists to Constrain What the Agent Does]] draws the line sharply: "documents are for humans to read; primitives are for systems to execute." A `PROGRESS.md` narrative is a document. A feature list with a fixed schema that a scheduler, verifier, and progress tracker all parse is a primitive.
+A harness primitive is a machine-readable artifact that other harness components — not just humans — read from and depend on to function. [[harness-engineering-lecture-08-feature-lists-as-harness-primitives|Lecture 08. Use Feature Lists to Constrain What the Agent Does]] draws the line sharply: "documents are for humans to read; primitives are for systems to execute." A `PROGRESS.md` narrative is a document. A feature list with a fixed schema that a scheduler, verifier, and progress tracker all parse is a primitive.
 
-The distinction matters because a primitive can't be quietly bypassed the way a prose convention can — it behaves more like a database-level constraint than a linted style rule. A feature can't silently become "done" if nothing but a passing verification command is allowed to flip its state (see [[Scope Surface]] and [[Completion Evidence]]).
+The distinction matters because a primitive can't be quietly bypassed the way a prose convention can — it behaves more like a database-level constraint than a linted style rule. A feature can't silently become "done" if nothing but a passing verification command is allowed to flip its state (see [[scope-surface|Scope Surface]] and [[completion-evidence|Completion Evidence]]).
 
 ## The Feature List as a Primitive
 
@@ -25,8 +25,8 @@ This is why the feature list must be a single source of truth: if any of these f
 
 ## Related
 
-- [[Scope Surface]]
-- [[Completion Evidence]]
-- [[System of Record]]
-- [[WIP Limit]]
-- [[Harness Engineering]]
+- [[scope-surface|Scope Surface]]
+- [[completion-evidence|Completion Evidence]]
+- [[system-of-record|System of Record]]
+- [[wip-limit|WIP Limit]]
+- [[harness-engineering|Harness Engineering]]

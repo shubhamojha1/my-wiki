@@ -33,6 +33,6 @@ sources: [redis-data-replication]
 
 ## Related
 
-- [[Data Replication]] — General concept
-- [[Full Replication]] — Alternative complete-copy approach
-- [[Geo-Based Sharding]] — Related concept for geographic data placement
+- [[data-replication|Data Replication]] — General concept
+- [[full-replication|Full Replication]] — Alternative complete-copy approach
+- [[geo-based-sharding|Geo-Based Sharding]] — Related concept for geographic data placement

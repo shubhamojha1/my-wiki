@@ -71,7 +71,7 @@ Round-robin is the default. Other algorithms include `ip_hash` (session stickine
 
 ## Related Concepts
 
-- [[Proxy vs Reverse Proxy]] — Parent concept
+- [[algomaster-proxy-vs-reverse-proxy|Proxy vs Reverse Proxy]] — Parent concept
 - [[Proxy]] — Forward proxy (opposite)
-- [[Load Balancing]] — Distributes traffic
+- [[load-balancing|Load Balancing]] — Distributes traffic
 - [[SSL Termination]] — Offloads encryption

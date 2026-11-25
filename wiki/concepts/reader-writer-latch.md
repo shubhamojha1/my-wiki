@@ -56,6 +56,6 @@ State: Writer C holds WRITE
 ## Related Concepts
 
 - [[Latch]] — the parent class of synchronization primitives in DBMSs
-- [[Latch Crabbing]] — technique for safely traversing B+Tree with latches
-- [[Critical Sections]] — what latches protect
-- [[Thread Safety]] — the property achieved with reader-writer latches
+- [[latch-crabbing|Latch Crabbing]] — technique for safely traversing B+Tree with latches
+- [[critical-sections|Critical Sections]] — what latches protect
+- [[thread-safety|Thread Safety]] — the property achieved with reader-writer latches

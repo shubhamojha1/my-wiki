@@ -244,7 +244,7 @@ asm("mov.u32 %0, %lanewaitcnt;" : "=r"(activecycles));
 
 ## Related
 
-- [[Memory Hierarchy (GPU)]] — Where coalescing fits
-- [[Bank Conflicts]] — Similar optimization for shared memory
-- [[Shared Memory]] — Used for tiling to enable coalescing
-- [[GPU Deep Learning Guide]] — Memory access in DL
+- [[memory-hierarchy|Memory Hierarchy (GPU)]] — Where coalescing fits
+- [[bank-conflicts|Bank Conflicts]] — Similar optimization for shared memory
+- [[shared-memory|Shared Memory]] — Used for tiling to enable coalescing
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Memory access in DL

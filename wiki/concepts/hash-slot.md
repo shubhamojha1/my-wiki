@@ -9,7 +9,7 @@ sources: [redis-cluster-architecture]
 
 # Hash Slot
 
-A **hash slot** is [[Redis Cluster]]'s fixed-granularity unit for key distribution. The entire key space is divided into 16,384 slots, and each master node owns a contiguous or non-contiguous range of slots.
+A **hash slot** is [[redis-cluster|Redis Cluster]]'s fixed-granularity unit for key distribution. The entire key space is divided into 16,384 slots, and each master node owns a contiguous or non-contiguous range of slots.
 
 ## Key Space Division
 
@@ -52,7 +52,7 @@ Slots are assigned to master nodes during cluster setup and can be migrated at r
 
 ## Related Concepts
 
-- [[Redis Cluster]] — the system that uses hash slots
-- [[Consistent Hashing]] — alternative approach to key distribution
-- [[Database Sharding]] — the general concept
-- [[Data Rebalancing]] — moving slots between nodes
+- [[redis-cluster|Redis Cluster]] — the system that uses hash slots
+- [[consistent-hashing|Consistent Hashing]] — alternative approach to key distribution
+- [[database-sharding|Database Sharding]] — the general concept
+- [[data-rebalancing|Data Rebalancing]] — moving slots between nodes

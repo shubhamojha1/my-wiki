@@ -56,5 +56,5 @@ CREATE TABLE user_profiles (
 ## Related
 
 - [[Caching]] — Similar performance motivation
-- [[Materialized View]] — Pre-computed query results
+- [[materialized-view|Materialized View]] — Pre-computed query results
 - [[Normalization]] — Opposite design philosophy

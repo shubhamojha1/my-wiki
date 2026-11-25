@@ -24,4 +24,4 @@ Covers the four ACID properties — Atomicity, Consistency, Isolation, Durabilit
 
 ## Related Pages
 
-- [[ACID Transactions]], [[Relational Database]]
+- [[acid-transactions|ACID Transactions]], [[Relational Database]]

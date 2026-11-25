@@ -114,4 +114,4 @@ public class AlertService {
 
 ## Related Concepts
 
-[[Interface]], [[Dependency Inversion]], [[Interface Segregation]], [[Dependency Injection]], [[Polymorphism]]
+[[Interface]], [[dependency-inversion|Dependency Inversion]], [[interface-segregation|Interface Segregation]], [[dependency-injection|Dependency Injection]], [[Polymorphism]]

@@ -33,9 +33,9 @@ A **hierarchical database** organizes data into a tree-like structure where each
 
 - Cannot model many-to-many relationships without duplication
 - Adding new relationship types may require restructuring entire hierarchy
-- Mostly superseded by [[Relational Model]] and [[Graph Database|graph databases]]
+- Mostly superseded by [[relational-model|Relational Model]] and [[graph-database|graph databases]]
 
 ## Related
 
-- [[Graph Database]] — More flexible for complex relationships
-- [[Relational Model]] — Industry standard replacement
+- [[graph-database|Graph Database]] — More flexible for complex relationships
+- [[relational-model|Relational Model]] — Industry standard replacement

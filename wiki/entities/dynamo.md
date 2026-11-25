@@ -26,13 +26,13 @@ Users choose R and W parameters:
 - Recommendation: R + W > N for read-write overlap
 
 ### Conflict Detection and Read Repair
-- Uses [[Vector Clocks]] to track causal history
+- Uses [[vector-clocks|Vector Clocks]] to track causal history
 - At read time, detects conflicts and reconciles differences
 - May return multiple values requiring client-side resolution
 
 ### Replica Synchronization
-- [[Gossip Protocol]] for probabilistic sync
-- [[Merkle Trees]] for efficient data comparison
+- [[gossip-protocol|Gossip Protocol]] for probabilistic sync
+- [[merkle-tree|Merkle Trees]] for efficient data comparison
 
 ## Derivatives
 - Cassandra (Facebook, uses timestamps)

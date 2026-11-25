@@ -57,6 +57,6 @@ TCP is the foundation for **TLS** (Transport Layer Security), which powers HTTPS
 
 ## Related Concepts
 
-- [[TCP vs UDP]] — Parent concept
+- [[algomaster-tcp-vs-udp|TCP vs UDP]] — Parent concept
 - [[UDP]] — Alternative protocol
-- [[OSI Layer 4: Transport]] — Layer
+- [[OSI Layer 4 Transport|OSI Layer 4: Transport]] — Layer

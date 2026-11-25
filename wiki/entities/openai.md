@@ -30,15 +30,15 @@ OpenAI trained GPT-3 on Azure supercomputers, using large-scale compute to scale
 
 Lecture 01 uses OpenAI's 2025 harness engineering article as evidence that agent reliability depends on more than model weights. In the million-line repo experiment, the important change was the harness around [[Codex]]: smaller tasks, clearer repository conventions, and stronger verification loops.
 
-[[Lecture 10. Only a Full Pipeline Run Counts as Real Verification|Lecture 10]] cites OpenAI's experience again for a specific architectural lesson: establish boundaries "on day one," since agents copy whatever pattern already exists in a repository. Their concrete example is a [[Layered Domain Architecture]] (Types → Config → Repo → Service → Runtime → UI, strictly forward dependencies), enforced executably rather than left as documentation — see [[Architectural Boundary Enforcement Rules]].
+[[harness-engineering-lecture-10-only-full-pipeline-run-counts|Lecture 10]] cites OpenAI's experience again for a specific architectural lesson: establish boundaries "on day one," since agents copy whatever pattern already exists in a repository. Their concrete example is a [[layered-domain-architecture|Layered Domain Architecture]] (Types → Config → Repo → Service → Runtime → UI, strictly forward dependencies), enforced executably rather than left as documentation — see [[architectural-boundary-enforcement-rules|Architectural Boundary Enforcement Rules]].
 
 ## Related
 
 - [[GPT-3]] - Their landmark language model
-- [[GPT-3 Paper]] - The original research paper
+- [[gpt3-paper|GPT-3 Paper]] - The original research paper
 - [[Codex]]
-- [[Harness Engineering]]
-- [[Layered Domain Architecture]]
-- [[Architectural Boundary Enforcement Rules]]
-- [[Lecture 01. Strong Models Don't Mean Reliable Execution]]
-- [[Lecture 10. Only a Full Pipeline Run Counts as Real Verification]]
+- [[harness-engineering|Harness Engineering]]
+- [[layered-domain-architecture|Layered Domain Architecture]]
+- [[architectural-boundary-enforcement-rules|Architectural Boundary Enforcement Rules]]
+- [[harness-engineering-lecture-01-strong-models-dont-mean-reliable-execution|Lecture 01. Strong Models Don't Mean Reliable Execution]]
+- [[harness-engineering-lecture-10-only-full-pipeline-run-counts|Lecture 10. Only a Full Pipeline Run Counts as Real Verification]]

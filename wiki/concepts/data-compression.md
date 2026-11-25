@@ -54,7 +54,7 @@ Compressed columnar systems can operate directly on compressed data for filterin
 
 ## Related Concepts
 
-- [[Run-Length Encoding]] — consecutive identical values
-- [[Column Store]] — natural fit for columnar compression
-- [[Database Page]] — unit of page-level compression
-- [[Buffer Pool]] — more data fits when pages are compressed
+- [[run-length-encoding|Run-Length Encoding]] — consecutive identical values
+- [[column-store|Column Store]] — natural fit for columnar compression
+- [[database-page|Database Page]] — unit of page-level compression
+- [[buffer-pool|Buffer Pool]] — more data fits when pages are compressed

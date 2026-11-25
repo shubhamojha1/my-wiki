@@ -32,4 +32,4 @@ Authored the influential article "Introduction to Architecting Systems for Scale
 
 ## Related Entities
 
-[[Scalability]], [[Load Balancing]], [[Caching]], [[Platform Layer]]
+[[Scalability]], [[load-balancing|Load Balancing]], [[Caching]], [[platform-layer|Platform Layer]]

@@ -58,7 +58,7 @@ When a kernel launches:
 
 ## Related
 
-- [[Warp Divergence]] — Issue when threads in a warp take different paths
+- [[warp-divergence|Warp Divergence]] — Issue when threads in a warp take different paths
 - [[SIMT]] — Execution model SMs use
-- [[GPU Computing]] — Hardware context
-- [[CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture
+- [[gpu-computing|GPU Computing]] — Hardware context
+- [[cs179_2026_lec02|CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture

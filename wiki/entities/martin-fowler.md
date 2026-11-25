@@ -26,8 +26,8 @@ Martin Fowler is a prominent figure in software engineering, known for his work 
 
 ## Notable Quotes
 
-Popularized Phil Karlton's famous quote on [[Cache Invalidation]]: "There are only two hard things in Computer Science: cache invalidation and naming things."
+Popularized Phil Karlton's famous quote on [[cache-invalidation|Cache Invalidation]]: "There are only two hard things in Computer Science: cache invalidation and naming things."
 
 ## Related Pages
 
-- [[Cache Invalidation]], [[Two Hard Things]]
+- [[cache-invalidation|Cache Invalidation]], [[two-hard-things|Two Hard Things]]

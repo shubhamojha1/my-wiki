@@ -73,6 +73,6 @@ UnhealthyThresholdCount: 3
 
 ## Related Concepts
 
-- [[Load Balancing]] — routes traffic based on health check state
-- [[Circuit Breaker]] — application-level health check pattern
+- [[load-balancing|Load Balancing]] — routes traffic based on health check state
+- [[circuit-breaker-pattern|Circuit Breaker]] — application-level health check pattern
 - [[Failover]] — the action taken when a health check determines a node is down

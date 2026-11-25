@@ -62,6 +62,6 @@ Layer 1  Physical     (bits on wire)
 - [[TCP]] — reliable, connection-oriented Layer 4 protocol
 - [[UDP]] — fast, connectionless Layer 4 protocol
 - [[Port (Network)]] — the Layer 4 application multiplexer
-- [[OSI Model]] — full 7-layer framework
-- [[OSI Layer 3: Network]] — delivers packets host-to-host (Layer 4 input)
-- [[OSI Layer 5: Session]] — manages connection lifecycle above Layer 4
+- [[algomaster-osi-model|OSI Model]] — full 7-layer framework
+- [[OSI Layer 3 Network|OSI Layer 3: Network]] — delivers packets host-to-host (Layer 4 input)
+- [[OSI Layer 5 Session|OSI Layer 5: Session]] — manages connection lifecycle above Layer 4

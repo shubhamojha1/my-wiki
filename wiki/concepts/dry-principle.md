@@ -63,4 +63,4 @@ Don't extract until you've seen the same pattern **three times**:
 
 ## Related Concepts
 
-[[KISS Principle]], [[YAGNI Principle]], [[Single Source of Truth]]
+[[kiss-principle|KISS Principle]], [[yagni-principle|YAGNI Principle]], [[Single Source of Truth]]

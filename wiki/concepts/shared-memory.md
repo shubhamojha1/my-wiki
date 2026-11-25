@@ -34,7 +34,7 @@ When multiple threads in a warp access the same bank, access serializes:
 
 ## Use Cases
 
-- [[Matrix Transpose (GPU)]]: Intermediate storage between global memory transfers
+- [[matrix-transpose|Matrix Transpose (GPU)]]: Intermediate storage between global memory transfers
 - [[Tiling]]: Cache frequently accessed data
 - Reducing global memory bandwidth
 
@@ -51,8 +51,8 @@ When multiple threads in a warp access the same bank, access serializes:
 
 ## Related Concepts
 
-- [[Bank Conflicts]]
+- [[bank-conflicts|Bank Conflicts]]
 - [[Tiling]]
-- [[Memory Coalescing]]
-- [[Matrix Transpose (GPU)]]
-- [[Memory Hierarchy (GPU)]]
+- [[memory-coalescing|Memory Coalescing]]
+- [[matrix-transpose|Matrix Transpose (GPU)]]
+- [[memory-hierarchy|Memory Hierarchy (GPU)]]

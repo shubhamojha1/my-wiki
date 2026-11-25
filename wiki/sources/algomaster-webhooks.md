@@ -29,7 +29,7 @@ Webhooks are an event-driven mechanism where one system (provider) pushes data t
 
 ### Setting Up a Receiver
 - **Dedicated endpoint**: Accept only POST + JSON over HTTPS
-- **[[Event Idempotency]]**: Store processed event IDs to prevent duplicate processing — ensures exactly-once semantics
+- **[[event-idempotency|Event Idempotency]]**: Store processed event IDs to prevent duplicate processing — ensures exactly-once semantics
 - **Status codes**: 200 OK for success, 400 for invalid payloads, avoid 5xx (triggers provider retries)
 - **Security**: Verify HMAC signature using shared secret; optional IP whitelisting; never log full payloads in plaintext
 
@@ -39,5 +39,5 @@ Production-grade pipeline with six components:
 2. **Store events for audit & replay** — Persist raw payload, event ID, type, status, timestamps (PostgreSQL, MongoDB, DynamoDB)
 3. **Async workers** — Background worker pools pull from queue, deduplicate, validate, execute business logic
 4. **Retry with backoff** — Exponential backoff with jitter; limit retries and log failures
-5. **[[Dead Letter Queue]]** — Events that exceed retry limits go to DLQ for investigation and manual retry
+5. **[[dead-letter-queue|Dead Letter Queue]]** — Events that exceed retry limits go to DLQ for investigation and manual retry
 6. **Observability** — Track event volume, success/failure rate, processing latency, queue length, DLQ count; alert on spikes in failures or growing queue sizes (Prometheus + Grafana, Datadog, ELK Stack)

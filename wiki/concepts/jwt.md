@@ -25,7 +25,7 @@ A JWT payload carries claims like:
 
 ## Why It Fits Distributed Systems
 
-Because the token is self-contained and signed, any service holding the verification key can validate it independently — no round trip to a central session store is required. This makes JWTs a natural fit for stateless, horizontally scaled backends (see [[Stateless Architecture]]), unlike traditional server-side session IDs that require a shared session store (see [[Session Management]]).
+Because the token is self-contained and signed, any service holding the verification key can validate it independently — no round trip to a central session store is required. This makes JWTs a natural fit for stateless, horizontally scaled backends (see [[stateless-architecture|Stateless Architecture]]), unlike traditional server-side session IDs that require a shared session store (see [[session-management|Session Management]]).
 
 ## When to Use
 
@@ -33,7 +33,7 @@ User sessions in web and mobile applications where stateless authentication matt
 
 ## Related Concepts
 
-- [[API Key]] — the alternative credential mechanism, for application/service identification rather than user sessions
-- [[Authentication vs. Authorization]] — a JWT authenticates identity; the `role`/claims inside it commonly feed an [[RBAC]] authorization check
-- [[Stateless Architecture]] — the architectural style JWTs are designed to support
-- [[Session Management]] — the stateful alternative JWTs avoid
+- [[api-key|API Key]] — the alternative credential mechanism, for application/service identification rather than user sessions
+- [[authentication-vs-authorization|Authentication vs. Authorization]] — a JWT authenticates identity; the `role`/claims inside it commonly feed an [[RBAC]] authorization check
+- [[stateless-architecture|Stateless Architecture]] — the architectural style JWTs are designed to support
+- [[session-management|Session Management]] — the stateful alternative JWTs avoid

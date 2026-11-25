@@ -36,4 +36,4 @@ An **embedded database** is tightly integrated into a software application, runn
 ## Related
 
 - [[SQLite]] — Leading embedded relational database
-- [[Key-Value Store]] — RocksDB is an embedded KV store
+- [[key-value-store|Key-Value Store]] — RocksDB is an embedded KV store

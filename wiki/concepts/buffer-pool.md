@@ -37,7 +37,7 @@ When the buffer pool is full, the DBMS must evict a page:
 
 ## Related
 
-- [[Storage Manager]] — Manages the buffer pool
-- [[Database Page]] — Unit of caching
-- [[Disk-Oriented DBMS]] — Architecture using buffer pools
+- [[storage-manager|Storage Manager]] — Manages the buffer pool
+- [[database-page|Database Page]] — Unit of caching
+- [[disk-oriented-dbms|Disk-Oriented DBMS]] — Architecture using buffer pools
 - [[LRU]] — Common replacement policy

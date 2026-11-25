@@ -68,6 +68,6 @@ sources: ["algomaster-http-https"]
 
 ## Related Concepts
 
-- [[HTTP and HTTPS]] — Parent concept
+- [[algomaster-http-https|HTTP and HTTPS]] — Parent concept
 - [[HTTPS]] — HTTP over TLS
 - [[TCP]] — Transport protocol

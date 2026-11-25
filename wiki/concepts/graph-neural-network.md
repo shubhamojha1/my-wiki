@@ -37,9 +37,9 @@ h_v^(k) = UPDATE(h_v^(k-1), AGGREGATE({h_u^(k-1) : u ∈ N(v)}))
 
 | Model | Key Innovation | Use Case |
 |-------|---------------|---------|
-| [[Graph Convolution]] (GCN) | Spectral convolution approximation | Node classification |
+| [[graph-convolution\|Graph Convolution]] (GCN) | Spectral convolution approximation | Node classification |
 | GraphSAGE | Inductive; samples fixed-size neighborhoods | Large graphs |
-| [[Graph Attention]] (GAT) | Attention weights on edges | Heterogeneous graphs |
+| [[graph-attention\|Graph Attention]] (GAT) | Attention weights on edges | Heterogeneous graphs |
 | GIN | Provably most expressive MPNN | Graph classification |
 
 ## Limitations
@@ -50,8 +50,8 @@ h_v^(k) = UPDATE(h_v^(k-1), AGGREGATE({h_u^(k-1) : u ∈ N(v)}))
 
 ## Related Concepts
 
-- [[Message Passing]] — the core computational mechanism in GNNs
-- [[Graph Convolution]] — spectral and spatial convolution on graphs
-- [[Graph Attention]] — attention-based GNN variant
+- [[message-passing|Message Passing]] — the core computational mechanism in GNNs
+- [[graph-convolution|Graph Convolution]] — spectral and spatial convolution on graphs
+- [[graph-attention|Graph Attention]] — attention-based GNN variant
 - [[Self-Attention]] — attention mechanism in Transformers (a special case)
-- [[Graph Database]] — storage for graph-structured data
+- [[graph-database|Graph Database]] — storage for graph-structured data

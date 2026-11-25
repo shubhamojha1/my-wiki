@@ -75,4 +75,4 @@ One key advantage: caching policy lives in the proxy configuration (VCL, Nginx c
 
 ## Related Pages
 
-- [[HTTP Caching]], [[Browser Caching]], [[CDN]], [[Web Caching]], [[Caching]], [[Reverse Proxy]], [[Nginx]], [[Varnish Cache]]
+- [[http-caching|HTTP Caching]], [[browser-caching|Browser Caching]], [[CDN]], [[web-caching|Web Caching]], [[Caching]], [[Reverse Proxy]], [[Nginx]], [[Varnish Cache]]

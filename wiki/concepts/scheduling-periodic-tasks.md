@@ -66,4 +66,4 @@ Periodic scheduling lacks a widely accepted solution for easy redundancy. Option
 
 ## Related Concepts
 
-[[Offline Processing]], [[Message Queue]], [[Cron]], [[Map-Reduce]]
+[[offline-processing|Offline Processing]], [[message-queue|Message Queue]], [[Cron]], [[Map-Reduce]]

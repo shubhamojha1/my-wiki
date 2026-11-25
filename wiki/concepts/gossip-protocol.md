@@ -63,8 +63,8 @@ Computes system-wide aggregates (average, max, sum) by sampling and combining va
 
 - [[Apache Cassandra]] — membership, token assignment, Merkle tree repair, failure detection
 - [[Consul]] — SWIM gossip variant for group membership + leader election
-- [[Redis Cluster]] — node metadata propagation
-- [[Amazon Dynamo]] — failure detection, membership
+- [[redis-cluster|Redis Cluster]] — node metadata propagation
+- [[dynamo|Amazon Dynamo]] — failure detection, membership
 - [[CockroachDB]] — node metadata propagation
 - Amazon S3 — server state dissemination
 - Bitcoin — nonce propagation across miners
@@ -74,6 +74,6 @@ Computes system-wide aggregates (average, max, sum) by sampling and combining va
 ## Related
 
 - [[Heartbeat]] — Failure detection via gossip
-- [[Failure Detector]] — Gossip-based failure suspicion
-- [[Merkle Tree]] — Used in anti-entropy for efficient diffing
+- [[failure-detector|Failure Detector]] — Gossip-based failure suspicion
+- [[merkle-tree|Merkle Tree]] — Used in anti-entropy for efficient diffing
 - [[SWIM]] — Scalable Weakly-consistent Infection-style Process Group Membership

@@ -24,7 +24,7 @@ During a partition, each surviving group faces the same dilemma:
 
 > Should I keep accepting writes (stay available) or refuse writes to avoid divergence (stay consistent)?
 
-This is the core trade-off described by the [[CAP Theorem]].
+This is the core trade-off described by the [[cap-theorem|CAP Theorem]].
 
 ## Behavioral Options
 
@@ -43,12 +43,12 @@ This is the core trade-off described by the [[CAP Theorem]].
 
 ## Partition vs. Node Failure
 
-From any individual node's perspective, these look identical — absence of responses. This ambiguity is fundamental to why distributed consensus is hard. See [[FLP Impossibility Result]].
+From any individual node's perspective, these look identical — absence of responses. This ambiguity is fundamental to why distributed consensus is hard. See [[flp-impossibility|FLP Impossibility Result]].
 
 ## Related Concepts
 
-- [[CAP Theorem]] — the consistency/availability trade-off during partitions
-- [[Quorum (Distributed)]] — mechanism for deciding which side proceeds
-- [[FLP Impossibility Result]] — why partitions make consensus hard
-- [[Fault Tolerance]] — broader category of handling failures
-- [[Byzantine Failure]] — a different class of failure (node lies rather than crashes)
+- [[cap-theorem|CAP Theorem]] — the consistency/availability trade-off during partitions
+- [[quorum-distributed|Quorum (Distributed)]] — mechanism for deciding which side proceeds
+- [[flp-impossibility|FLP Impossibility Result]] — why partitions make consensus hard
+- [[fault-tolerance|Fault Tolerance]] — broader category of handling failures
+- [[byzantine-failure|Byzantine Failure]] — a different class of failure (node lies rather than crashes)

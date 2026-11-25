@@ -26,6 +26,6 @@ Assigning permissions per-role instead of per-user keeps the permission set smal
 
 ## Related Concepts
 
-- [[Authentication vs. Authorization]] — RBAC is the mechanism that implements the authorization half of that distinction
+- [[authentication-vs-authorization|Authentication vs. Authorization]] — RBAC is the mechanism that implements the authorization half of that distinction
 - [[JWT]] — role claims are often embedded directly in a JWT so authorization checks don't require a separate lookup
-- [[Access Modifiers]] — a loosely analogous idea at the code level (private/protected/public) rather than the request level
+- [[access-modifiers|Access Modifiers]] — a loosely analogous idea at the code level (private/protected/public) rather than the request level

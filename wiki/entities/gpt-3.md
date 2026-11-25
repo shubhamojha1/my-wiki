@@ -48,7 +48,7 @@ GPT-3 sparked the large language model era, demonstrating that:
 
 ## Related
 
-- [[GPT-3 Paper]] — The original paper describing it
+- [[gpt3-paper|GPT-3 Paper]] — The original paper describing it
 - [[OpenAI]] — The organization that built GPT-3
-- [[Few-Shot Learning]] — The prompting paradigm it popularized
+- [[few-shot-learning|Few-Shot Learning]] — The prompting paradigm it popularized
 - [[Transformer]] — The underlying architecture

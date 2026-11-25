@@ -99,4 +99,4 @@ DI is a **technique** for achieving the **Dependency Inversion Principle**:
 
 ## Related Concepts
 
-[[Dependency Inversion]], [[Inversion of Control]], [[SOLID]], [[Factory Pattern]]
+[[dependency-inversion|Dependency Inversion]], [[Inversion of Control]], [[solid-principles|SOLID]], [[Factory Pattern]]

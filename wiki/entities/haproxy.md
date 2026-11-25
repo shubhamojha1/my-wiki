@@ -54,4 +54,4 @@ Each service has a locally bound port; HAProxy manages:
 
 ## Related Concepts
 
-[[Load Balancing]], [[Software Load Balancer]], [[Horizontal Scalability]], [[Redundancy]]
+[[load-balancing|Load Balancing]], [[software-load-balancer|Software Load Balancer]], [[horizontal-scalability|Horizontal Scalability]], [[Redundancy]]

@@ -29,7 +29,7 @@ A node behaves arbitrarily or maliciously — sending conflicting messages to di
 ### Voting-Based
 - [[Paxos]] — Classic consensus (Lamport), safe but hard to understand
 - [[Raft]] — Understandable consensus with leader election (Ongaro & Ousterhout)
-- [[Practical Byzantine Fault Tolerance|pBFT]] — Handles Byzantine failures, 3-phase protocol, requires ≤ 1/3 faulty nodes
+- [[practical-byzantine-fault-tolerance|pBFT]] — Handles Byzantine failures, 3-phase protocol, requires ≤ 1/3 faulty nodes
 - [[ZAB]] — ZooKeeper Atomic Broadcast, used in ZooKeeper
 - HotStuff — Modern BFT for blockchain
 
@@ -39,11 +39,11 @@ A node behaves arbitrarily or maliciously — sending conflicting messages to di
 
 ## Impossibility Results
 
-- [[FLP Impossibility]] — No deterministic consensus in async systems with even one fault
+- [[flp-impossibility|FLP Impossibility]] — No deterministic consensus in async systems with even one fault
 - Consensus requires some synchrony assumptions (timeouts, partial synchrony)
 
 ## Related
 
-- [[Failure Detector]] — Needed for termination in async systems
-- [[Epoch]] — Logical time period for consensus rounds
-- [[Byzantine Failure]] — Arbitrary/malicious node behavior
+- [[failure-detector|Failure Detector]] — Needed for termination in async systems
+- [[epoch-distributed|Epoch]] — Logical time period for consensus rounds
+- [[byzantine-failure|Byzantine Failure]] — Arbitrary/malicious node behavior

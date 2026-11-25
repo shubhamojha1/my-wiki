@@ -9,7 +9,7 @@ sources: [cmu_15-445_lec05]
 
 # Hash Function
 
-A **hash function** maps an arbitrary input key to a fixed-range output index (typically an integer), enabling O(1) average-case lookup in a [[Hash Table]]. For database use, speed and distribution matter more than cryptographic security.
+A **hash function** maps an arbitrary input key to a fixed-range output index (typically an integer), enabling O(1) average-case lookup in a [[hash-table|Hash Table]]. For database use, speed and distribution matter more than cryptographic security.
 
 ## Properties of a Good Hash Function
 
@@ -34,9 +34,9 @@ For integer keys, identity (`h(k) = k`) or simple modular arithmetic (`k mod N`)
 
 A **collision** occurs when `h(k1) = h(k2)` for `k1 ≠ k2`. Collisions are inevitable (pigeonhole principle) when the key space is larger than the table. Collision resolution strategies:
 
-- **[[Linear Probe Hashing]]** — scan to next empty slot
-- **[[Chained Hashing]]** — linked list at each slot
-- **[[Extendible Hashing]]** / **[[Linear Hashing]]** — dynamically resize to reduce collisions
+- **[[linear-probe-hashing|Linear Probe Hashing]]** — scan to next empty slot
+- **[[chained-hashing|Chained Hashing]]** — linked list at each slot
+- **[[extendible-hashing|Extendible Hashing]]** / **[[linear-hashing|Linear Hashing]]** — dynamically resize to reduce collisions
 
 ## Load Factor
 
@@ -44,8 +44,8 @@ A **collision** occurs when `h(k1) = h(k2)` for `k1 ≠ k2`. Collisions are inev
 
 ## Related Concepts
 
-- [[Hash Table]] — the data structure that uses hash functions
-- [[Linear Probe Hashing]] — open addressing collision scheme
-- [[Chained Hashing]] — separate chaining collision scheme
-- [[Extendible Hashing]] — dynamic hash table design
+- [[hash-table|Hash Table]] — the data structure that uses hash functions
+- [[linear-probe-hashing|Linear Probe Hashing]] — open addressing collision scheme
+- [[chained-hashing|Chained Hashing]] — separate chaining collision scheme
+- [[extendible-hashing|Extendible Hashing]] — dynamic hash table design
 - [[Cryptographic Hash]] — hash functions designed for security, not speed

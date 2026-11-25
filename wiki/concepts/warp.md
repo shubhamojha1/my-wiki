@@ -14,11 +14,11 @@ A warp is a group of 32 adjacent threads that execute in lockstep on NVIDIA GPUs
 
 - **Size**: Always 32 threads (fixed by hardware)
 - **Execution**: All threads in a warp execute the same instruction simultaneously
-- **Divergence**: If threads take different paths, they serialize (see [[Warp Divergence]])
+- **Divergence**: If threads take different paths, they serialize (see [[warp-divergence|Warp Divergence]])
 
 ## Warp in Matrix Operations
 
-In [[Matrix Transpose (GPU)]]:
+In [[matrix-transpose|Matrix Transpose (GPU)]]:
 - Each warp processes 32 threads
 - Threads in a warp should read/write adjacent floats for coalesced access
 - 32 warps handle one 64×64 tile (2048 threads total per tile)
@@ -32,9 +32,9 @@ For optimal performance:
 
 ## Related Concepts
 
-- [[Warp Divergence]]
-- [[Warp Scheduler]]
-- [[Streaming Multiprocessor]]
+- [[warp-divergence|Warp Divergence]]
+- [[warp-scheduler|Warp Scheduler]]
+- [[streaming-multiprocessor|Streaming Multiprocessor]]
 - [[SIMT]]
-- [[Memory Coalescing]]
-- [[Matrix Transpose (GPU)]]
+- [[memory-coalescing|Memory Coalescing]]
+- [[matrix-transpose|Matrix Transpose (GPU)]]

@@ -56,6 +56,6 @@ HTTP GET, PUT, DELETE are inherently idempotent (by design). POST is not — ide
 ## Related Concepts
 
 - [[Idempotency]] — the broader property
-- [[Deduplication Store]] — the storage backend for idempotency keys
-- [[Exponential Backoff]] — the retry strategy that pairs with idempotency keys
+- [[deduplication-store|Deduplication Store]] — the storage backend for idempotency keys
+- [[exponential-backoff|Exponential Backoff]] — the retry strategy that pairs with idempotency keys
 - [[HTTP]] — the protocol context for idempotency keys

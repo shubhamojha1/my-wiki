@@ -34,7 +34,7 @@ The cursor typically encodes a stable sort key (e.g. an ID or timestamp) rather 
 
 ## Why It Exists
 
-[[Page Pagination]] (offset/page-number based) breaks under concurrent writes: if a row is inserted before the current offset while a client is paging through results, later pages can skip a record or repeat one, because "page 3" is defined by position, not identity.
+[[page-pagination|Page Pagination]] (offset/page-number based) breaks under concurrent writes: if a row is inserted before the current offset while a client is paging through results, later pages can skip a record or repeat one, because "page 3" is defined by position, not identity.
 
 ## Trade-offs
 
@@ -48,10 +48,10 @@ The cursor typically encodes a stable sort key (e.g. an ID or timestamp) rather 
 
 ## When to Use
 
-Default to [[Page Pagination]] for most interview and CRUD scenarios — it's simpler and sufficient. Reach for cursor-based pagination specifically for high-volume or real-time-write datasets (activity feeds, event streams, chat history) where offset instability would be a real, not theoretical, problem.
+Default to [[page-pagination|Page Pagination]] for most interview and CRUD scenarios — it's simpler and sufficient. Reach for cursor-based pagination specifically for high-volume or real-time-write datasets (activity feeds, event streams, chat history) where offset instability would be a real, not theoretical, problem.
 
 ## Related Concepts
 
-- [[Page Pagination]] — the offset/page-number alternative this pattern replaces under high-write conditions
+- [[page-pagination|Page Pagination]] — the offset/page-number alternative this pattern replaces under high-write conditions
 - [[REST API]] — the context this pagination style is usually applied in
-- [[Query String Filtering]] — often combined with pagination parameters
+- [[query-string-filtering|Query String Filtering]] — often combined with pagination parameters

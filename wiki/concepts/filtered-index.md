@@ -9,7 +9,7 @@ sources: [algomaster-indexing]
 
 # Filtered Index
 
-A **filtered index** (SQL Server term; PostgreSQL calls it a [[Partial Index]]) indexes only the rows that satisfy a predicate. Instead of indexing every row in the table, it maintains a smaller, more focused index over a specific subset.
+A **filtered index** (SQL Server term; PostgreSQL calls it a [[partial-index|Partial Index]]) indexes only the rows that satisfy a predicate. Instead of indexing every row in the table, it maintains a smaller, more focused index over a specific subset.
 
 ## How It Works
 
@@ -68,7 +68,7 @@ SELECT * FROM orders WHERE order_date > '2026-01-01';
 
 ## Related Concepts
 
-- [[Partial Index]] — same concept in PostgreSQL
-- [[Covering Index]] — includes all query columns; can be combined with filtered
-- [[Database Index]] — general index concepts
-- [[Function-Based Index]] — orthogonal: indexes an expression rather than a column value
+- [[partial-index|Partial Index]] — same concept in PostgreSQL
+- [[covering-index|Covering Index]] — includes all query columns; can be combined with filtered
+- [[database-index|Database Index]] — general index concepts
+- [[function-based-index|Function-Based Index]] — orthogonal: indexes an expression rather than a column value

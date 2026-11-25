@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Message Passing (Graph Neural Networks)
 
-**Message passing** is the computational primitive underlying nearly all [[Graph Neural Network]] (GNN) architectures. At each layer, every node collects information from its neighbors, aggregates it, and updates its own representation.
+**Message passing** is the computational primitive underlying nearly all [[graph-neural-network|Graph Neural Network]] (GNN) architectures. At each layer, every node collects information from its neighbors, aggregates it, and updates its own representation.
 
 ## Framework
 
@@ -46,7 +46,7 @@ More layers = larger receptive field, but risk of **over-smoothing** (all node r
 | **Sum** | `Σ m_{u→v}` | Captures structural information (node degree affects output) |
 | **Mean** | `(1/|N(v)|) Σ m` | Normalizes by degree; ignores structure |
 | **Max** | `max(m_{u→v})` | Captures most prominent feature |
-| **Attention** | `Σ α_{uv} m` | Learned weights per neighbor → [[Graph Attention]] |
+| **Attention** | `Σ α_{uv} m` | Learned weights per neighbor → [[graph-attention\|Graph Attention]] |
 
 GIN (Graph Isomorphism Network) proves that **sum** aggregation is the most expressive (equivalent to Weisfeiler-Leman graph isomorphism test).
 
@@ -65,7 +65,7 @@ After many layers all node embeddings become indistinguishable — similar to th
 
 ## Related Concepts
 
-- [[Graph Neural Network]] — the full model built on message passing
-- [[Graph Attention]] — uses learned attention weights in the AGG step
-- [[Graph Convolution]] — spectral-domain view of message passing
-- [[Skip Connection]] — used in GNNs to combat over-smoothing
+- [[graph-neural-network|Graph Neural Network]] — the full model built on message passing
+- [[graph-attention|Graph Attention]] — uses learned attention weights in the AGG step
+- [[graph-convolution|Graph Convolution]] — spectral-domain view of message passing
+- [[skip-connection|Skip Connection]] — used in GNNs to combat over-smoothing

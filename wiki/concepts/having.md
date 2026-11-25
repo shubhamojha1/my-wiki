@@ -36,5 +36,5 @@ HAVING AVG(gpa) > 3.9;
 
 ## Related
 
-- [[GROUP BY]] — Partition rows into groups
+- [[group-by|GROUP BY]] — Partition rows into groups
 - [[SQL]]

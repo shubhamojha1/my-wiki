@@ -37,7 +37,7 @@ Heap files are suitable for:
 
 ## Related
 
-- [[Database Page]] — Fixed-size blocks making up the heap
+- [[database-page|Database Page]] — Fixed-size blocks making up the heap
 - [[B-Tree Index]] — Ordered index structure for fast lookups
-- [[Sequential Scan]] — Reading all pages in order
+- [[sequential-scan|Sequential Scan]] — Reading all pages in order
 - [[SQLite]] — Uses heap file organization

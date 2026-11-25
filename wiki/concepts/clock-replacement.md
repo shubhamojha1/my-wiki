@@ -72,6 +72,6 @@ PostgreSQL uses a **clock sweep** algorithm (clock + a usage count per frame). I
 ## Related Concepts
 
 - [[LRU]] — the policy CLOCK approximates
-- [[Buffer Pool]] — the structure CLOCK manages
-- [[Frame (Buffer Pool)]] — the circular array CLOCK scans
-- [[Dirty Page]] — frames with dirty=true must be flushed before eviction
+- [[buffer-pool|Buffer Pool]] — the structure CLOCK manages
+- [[frame-buffer-pool|Frame (Buffer Pool)]] — the circular array CLOCK scans
+- [[dirty-page|Dirty Page]] — frames with dirty=true must be flushed before eviction

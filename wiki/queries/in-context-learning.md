@@ -18,7 +18,7 @@ In-context learning (ICL) is the ability of large language models to learn tasks
 
 ## Key Insight
 
-ICL is the mechanism that enables [[Few-Shot Learning]]. The examples guide output without changing model weights.
+ICL is the mechanism that enables [[few-shot-learning|Few-Shot Learning]]. The examples guide output without changing model weights.
 
 ## Open Question
 
@@ -28,10 +28,10 @@ Is it genuine "learning" or sophisticated pattern matching?
 
 ## Scaling Behavior
 
-Larger models show stronger ICL; capabilities emerge at scale thresholds (related to [[Emergent Abilities]]).
+Larger models show stronger ICL; capabilities emerge at scale thresholds (related to [[emergent-abilities|Emergent Abilities]]).
 
 ## Related
 
-- [[Few-Shot Learning]] — The prompting paradigm ICL enables
-- [[In-Context Learning]] — Full concept page
+- [[few-shot-learning|Few-Shot Learning]] — The prompting paradigm ICL enables
+- [[wiki/concepts/in-context-learning|In-Context Learning]] — Full concept page
 - [[GPT-3]] — Demonstrated ICL at scale

@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Tuple
 
-A **tuple** (or **row**) is the fundamental unit of storage in a relational database — a sequence of attribute values representing one record. Physically, a tuple is a byte string in a [[Database Page]].
+A **tuple** (or **row**) is the fundamental unit of storage in a relational database — a sequence of attribute values representing one record. Physically, a tuple is a byte string in a [[database-page|Database Page]].
 
 ## Physical Layout
 
@@ -54,15 +54,15 @@ A reader in transaction T sees a tuple iff: `xmin ≤ T.snapshot AND xmax > T.sn
 
 | Scheme | Description |
 |--------|-------------|
-| [[Slotted Page]] | Tuples packed into heap pages; slot array at page end |
-| [[Index-Organized Table]] | Tuples stored in B+Tree leaf nodes (InnoDB, Oracle IOT) |
+| [[slotted-page\|Slotted Page]] | Tuples packed into heap pages; slot array at page end |
+| [[index-organized-table\|Index-Organized Table]] | Tuples stored in B+Tree leaf nodes (InnoDB, Oracle IOT) |
 | [[Columnar Storage]] | Attributes stored column-by-column; no traditional tuple layout |
-| [[Heap File]] | Unordered collection of slotted pages containing tuples |
+| [[heap-file\|Heap File]] | Unordered collection of slotted pages containing tuples |
 
 ## Related Concepts
 
-- [[Database Page]] — the physical container holding tuples
-- [[Slotted Page]] — the standard page organization for variable-length tuples
+- [[database-page|Database Page]] — the physical container holding tuples
+- [[slotted-page|Slotted Page]] — the standard page organization for variable-length tuples
 - [[Schema]] — defines the attribute types and order within a tuple
 - [[MVCC]] — uses per-tuple transaction IDs for snapshot isolation
 - [[VACUUM]] — reclaims space from dead (deleted/updated) tuple versions

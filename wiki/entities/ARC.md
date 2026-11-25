@@ -25,4 +25,4 @@ The cache adapts based on workload: more recency for sequential workloads, more 
 - Better than LRU or LFU alone across diverse workloads
 - But still heuristic-based, not learning patterns
 
-See: [[Cache Eviction Policy]]
+See: [[cache-eviction|Cache Eviction Policy]]

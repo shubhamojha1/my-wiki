@@ -8,7 +8,7 @@ sources: ["batch-vs-stream-processing"]
 
 # Stream Processing
 
-A data processing approach where data is processed in real-time or near-real-time as it arrives. Contrasted with [[Batch Processing]], stream processing is event-driven and designed for continuous, unbounded data flows.
+A data processing approach where data is processed in real-time or near-real-time as it arrives. Contrasted with [[batch-processing|Batch Processing]], stream processing is event-driven and designed for continuous, unbounded data flows.
 
 ## Key Characteristics
 
@@ -19,7 +19,7 @@ A data processing approach where data is processed in real-time or near-real-tim
 
 ## Workflow
 
-1. **Data Ingestion** — Continuous flow from sources: message brokers ([[Apache Kafka]], AWS Kinesis), IoT sensors, server logs, financial transactions
+1. **Data Ingestion** — Continuous flow from sources: message brokers ([[apache-kafka|Apache Kafka]], AWS Kinesis), IoT sensors, server logs, financial transactions
 2. **Processing / Transformation** — Per-event operations: filtering, aggregation, windowing (time-based tumbling/sliding windows), enrichment via external data joins
 3. **State Management** — Maintaining and updating state across events (e.g., running totals per user). Modern frameworks provide fault-tolerant distributed state.
 4. **Output** — Results sent to databases, real-time dashboards, alerts/notifications, or external APIs
@@ -32,8 +32,8 @@ A data processing approach where data is processed in real-time or near-real-tim
 
 ## Frameworks
 
-- **[[Apache Kafka]]** — Distributed messaging system for high-throughput data ingestion as a buffer between producers and stream processors
-- **[[Apache Flink]]** — Stream processing framework with low-latency, stateful computations, event-time processing, and exactly-once semantics
+- **[[apache-kafka|Apache Kafka]]** — Distributed messaging system for high-throughput data ingestion as a buffer between producers and stream processors
+- **[[apache-flink|Apache Flink]]** — Stream processing framework with low-latency, stateful computations, event-time processing, and exactly-once semantics
 - **AWS Kinesis** — Managed stream processing service with Lambda, S3, and Redshift integration
 
 ## Hybrid: Micro-Batch Processing
@@ -42,7 +42,7 @@ Apache Spark Streaming bridges batch and stream by processing small data chunks 
 
 ## Related
 
-- [[Batch Processing]] — The scheduled, bulk alternative
-- [[Apache Kafka]] — Commonly used as the ingestion layer
-- [[Apache Flink]] — Leading stream processing engine
-- [[Event-Driven Architecture]] — Stream processing as a component of EDA
+- [[batch-processing|Batch Processing]] — The scheduled, bulk alternative
+- [[apache-kafka|Apache Kafka]] — Commonly used as the ingestion layer
+- [[apache-flink|Apache Flink]] — Leading stream processing engine
+- [[event-driven-architecture|Event-Driven Architecture]] — Stream processing as a component of EDA

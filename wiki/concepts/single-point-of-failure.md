@@ -56,7 +56,7 @@ Some SPOFs are not obvious:
 ## Related Concepts
 
 - [[Redundancy]] — the mechanism that eliminates SPOFs
-- [[Fault Tolerance]] — the broader system property SPOF elimination supports
-- [[Load Balancing]] — distributes load and routes around failures
+- [[fault-tolerance|Fault Tolerance]] — the broader system property SPOF elimination supports
+- [[load-balancing|Load Balancing]] — distributes load and routes around failures
 - [[Failover]] — the recovery action when a SPOF fails despite mitigation
 - [[Availability]] — the metric SPOF elimination improves

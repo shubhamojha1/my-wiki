@@ -45,5 +45,5 @@ Both client and server can send frames **independently** at any time — no requ
 ## Related Concepts
 
 - [[WebSockets]] — the protocol these frames belong to
-- [[HTTP 101]] — the upgrade that establishes the WebSocket connection
+- [[http-101|HTTP 101]] — the upgrade that establishes the WebSocket connection
 - [[TCP]] — the transport layer carrying WebSocket frames

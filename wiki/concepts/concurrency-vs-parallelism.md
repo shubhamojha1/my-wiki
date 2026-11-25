@@ -98,6 +98,6 @@ Three chefs, each handling multiple dishes concurrently, all working in parallel
 
 ## Related
 
-- [[Processes vs Threads]] — Units enabling concurrency/parallelism
-- [[Introduction to Concurrency]]
+- [[processes-vs-threads|Processes vs Threads]] — Units enabling concurrency/parallelism
+- [[algomaster-introduction-to-concurrency|Introduction to Concurrency]]
 - [[Context Switching]] — The mechanism underlying concurrency

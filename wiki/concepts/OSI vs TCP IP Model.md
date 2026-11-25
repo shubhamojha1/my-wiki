@@ -48,7 +48,7 @@ The TCP/IP model's broader layers are less useful for precise debugging.
 
 ## Related Concepts
 
-- [[OSI Model]] — The theoretical 7-layer framework
+- [[algomaster-osi-model|OSI Model]] — The theoretical 7-layer framework
 - [[TCP]] — Transport protocol in TCP/IP
 - [[UDP]] — Connectionless transport protocol
 - [[IP Address]] — Layer 3 protocol in TCP/IP

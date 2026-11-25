@@ -68,4 +68,4 @@ The loop doesn't know or care whether it's sending email, Slack, or SMS. Call `s
 
 ## Related Concepts
 
-[[Interface]], [[Inheritance]], [[Method Overriding]], [[Duck Typing]]
+[[Interface]], [[Inheritance]], [[method-overriding|Method Overriding]], [[Duck Typing]]

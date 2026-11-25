@@ -323,8 +323,8 @@ Q_slice = warp_id * (B_r / warps_per_block)
 
 ## Related
 
-- [[FlashAttention]] — Original algorithm
+- [[wiki/concepts/flash-attention|FlashAttention]] — Original algorithm
 - [[IO-Awareness]] — Core principle
 - [[Split-Q]] — Warp partitioning scheme
 - [[Parallelism]] — Sequence-length parallelization
-- [[FlashAttention-2 Paper]] — Source paper
+- [[wiki/sources/flash-attention-2|FlashAttention-2 Paper]] — Source paper

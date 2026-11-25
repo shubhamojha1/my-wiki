@@ -195,7 +195,7 @@ output = sparse.matmul(input, sparse_weight)
 
 ## Related
 
-- [[Tensor Cores]] — Hardware that accelerates sparse ops
+- [[tensor-cores|Tensor Cores]] — Hardware that accelerates sparse ops
 - [[A100]] — Data center GPU with sparse support
-- [[RTX 4090]] — Consumer GPU with sparse support
-- [[GPU Deep Learning Guide]] — Source analysis (Tim Dettmers' research connects here)
+- [[rtx-4090|RTX 4090]] — Consumer GPU with sparse support
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Source analysis (Tim Dettmers' research connects here)

@@ -10,7 +10,7 @@ sources: ["hellointerview-api-design"]
 
 Two distinct checks that APIs perform on every protected request, frequently confused because both gate access:
 
-- **Authentication** — verifies *identity*: proving a user or service is who it claims to be. Typically done once per session/request via a credential such as an [[API Key]] or [[JWT]].
+- **Authentication** — verifies *identity*: proving a user or service is who it claims to be. Typically done once per session/request via a credential such as an [[api-key|API Key]] or [[JWT]].
 - **Authorization** — verifies *permission*: given a known identity, checking whether that identity is allowed to perform the specific requested action on the specific requested resource.
 
 ## Why Both Are Required
@@ -23,7 +23,7 @@ The common pattern is [[RBAC]] — assign roles to users and permission sets to 
 
 ## Related Concepts
 
-- [[API Key]] — one authentication mechanism
+- [[api-key|API Key]] — one authentication mechanism
 - [[JWT]] — another authentication mechanism, carrying identity claims directly in the token
 - [[RBAC]] — the common structure for authorization decisions
 - [[API Gateway]] — often the layer where authentication is enforced before a request reaches backend services

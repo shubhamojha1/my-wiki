@@ -47,7 +47,7 @@ UDP has no built-in security mechanism. Applications use **DTLS** (Datagram TLS)
 
 ## Related Concepts
 
-- [[TCP vs UDP]] — Parent concept
+- [[algomaster-tcp-vs-udp|TCP vs UDP]] — Parent concept
 - [[TCP]] — Alternative protocol
 - [[QUIC]] — Runs on UDP
-- [[OSI Layer 4: Transport]] — Layer
+- [[OSI Layer 4 Transport|OSI Layer 4: Transport]] — Layer

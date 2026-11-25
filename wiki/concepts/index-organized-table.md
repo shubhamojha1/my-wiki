@@ -36,7 +36,7 @@ An **Index-Organized Table** (IOT) is a storage organization where the table dat
 
 ## Related
 
-- [[B+Tree]] — The underlying data structure
-- [[Heap File]] — Traditional alternative (separate data/index)
-- [[Database Page]] — Where leaf nodes store data
-- [[Primary Key]] — The index key
+- [[b-tree|B+Tree]] — The underlying data structure
+- [[heap-file|Heap File]] — Traditional alternative (separate data/index)
+- [[database-page|Database Page]] — Where leaf nodes store data
+- [[primary-key|Primary Key]] — The index key

@@ -64,6 +64,6 @@ Lookup: compare query bounding box with MBRs top-down; prune branches that don't
 
 ## Related Concepts
 
-- [[Database Index]] — general index concepts
-- [[B+Tree]] — one-dimensional; unsuitable for spatial data
-- [[Geo-Based Sharding]] — sharding by geography; uses spatial locality
+- [[database-index|Database Index]] — general index concepts
+- [[b-tree|B+Tree]] — one-dimensional; unsuitable for spatial data
+- [[geo-based-sharding|Geo-Based Sharding]] — sharding by geography; uses spatial locality

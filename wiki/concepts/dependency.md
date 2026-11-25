@@ -83,4 +83,4 @@ deployer.deploy("payment-service", "2.4.1", client);
 
 ## Related Concepts
 
-[[Association]], [[Aggregation]], [[Composition]], [[Dependency Injection]], [[Loose Coupling]]
+[[Association]], [[Aggregation]], [[Composition]], [[dependency-injection|Dependency Injection]], [[Loose Coupling]]

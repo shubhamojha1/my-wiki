@@ -39,7 +39,7 @@ An IP address is like a home address. The street and city identify the neighborh
 
 ## Related Concepts
 
-- [[OSI Layer 3: Network]] — The layer where IP operates
+- [[OSI Layer 3 Network|OSI Layer 3: Network]] — The layer where IP operates
 - [[IPv4]] — Current dominant version
 - [[IPv6]] — Successor addressing scheme
 - [[CIDR Notation]] — Modern subnet notation

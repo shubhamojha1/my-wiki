@@ -41,4 +41,4 @@ Amazon ElastiCache makes it easy to deploy, operate, and scale an in-memory data
 
 ## Related Pages
 
-- [[Caching]], [[In-Memory Cache]], [[Redis]], [[Memcached]], [[Session Management]], [[Web Caching]]
+- [[Caching]], [[in-memory-cache|In-Memory Cache]], [[Redis]], [[Memcached]], [[session-management|Session Management]], [[web-caching|Web Caching]]

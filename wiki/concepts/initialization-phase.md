@@ -8,9 +8,9 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Initialization Phase
 
-The initialization phase is a dedicated stage of work, separate from implementation, whose objective is reliability rather than feature output. Implementation maximizes the quantity and quality of features shipped; initialization maximizes how dependable the environment and process are for every session that follows. [[Lecture 06. Make the Agent Initialize Before Every Work Session]] argues these are opposing objectives — an agent trying to do both at once builds infrastructure carelessly (configured but unverified) and produces fewer, worse features in the process.
+The initialization phase is a dedicated stage of work, separate from implementation, whose objective is reliability rather than feature output. Implementation maximizes the quantity and quality of features shipped; initialization maximizes how dependable the environment and process are for every session that follows. [[harness-engineering-lecture-06-initialize-before-every-work-session|Lecture 06. Make the Agent Initialize Before Every Work Session]] argues these are opposing objectives — an agent trying to do both at once builds infrastructure carelessly (configured but unverified) and produces fewer, worse features in the process.
 
-This is distinct from Lecture 05's [[Harness Initialization Flow]]: that's the lightweight clock-in/clock-out bookend around *every* session. The initialization phase described here is a one-time (or per-major-task) setup investment that happens *before* any of those sessions start.
+This is distinct from Lecture 05's [[harness-initialization-flow|Harness Initialization Flow]]: that's the lightweight clock-in/clock-out bookend around *every* session. The initialization phase described here is a one-time (or per-major-task) setup investment that happens *before* any of those sessions start.
 
 ## Unverified Accumulation
 
@@ -20,7 +20,7 @@ Unverified accumulation is the specific failure that results from skipping a ded
 
 1. A runnable environment.
 2. A verifiable test framework.
-3. A [[Startup Readiness Checklist]] document.
+3. A [[startup-readiness-checklist|Startup Readiness Checklist]] document.
 4. A task breakdown with acceptance criteria.
 5. A git checkpoint commit.
 
@@ -28,8 +28,8 @@ Starting from a project template outperforms starting from an empty directory, s
 
 ## Related
 
-- [[Startup Readiness Checklist]]
-- [[Harness Initialization Flow]]
-- [[Rebuild Cost]]
-- [[Harness Engineering]]
-- [[Capability Gap]]
+- [[startup-readiness-checklist|Startup Readiness Checklist]]
+- [[harness-initialization-flow|Harness Initialization Flow]]
+- [[rebuild-cost|Rebuild Cost]]
+- [[harness-engineering|Harness Engineering]]
+- [[capability-gap|Capability Gap]]

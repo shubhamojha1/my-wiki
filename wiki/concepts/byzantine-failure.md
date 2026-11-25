@@ -46,6 +46,6 @@ To tolerate `f` Byzantine nodes, a system needs at least `n ≥ 3f + 1` total no
 ## Related Concepts
 
 - [[Byzantine Generals Problem]] — the classic formulation
-- [[Practical Byzantine Fault Tolerance]] — pBFT algorithm (Castro & Liskov, 1999)
-- [[Consensus Problem]] — the goal BFT protocols achieve under Byzantine assumptions
+- [[practical-byzantine-fault-tolerance|Practical Byzantine Fault Tolerance]] — pBFT algorithm (Castro & Liskov, 1999)
+- [[consensus-problem|Consensus Problem]] — the goal BFT protocols achieve under Byzantine assumptions
 - [[Crash Failure]] — simpler failure model (fail-stop)

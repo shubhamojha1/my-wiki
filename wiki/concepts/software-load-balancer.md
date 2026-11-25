@@ -66,4 +66,4 @@ For most systems, start with software load balancing and move to smart clients o
 
 ## Related Concepts
 
-[[Load Balancing]], [[HAProxy]], [[Hardware Load Balancer]], [[Smart Client]], [[Horizontal Scalability]]
+[[load-balancing|Load Balancing]], [[HAProxy]], [[hardware-load-balancer|Hardware Load Balancer]], [[smart-client|Smart Client]], [[horizontal-scalability|Horizontal Scalability]]

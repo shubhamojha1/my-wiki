@@ -37,7 +37,7 @@ A **B+Tree** is a self-balancing tree data structure that maintains sorted data 
 
 ## Related
 
-- [[Index-Organized Table]] — Uses B+Tree to store data
-- [[Database Page]] — B+Tree nodes are stored in pages
-- [[Primary Key]] — Often the B+Tree key
-- [[Clustered Index]] — Table ordered by index key
+- [[index-organized-table|Index-Organized Table]] — Uses B+Tree to store data
+- [[database-page|Database Page]] — B+Tree nodes are stored in pages
+- [[primary-key|Primary Key]] — Often the B+Tree key
+- [[clustered-index|Clustered Index]] — Table ordered by index key

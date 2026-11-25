@@ -323,6 +323,6 @@ float example(float a, float b, float c) {
 ## Related
 
 - [[ILP]] — Exploiting instruction-level parallelism
-- [[Warp Scheduler]] — Hardware that hides latency
+- [[warp-scheduler|Warp Scheduler]] — Hardware that hides latency
 - [[Occupancy]] — Need enough parallelism
-- [[CUDA Synchronization]] — Managing dependencies
+- [[cuda-synchronization|CUDA Synchronization]] — Managing dependencies

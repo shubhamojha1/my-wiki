@@ -298,5 +298,5 @@ ncu --metrics sm__warps_active.avg.pct_of_peak_sustained \
 
 - [[Occupancy]] — Warps per SM
 - [[ILP]] — Instruction-level parallelism
-- [[Instruction Dependencies]] — What causes stalls
-- [[Memory Bandwidth]] — Common stall reason
+- [[instruction-dependencies|Instruction Dependencies]] — What causes stalls
+- [[memory-bandwidth|Memory Bandwidth]] — Common stall reason

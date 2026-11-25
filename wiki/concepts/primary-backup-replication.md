@@ -68,8 +68,8 @@ sources: [mixu-distributed-systems-book]
 
 ## Related Concepts
 
-- [[Replication (Distributed)]] — general replication concepts
-- [[Replication Lag]] — the delay between primary and backup
+- [[replication-distributed|Replication (Distributed)]] — general replication concepts
+- [[replication-lag|Replication Lag]] — the delay between primary and backup
 - [[Failover]] — promoting a backup to primary
-- [[Synchronous Replication]] — zero-loss variant
-- [[Asynchronous Replication]] — high-performance variant
+- [[replication-sync|Synchronous Replication]] — zero-loss variant
+- [[replication-async|Asynchronous Replication]] — high-performance variant

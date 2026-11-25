@@ -57,5 +57,5 @@ Modern GPUs (Turing, Ampere) allow unlimited warp divergence with no branch limi
 ## Related
 
 - [[SIMT]] — The architecture where divergence occurs
-- [[Streaming Multiprocessor]] — Hardware that executes warps
-- [[CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture
+- [[streaming-multiprocessor|Streaming Multiprocessor]] — Hardware that executes warps
+- [[cs179_2026_lec02|CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture

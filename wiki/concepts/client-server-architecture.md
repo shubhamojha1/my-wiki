@@ -28,10 +28,10 @@ Key enabling technologies: [[HTTP]]/[[HTTPS]], [[DNS]], [[TCP]]/[[IP]], [[REST A
 
 ## Architectural Tiers
 
-- [[One-Tier Architecture]] — everything in a single application
-- [[Two-Tier Architecture]] — client (UI) + server (logic + data)
-- [[Three-Tier Architecture]] — presentation + logic + data layers
-- [[N-Tier Architecture]] — 3-tier + specialized layers (caching, auth, load balancing)
+- [[one-tier-architecture|One-Tier Architecture]] — everything in a single application
+- [[two-tier-architecture|Two-Tier Architecture]] — client (UI) + server (logic + data)
+- [[three-tier-architecture|Three-Tier Architecture]] — presentation + logic + data layers
+- [[ntier-architecture|N-Tier Architecture]] — 3-tier + specialized layers (caching, auth, load balancing)
 
 ## Advantages
 
@@ -39,22 +39,22 @@ Centralized management, scalability (vertical/horizontal), data integrity, resou
 
 ## Challenges
 
-[[Single Point of Failure]] (server crash affects all), performance bottlenecks under load, operational complexity at scale.
+[[single-point-of-failure|Single Point of Failure]] (server crash affects all), performance bottlenecks under load, operational complexity at scale.
 
 ## Scaling Techniques
 
-- [[Load Balancing]] — distribute requests across server pools
+- [[load-balancing|Load Balancing]] — distribute requests across server pools
 - [[Caching]] — serve frequently accessed data faster (Redis, CDN)
-- [[Horizontal Scalability]] — add more servers instead of bigger ones
+- [[horizontal-scalability|Horizontal Scalability]] — add more servers instead of bigger ones
 - [[Microservices]] — decompose monolith into independent deployable services
 
 ## Contrast: Peer-to-Peer Architecture
 
-In [[Peer-to-Peer Network|P2P architecture]], there is no central server. Each peer acts as both client and server, sharing resources directly. Client-server offers simpler management and predictable performance, while P2P provides better fault tolerance and horizontal scalability at the cost of coordination complexity.
+In [[peer-to-peer-network|P2P architecture]], there is no central server. Each peer acts as both client and server, sharing resources directly. Client-server offers simpler management and predictable performance, while P2P provides better fault tolerance and horizontal scalability at the cost of coordination complexity.
 
 ## See Also
 
 - [[Scalability]]
 - [[Availability]]
 - [[Reliability]]
-- [[Peer-to-Peer Network]] — The decentralized alternative
+- [[peer-to-peer-network|Peer-to-Peer Network]] — The decentralized alternative

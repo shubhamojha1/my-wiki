@@ -263,5 +263,5 @@ output = flash_attn_func(q, k, v, dropout_p=0.0, softmax_scale=None)
 - [[Tiling]] — Block-based computation technique
 - [[Recomputation]] — Gradient checkpointing for attention
 - [[Attention]] — Standard attention mechanism
-- [[Block-Sparse Attention]] — Approximate variant
-- [[FlashAttention Paper]] — Source paper
+- [[block-sparse-attention|Block-Sparse Attention]] — Approximate variant
+- [[wiki/sources/flash-attention|FlashAttention Paper]] — Source paper

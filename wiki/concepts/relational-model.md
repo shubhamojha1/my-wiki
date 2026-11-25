@@ -25,7 +25,7 @@ Data model proposed by Ted Codd at IBM in 1969. The foundation of modern relatio
 
 ### Manipulation
 - **Declarative**: Specify what you want, not how to get it
-- [[Relational Algebra]] operations for data retrieval
+- [[relational-algebra|Relational Algebra]] operations for data retrieval
 
 ## Key Properties
 
@@ -39,8 +39,8 @@ The relational model provides isolation between application logic and physical s
 
 ## Related Concepts
 
-- [[Primary Key]]
-- [[Foreign Key]]
+- [[primary-key|Primary Key]]
+- [[foreign-key|Foreign Key]]
 - [[SQL]]
-- [[Relational Algebra]]
+- [[relational-algebra|Relational Algebra]]
 - [[Relational Database]]

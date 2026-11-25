@@ -147,7 +147,7 @@ The 7% memory bandwidth difference explains much of the performance gap.
 
 ## Related
 
-- [[Tensor Cores]] — What memory bandwidth feeds
-- [[L2 Cache]] — On-chip memory that helps hide latency
-- [[H100]], [[A100]], [[RTX 4090]] — GPUs with different bandwidth
-- [[GPU Deep Learning Guide]] — Source analysis
+- [[tensor-cores|Tensor Cores]] — What memory bandwidth feeds
+- [[l2-cache|L2 Cache]] — On-chip memory that helps hide latency
+- [[H100]], [[A100]], [[rtx-4090|RTX 4090]] — GPUs with different bandwidth
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Source analysis

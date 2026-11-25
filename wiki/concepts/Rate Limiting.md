@@ -10,7 +10,7 @@ sources: ["algomaster-api-gateway", "algomaster-rate-limiting-algorithms", "http
 
 **Rate limiting** controls how many requests a client can make in a given time window.
 
-In distributed systems, rate limiting is not just an algorithm choice. A [[Distributed Rate Limiter]] must decide where enforcement runs, how clients are identified, where shared state lives, and what happens when the state store is unavailable.
+In distributed systems, rate limiting is not just an algorithm choice. A [[distributed-rate-limiter|Distributed Rate Limiter]] must decide where enforcement runs, how clients are identified, where shared state lives, and what happens when the state store is unavailable.
 
 ## How It Works
 
@@ -29,7 +29,7 @@ Common placement options:
 - **Dedicated service**: centralizes state and can receive rich application context, but adds a network hop and another service dependency.
 - **[[API Gateway]] / load balancer**: blocks excess requests at the edge before they reach application servers. This is the common production choice, but it only sees request-visible context such as headers, path, IP address, API key, and JWT claims.
 
-Distributed enforcement needs shared state. [[Redis]] is often used to store per-client counters or [[Token Bucket]] state, while [[Redis Cluster]] or [[Consistent Hashing]] shards that state at high write volume.
+Distributed enforcement needs shared state. [[Redis]] is often used to store per-client counters or [[token-bucket|Token Bucket]] state, while [[redis-cluster|Redis Cluster]] or [[consistent-hashing|Consistent Hashing]] shards that state at high write volume.
 
 ## Common Limits
 
@@ -53,31 +53,31 @@ Rate limits can be keyed by several identifiers:
 - API key for developer APIs
 - Global or endpoint-specific keys for protecting a whole system or costly endpoint
 
-Real systems layer multiple [[Rate Limit Rule]] pages and deny a request when any applicable rule is exhausted.
+Real systems layer multiple [[rate-limit-rule|Rate Limit Rule]] pages and deny a request when any applicable rule is exhausted.
 
 ## Algorithms
 
-### [[Token Bucket]]
+### [[token-bucket|Token Bucket]]
 - Bucket holds tokens, refilled at fixed rate
 - Allows bursts up to bucket capacity
 - Simple to implement
 
-### [[Leaky Bucket]]
+### [[leaky-bucket|Leaky Bucket]]
 - Queue-based; requests processed at constant rate
 - Smooths out traffic, prevents bursts
 - Drops excess requests immediately
 
-### [[Fixed Window Counter]]
+### [[fixed-window-counter|Fixed Window Counter]]
 - Time divided into fixed windows; counter resets each window
 - Boundary problem: allows 2x rate at window edges
 - Simplest algorithm
 
-### [[Sliding Window Log]]
+### [[sliding-window-log|Sliding Window Log]]
 - Stores timestamp log per request; removes expired entries
 - Most accurate, no boundary issues
 - Memory-intensive for high-volume APIs
 
-### [[Sliding Window Counter]]
+### [[sliding-window-counter|Sliding Window Counter]]
 - Hybrid: weighted sum of current + previous window counts
 - Good accuracy, low memory (O(1) per client)
 - Trade-off: approximation vs exact accuracy

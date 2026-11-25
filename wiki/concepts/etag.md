@@ -8,7 +8,7 @@ sources: ["https://www.freecodecamp.org/news/an-in-depth-introduction-to-http-ca
 
 # ETag (Entity Tag)
 
-**Definition:** An HTTP response header providing an opaque identifier representing a specific version of a resource. Used by [[Conditional Request]] headers (`If-None-Match`) to determine if a cached copy is still valid.
+**Definition:** An HTTP response header providing an opaque identifier representing a specific version of a resource. Used by [[conditional-request|Conditional Request]] headers (`If-None-Match`) to determine if a cached copy is still valid.
 
 ## Format
 
@@ -66,4 +66,4 @@ Many web servers auto-generate ETags from file metadata (inode, size, modificati
 
 ## Related Pages
 
-- [[Conditional Request]], [[Cache-Control]], [[HTTP Caching]], [[Vary Header]]
+- [[conditional-request|Conditional Request]], [[Cache-Control]], [[http-caching|HTTP Caching]], [[vary-header|Vary Header]]

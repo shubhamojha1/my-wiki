@@ -69,4 +69,4 @@ public boolean withdraw(double amount) {
 
 ## Related Concepts
 
-[[Encapsulation]], [[Getter Setter Pattern]], [[Business Rules]]
+[[Encapsulation]], [[getter-setter|Getter Setter Pattern]], [[Business Rules]]

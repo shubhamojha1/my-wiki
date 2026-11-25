@@ -31,22 +31,22 @@ If the link between primary and replica breaks, only missed commands replay from
 
 ## Benefits
 
-- **Reliability & DR**: Replicas hold recent data; [[RPO and RTO]] driven by replication strategy
+- **Reliability & DR**: Replicas hold recent data; [[rpo-rto|RPO and RTO]] driven by replication strategy
 - **Performance**: Replicas handle reads, primary focuses on writes
 - **Geo-distribution**: Serve data from regionally close replicas
 - **Engineering efficiency**: Automated sync instead of manual scripts
 
 ## Challenges
 
-- [[Replication Lag]] — Stale reads in async setups
+- [[replication-lag|Replication Lag]] — Stale reads in async setups
 - Conflict resolution — LWW policies, CRDTs, or application rules
 - Infrastructure cost — Additional compute and storage
 - Bandwidth consumption — Log-based CDC reduces data in flight
 
 ## Related
 
-- [[Replication (Distributed)]] — From Mixu's distributed systems
-- [[Synchronous Replication]] — Strong consistency, higher latency
-- [[Asynchronous Replication]] — High performance, eventual consistency
-- [[Active-Active Geo Distribution]] — Multi-master with CRDTs
+- [[replication-distributed|Replication (Distributed)]] — From Mixu's distributed systems
+- [[replication-sync|Synchronous Replication]] — Strong consistency, higher latency
+- [[replication-async|Asynchronous Replication]] — High performance, eventual consistency
+- [[active-active-geo-distribution|Active-Active Geo Distribution]] — Multi-master with CRDTs
 - [[Change Data Capture (CDC)]] — Common technique for change capture

@@ -80,7 +80,7 @@ sentinel parallel-syncs mymaster 1            # replicas syncing at once
 
 ## Related Concepts
 
-- [[Primary-Backup Replication]] — the replication topology Sentinel monitors
+- [[primary-backup-replication|Primary-Backup Replication]] — the replication topology Sentinel monitors
 - [[Failover]] — the action Sentinel automates
-- [[Quorum (Distributed)]] — how Sentinels agree on primary failure
-- [[Redis Cluster]] — alternative for horizontal scaling
+- [[quorum-distributed|Quorum (Distributed)]] — how Sentinels agree on primary failure
+- [[redis-cluster|Redis Cluster]] — alternative for horizontal scaling

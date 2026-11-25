@@ -66,7 +66,7 @@ Normalization by `√(deg(v)·deg(u))` prevents high-degree nodes from dominatin
 
 ## Related Concepts
 
-- [[Graph Neural Network]] — the broader class
-- [[Message Passing]] — the unified framework GCN instantiates
-- [[Graph Attention]] — replaces fixed weights with learned attention coefficients
-- [[Skip Connection]] — added in deep GNNs to combat over-smoothing
+- [[graph-neural-network|Graph Neural Network]] — the broader class
+- [[message-passing|Message Passing]] — the unified framework GCN instantiates
+- [[graph-attention|Graph Attention]] — replaces fixed weights with learned attention coefficients
+- [[skip-connection|Skip Connection]] — added in deep GNNs to combat over-smoothing

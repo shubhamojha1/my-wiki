@@ -42,5 +42,5 @@ The GPT-3 paper showed that larger language models become better at few-shot lea
 ## Related
 
 - [[GPT-3]] — First demonstrated few-shot at scale
-- [[GPT-3 Paper]] — The original paper
-- [[In-Context Learning]] — The mechanism
+- [[gpt3-paper|GPT-3 Paper]] — The original paper
+- [[wiki/concepts/in-context-learning|In-Context Learning]] — The mechanism

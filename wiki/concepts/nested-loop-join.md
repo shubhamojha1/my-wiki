@@ -39,6 +39,6 @@ for each tuple t1 in outer table:
 
 ## Related
 
-- [[Hash Join]] — Usually faster
-- [[Sort-Merge Join]] — Alternative
+- [[hash-join|Hash Join]] — Usually faster
+- [[sort-merge-join|Sort-Merge Join]] — Alternative
 - [[Join]] — General concept

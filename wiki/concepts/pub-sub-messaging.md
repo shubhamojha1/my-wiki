@@ -52,7 +52,7 @@ Unlike traditional pub/sub, Kafka adds:
 
 ## Use Cases
 
-- [[Event-Driven Architecture]] — Core communication model for EDA
+- [[event-driven-architecture|Event-Driven Architecture]] — Core communication model for EDA
 - Real-time notifications (social media likes, comments)
 - Data pipeline integration
 - [[Microservices]] communication
@@ -61,7 +61,7 @@ Unlike traditional pub/sub, Kafka adds:
 
 ## Related
 
-- [[Apache Kafka]]
-- [[Distributed Commit Log]]
-- [[Event-Driven Architecture]]
-- [[Event-Driven Microservices]]
+- [[apache-kafka|Apache Kafka]]
+- [[distributed-commit-log|Distributed Commit Log]]
+- [[event-driven-architecture|Event-Driven Architecture]]
+- [[event-driven-microservices|Event-Driven Microservices]]

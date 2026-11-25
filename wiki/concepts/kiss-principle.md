@@ -64,4 +64,4 @@ public class Calculator {
 
 ## Related Principles
 
-[[DRY Principle]], [[YAGNI Principle]]
+[[dry-principle|DRY Principle]], [[yagni-principle|YAGNI Principle]]

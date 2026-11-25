@@ -109,7 +109,7 @@ Benefits:
 
 ## Related
 
-- [[FlashAttention-3]] — The algorithm
-- [[Warp Specialization]] — Producer-consumer asynchrony
-- [[GEMM-Softmax Overlap]] — Pingpong scheduling
-- [[FP8 Attention]] — Low-precision techniques
+- [[wiki/concepts/flash-attention-3|FlashAttention-3]] — The algorithm
+- [[warp-specialization|Warp Specialization]] — Producer-consumer asynchrony
+- [[gemm-softmax-overlap|GEMM-Softmax Overlap]] — Pingpong scheduling
+- [[fp8-attention|FP8 Attention]] — Low-precision techniques

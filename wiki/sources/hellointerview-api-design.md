@@ -8,7 +8,7 @@ sources: ["https://www.hellointerview.com/learn/system-design/core-concepts/api-
 
 # API Design for System Design Interviews
 
-Source: [[Hello Interview]] core-concepts guide.
+Source: [[hello-interview|Hello Interview]] core-concepts guide.
 
 ## Framing
 
@@ -36,7 +36,7 @@ Three ways data reaches an API, given as a single worked example (`POST /events/
 The article contrasts two pagination approaches in more depth than this wiki had:
 
 - Offset-based (`?offset=20&limit=10`): intuitive, but unstable under concurrent writes — new records can shift results, causing duplicates or skips.
-- [[Cursor-Based Pagination]] (`?cursor=<token>&limit=10`, response includes a `next_cursor`): stable under real-time data, but harder to support "jump to page N" navigation.
+- [[cursor-based-pagination|Cursor-Based Pagination]] (`?cursor=<token>&limit=10`, response includes a `next_cursor`): stable under real-time data, but harder to support "jump to page N" navigation.
 
 Interview guidance: offset-based is fine by default; reach for cursor-based specifically under high-volume or real-time scenarios.
 
@@ -51,8 +51,8 @@ The article notes many system design breakdowns skip versioning entirely, sugges
 
 ## New Ground: Authentication, Authorization, and Rate Limiting
 
-- **[[Authentication vs. Authorization]]** — the article's core distinction: authentication verifies identity, authorization verifies permission. Both checks are required together (valid token *and* ownership/role).
-- **[[API Key]]** vs **[[JWT]]** as the two credential mechanisms it names: API keys for server-to-server and third-party developer access; JWTs for stateless user sessions, since any service holding the verification key can validate a JWT independently — a natural fit for distributed systems.
+- **[[authentication-vs-authorization|Authentication vs. Authorization]]** — the article's core distinction: authentication verifies identity, authorization verifies permission. Both checks are required together (valid token *and* ownership/role).
+- **[[api-key|API Key]]** vs **[[JWT]]** as the two credential mechanisms it names: API keys for server-to-server and third-party developer access; JWTs for stateless user sessions, since any service holding the verification key can validate a JWT independently — a natural fit for distributed systems.
 - **[[RBAC]]** — roles (customer / venue manager / admin in the article's ticketing example) map to permission sets, checked alongside authentication on every request.
 - Rate limiting is covered at a level this wiki's existing [[Rate Limiting]] page already exceeds — the article's guidance (per-user/per-IP/per-endpoint limits, `429` on exceedance) adds nothing new here.
 
@@ -63,12 +63,12 @@ The article notes many system design breakdowns skip versioning entirely, sugges
 - [[gRPC]]
 - [[Over-fetching]]
 - [[Under-fetching]]
-- [[Page Pagination]]
-- [[Cursor-Based Pagination]]
-- [[API Versioning]]
-- [[Authentication vs. Authorization]]
-- [[API Key]]
+- [[page-pagination|Page Pagination]]
+- [[cursor-based-pagination|Cursor-Based Pagination]]
+- [[api-versioning|API Versioning]]
+- [[authentication-vs-authorization|Authentication vs. Authorization]]
+- [[api-key|API Key]]
 - [[JWT]]
 - [[RBAC]]
 - [[Rate Limiting]]
-- [[Hello Interview]]
+- [[hello-interview|Hello Interview]]

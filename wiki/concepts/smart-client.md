@@ -76,4 +76,4 @@ A smart client must handle:
 
 ## Related Concepts
 
-[[Load Balancing]], [[Software Load Balancer]], [[Hardware Load Balancer]]
+[[load-balancing|Load Balancing]], [[software-load-balancer|Software Load Balancer]], [[hardware-load-balancer|Hardware Load Balancer]]

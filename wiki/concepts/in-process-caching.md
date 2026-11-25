@@ -18,7 +18,7 @@ Caching data in local memory within an application process itself, rather than i
 
 ## vs. Other Cache Locations
 
-| | In-Process | [[In-Memory Cache|External (Redis/Memcached)]] |
+| | In-Process | [[in-memory-cache\|External (Redis/Memcached)]] |
 |---|---|---|
 | Location | Inside the app process | Separate service/network hop |
 | Sharing | Per-instance, not shared | Shared across all app servers |
@@ -26,10 +26,10 @@ Caching data in local memory within an application process itself, rather than i
 | Consistency across instances | None by default | Consistent (single shared store) |
 | Scaling | Scales with app instances (duplicated) | Scales independently |
 
-In-process caching is the wrong choice for data that must be consistent across servers (e.g. session state, rate-limit counters) — see [[In-Memory Cache]] for the shared alternative used there.
+In-process caching is the wrong choice for data that must be consistent across servers (e.g. session state, rate-limit counters) — see [[in-memory-cache|In-Memory Cache]] for the shared alternative used there.
 
 ## Related Concepts
 
 - [[Caching]] — the broader set of cache locations this is one of
-- [[In-Memory Cache]] — the shared, external alternative
-- [[Application Caching]] — a separate axis (who manages cache logic), not to be confused with cache location
+- [[in-memory-cache|In-Memory Cache]] — the shared, external alternative
+- [[application-caching|Application Caching]] — a separate axis (who manages cache logic), not to be confused with cache location

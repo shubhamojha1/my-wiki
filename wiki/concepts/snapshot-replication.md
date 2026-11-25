@@ -58,7 +58,7 @@ Redis uses snapshot replication as the first phase of primary–replica sync:
 
 ## Related Concepts
 
-- [[Transactional Replication]] — continuous, change-level replication
-- [[Primary-Backup Replication]] — topology that uses snapshot for initial sync
-- [[Data Replication]] — general replication concepts
-- [[Change Data Capture]] — alternative for continuous incremental replication
+- [[transactional-replication|Transactional Replication]] — continuous, change-level replication
+- [[primary-backup-replication|Primary-Backup Replication]] — topology that uses snapshot for initial sync
+- [[data-replication|Data Replication]] — general replication concepts
+- [[Change Data Capture (CDC)|Change Data Capture]] — alternative for continuous incremental replication

@@ -55,11 +55,11 @@ Trace: GET /checkout
 
 ## Relation to Observability
 
-Distributed tracing is one of the **three pillars of observability** alongside [[Log Aggregation|logs]] and [[Metrics|metrics]]. It provides the contextual linkage that logs alone cannot — showing how a single request flows across services.
+Distributed tracing is one of the **three pillars of observability** alongside [[log-aggregation|logs]] and [[Metrics|metrics]]. It provides the contextual linkage that logs alone cannot — showing how a single request flows across services.
 
 ## Related
 
-- [[Log Aggregation]] — Combines logs across services; tracing adds cross-service context
+- [[log-aggregation|Log Aggregation]] — Combines logs across services; tracing adds cross-service context
 - [[OpenTelemetry]] — Open standard for traces, metrics, and logs
-- [[Service Discovery]] — Services must find each other before tracing can instrument calls
+- [[service-discovery|Service Discovery]] — Services must find each other before tracing can instrument calls
 - [[Microservices]] — Tracing is essential for microservice observability

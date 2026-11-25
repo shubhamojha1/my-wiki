@@ -57,10 +57,10 @@ Adding RECURSIVE enables self-referencing queries:
 - SQL becomes Turing-complete
 - Used for hierarchies, graphs, sequences
 
-See [[Recursive CTE]].
+See [[recursive-cte|Recursive CTE]].
 
 ## Related
 
 - [[SQL]]
-- [[Recursive CTE]]
-- [[Window Functions]]
+- [[recursive-cte|Recursive CTE]]
+- [[window-function|Window Functions]]

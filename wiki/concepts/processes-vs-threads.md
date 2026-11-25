@@ -71,6 +71,6 @@ Process switches require changing virtual address space → TLB flush → cache 
 
 ## Related
 
-- [[Concurrency vs Parallelism]]
-- [[Thread Safety]]
-- [[Race Conditions]]
+- [[wiki/concepts/concurrency-vs-parallelism|Concurrency vs Parallelism]]
+- [[thread-safety|Thread Safety]]
+- [[race-conditions|Race Conditions]]

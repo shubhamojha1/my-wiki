@@ -55,4 +55,4 @@ Caching section of the popular system-design-primer repo by Donne Martin. Covers
 
 ## Related Pages
 
-- [[Caching]], [[Cache-Aside]], [[Write-Through Cache]], [[Write-Behind Cache]], [[Refresh-Ahead Cache]], [[Application Caching]], [[In-Memory Cache]]
+- [[Caching]], [[Cache-Aside]], [[write-through-cache|Write-Through Cache]], [[write-behind-cache|Write-Behind Cache]], [[refresh-ahead-cache|Refresh-Ahead Cache]], [[application-caching|Application Caching]], [[in-memory-cache|In-Memory Cache]]

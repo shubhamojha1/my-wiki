@@ -15,5 +15,5 @@ The point of the example is not that the model was weak. It is that the model ne
 ## Related
 
 - [[Anthropic]]
-- [[Harness Engineering]]
-- [[Verification Gap]]
+- [[harness-engineering|Harness Engineering]]
+- [[verification-gap|Verification Gap]]

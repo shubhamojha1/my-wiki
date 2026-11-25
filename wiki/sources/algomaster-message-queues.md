@@ -56,10 +56,10 @@ RabbitMQ (AMQP, flexible routing), Apache Kafka (high-throughput streaming), Ama
 
 ## Related Concepts
 
-- [[Message Queue]] — Core pattern
-- [[Pub/Sub Messaging]] — Fan-out variant
-- [[Dead Letter Queue]] — Failed message handling
-- [[Apache Kafka]] — Log-based implementation
+- [[message-queue|Message Queue]] — Core pattern
+- [[pub-sub-messaging|Pub/Sub Messaging]] — Fan-out variant
+- [[dead-letter-queue|Dead Letter Queue]] — Failed message handling
+- [[apache-kafka|Apache Kafka]] — Log-based implementation
 
 ## Source
 

@@ -52,4 +52,4 @@ Vertical scaling concentrates resources on fewer machines, making each more crit
 
 ## Related Concepts
 
-[[Horizontal Scalability]], [[Load Balancing]], [[Replication (Distributed)]], [[Fault Tolerance]], [[Availability]]
+[[horizontal-scalability|Horizontal Scalability]], [[load-balancing|Load Balancing]], [[replication-distributed|Replication (Distributed)]], [[fault-tolerance|Fault Tolerance]], [[Availability]]

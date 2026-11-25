@@ -52,5 +52,5 @@ class LeastConnections:
 
 ## Related Concepts
 
-- [[Load Balancing Algorithms]] — Parent concept
+- [[algomaster-load-balancing-algorithms|Load Balancing Algorithms]] — Parent concept
 - [[Least Response Time]] — Response time-based version

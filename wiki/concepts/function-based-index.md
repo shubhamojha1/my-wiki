@@ -59,6 +59,6 @@ CREATE INDEX idx_email ON users ((data->>'email'));
 
 ## Related Concepts
 
-- [[Database Index]] — general index concepts
-- [[Partial Index]] — indexes a subset of rows (orthogonal feature, can be combined)
-- [[Covering Index]] — includes non-key columns to avoid table lookup
+- [[database-index|Database Index]] — general index concepts
+- [[partial-index|Partial Index]] — indexes a subset of rows (orthogonal feature, can be combined)
+- [[covering-index|Covering Index]] — includes non-key columns to avoid table lookup

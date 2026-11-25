@@ -18,7 +18,7 @@ A binary relation ≤ is a total order if for all elements a, b, c:
 - **Antisymmetry**: if `a ≤ b` and `b ≤ a`, then `a = b`
 - **Transitivity**: if `a ≤ b` and `b ≤ c`, then `a ≤ c`
 
-Contrast with [[Partial Order]], where some pairs may be incomparable.
+Contrast with [[partial-order|Partial Order]], where some pairs may be incomparable.
 
 ## Single Node Reality
 
@@ -39,7 +39,7 @@ Total order in distributed systems requires one of:
 |----------|-----------|------|
 | Single-leader log | Leader sequences all writes | Leader bottleneck, SPOF |
 | Atomic broadcast | All nodes deliver same messages in same order | Consensus overhead |
-| Logical clocks | [[Lamport Clocks]] + tie-breaking | Only partial order; ties require node ID |
+| Logical clocks | [[lamport-clocks\|Lamport Clocks]] + tie-breaking | Only partial order; ties require node ID |
 | Physical clocks | GPS/atomic clocks (e.g., Spanner TrueTime) | Expensive infrastructure |
 
 ## Total Order Broadcast
@@ -48,8 +48,8 @@ Total order in distributed systems requires one of:
 
 ## Related Concepts
 
-- [[Partial Order]] — weaker ordering where not all pairs are comparable
-- [[Lamport Clocks]] — provide partial order; not sufficient for total order alone
-- [[Vector Clocks]] — detect concurrency; also not total order
+- [[partial-order|Partial Order]] — weaker ordering where not all pairs are comparable
+- [[lamport-clocks|Lamport Clocks]] — provide partial order; not sufficient for total order alone
+- [[vector-clocks|Vector Clocks]] — detect concurrency; also not total order
 - [[Consensus]] — required to achieve total order across nodes
-- [[CAP Theorem]] — achieving total order with consistency requires coordination
+- [[cap-theorem|CAP Theorem]] — achieving total order with consistency requires coordination

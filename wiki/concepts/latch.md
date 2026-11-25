@@ -48,14 +48,14 @@ This prevents corruption without blocking reads for the entire tree.
 
 ## Where Latches Are Used
 
-- [[Buffer Pool]] page table: reading/updating frame metadata
-- [[B+Tree]] interior and leaf nodes: during traversal and modification
-- [[Page Table]] hash buckets: concurrent page lookup
+- [[buffer-pool|Buffer Pool]] page table: reading/updating frame metadata
+- [[b-tree|B+Tree]] interior and leaf nodes: during traversal and modification
+- [[page-table|Page Table]] hash buckets: concurrent page lookup
 - WAL buffer: writing log records concurrently
 
 ## Related Concepts
 
 - [[Lock]] — transaction-level concurrency control
-- [[Reader-Writer Latch]] — the R/W variant with shared/exclusive modes
-- [[B+Tree]] — uses latch crabbing during tree traversal
-- [[Critical Section]] — the protected region a latch guards
+- [[reader-writer-latch|Reader-Writer Latch]] — the R/W variant with shared/exclusive modes
+- [[b-tree|B+Tree]] — uses latch crabbing during tree traversal
+- [[critical-sections|Critical Section]] — the protected region a latch guards

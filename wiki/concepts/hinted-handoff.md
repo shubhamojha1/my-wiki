@@ -43,16 +43,16 @@ Hinted handoff preserves **write availability** during transient failures withou
 | **Maintains availability** | Writes succeed even when intended nodes are down |
 | **Eventual consistency** | The hint recipient may serve stale reads until handoff completes |
 | **Data loss risk** | If stand-in node D fails before delivering the hint, data is lost (unless D itself has replicas) |
-| **Scope** | Designed for short-lived outages; longer outages use [[Merkle Tree]] anti-entropy for repair |
+| **Scope** | Designed for short-lived outages; longer outages use [[merkle-tree\|Merkle Tree]] anti-entropy for repair |
 
 ## Sloppy Quorum Relationship
 
-Hinted handoff works alongside [[Sloppy Quorum]]: the coordinator picks the first N **healthy** nodes from the preference list (skipping unavailable ones), then uses hinted handoff to ensure eventual delivery to the true owners.
+Hinted handoff works alongside [[sloppy-quorum|Sloppy Quorum]]: the coordinator picks the first N **healthy** nodes from the preference list (skipping unavailable ones), then uses hinted handoff to ensure eventual delivery to the true owners.
 
 ## Related Concepts
 
 - [[Dynamo]] — canonical use case; described in the original paper
-- [[Sloppy Quorum]] — the quorum strategy that pairs with hinted handoff
-- [[Merkle Tree]] — handles permanent failures where hints can't be delivered
-- [[Data Replication]] — the broader replication strategy
-- [[Eventual Consistency]] — the consistency model maintained with hinted handoff
+- [[sloppy-quorum|Sloppy Quorum]] — the quorum strategy that pairs with hinted handoff
+- [[merkle-tree|Merkle Tree]] — handles permanent failures where hints can't be delivered
+- [[data-replication|Data Replication]] — the broader replication strategy
+- [[eventual-consistency|Eventual Consistency]] — the consistency model maintained with hinted handoff

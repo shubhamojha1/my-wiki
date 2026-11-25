@@ -57,7 +57,7 @@ From Java's `Thread.State` enum:
 
 ## Related Concepts
 
-- [[Thread Lifecycle]] — Concept page
-- [[algomaster-Processes vs Threads]]
-- [[Thread Safety]]
-- [[Race Conditions]]
+- [[thread-lifecycle|Thread Lifecycle]] — Concept page
+- [[algomaster-processes-vs-threads|algomaster-Processes vs Threads]]
+- [[thread-safety|Thread Safety]]
+- [[race-conditions|Race Conditions]]

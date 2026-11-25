@@ -34,11 +34,11 @@ Partitioning divides a dataset into smaller, independent sets across multiple no
 
 ## Partitioning vs. Sharding
 
-Scope is the distinguishing factor: partitioning divides a table into smaller pieces *within a single database instance*, either horizontally (splitting rows) or vertically (splitting columns — see [[Vertical Partitioning]]). [[Database Sharding]] extends the same idea *across multiple independent machines*. Sharding is a form of partitioning; not all partitioning involves sharding.
+Scope is the distinguishing factor: partitioning divides a table into smaller pieces *within a single database instance*, either horizontally (splitting rows) or vertically (splitting columns — see [[vertical-partitioning|Vertical Partitioning]]). [[database-sharding|Database Sharding]] extends the same idea *across multiple independent machines*. Sharding is a form of partitioning; not all partitioning involves sharding.
 
 ## Related
 
-- [[Database Sharding]] — Horizontal scaling via partitioned databases
-- [[Vertical Partitioning]] — Column-based partitioning within a single instance
-- [[Hash-Based Sharding]] — Hash-based data distribution
-- [[Range-Based Sharding]] — Range-based data distribution
+- [[database-sharding|Database Sharding]] — Horizontal scaling via partitioned databases
+- [[vertical-partitioning|Vertical Partitioning]] — Column-based partitioning within a single instance
+- [[hash-based-sharding|Hash-Based Sharding]] — Hash-based data distribution
+- [[range-based-sharding|Range-Based Sharding]] — Range-based data distribution

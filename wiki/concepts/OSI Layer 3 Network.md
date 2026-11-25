@@ -36,7 +36,7 @@ sources: ["algomaster-osi-model"]
 
 ## Related Concepts
 
-- [[OSI Model]] — The 7-layer framework this layer belongs to
+- [[algomaster-osi-model|OSI Model]] — The 7-layer framework this layer belongs to
 - [[IP Address]] — Layer 3 logical address
-- [[OSI Layer 2: Data Link]] — The layer below
-- [[OSI Layer 4: Transport]] — The layer above
+- [[OSI Layer 2 Data Link|OSI Layer 2: Data Link]] — The layer below
+- [[OSI Layer 4 Transport|OSI Layer 4: Transport]] — The layer above

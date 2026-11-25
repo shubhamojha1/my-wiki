@@ -23,7 +23,7 @@ Single Instruction, Multiple Threads. A parallelism model used by [[CUDA]] that 
 
 1. **Single instruction, multiple register sets**: Each thread has its own registers, enabling independent data
 2. **Parallel memory access**: Threads can access different memory addresses simultaneously
-3. **Multiple flow paths allowed**: `if` statements work but cause [[Warp Divergence]]
+3. **Multiple flow paths allowed**: `if` statements work but cause [[warp-divergence|Warp Divergence]]
 
 ## Warp Execution
 
@@ -39,6 +39,6 @@ SIMT threads are grouped into **warps** of 32 threads. All threads in a warp exe
 ## Related
 
 - [[SIMD]] — The underlying vector instruction concept
-- [[Warp Divergence]] — Performance issue when threads diverge
-- [[Streaming Multiprocessor]] — Hardware that executes SIMT
-- [[CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture
+- [[warp-divergence|Warp Divergence]] — Performance issue when threads diverge
+- [[streaming-multiprocessor|Streaming Multiprocessor]] — Hardware that executes SIMT
+- [[cs179_2026_lec02|CS 179: Intro to SIMD and GPU Internals - Lecture 2]] — Source lecture

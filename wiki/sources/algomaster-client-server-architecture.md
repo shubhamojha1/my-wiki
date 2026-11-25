@@ -9,7 +9,7 @@ author: "Ashish Pratap Singh"
 
 # Client-Server Architecture
 
-**Author:** [[Ashish Pratap Singh]]
+**Author:** [[ashish-pratap-singh|Ashish Pratap Singh]]
 **Source:** AlgoMaster.io — System Design
 **Last Updated:** October 5, 2025
 
@@ -70,9 +70,9 @@ Key technologies: HTTP/HTTPS, DNS, TCP/IP, REST/GraphQL.
 ## Related Wiki Pages
 
 - [[Scalability]] — vertical vs horizontal scaling
-- [[Load Balancing]] — request distribution
-- [[Horizontal Scalability]] — adding more servers
+- [[load-balancing|Load Balancing]] — request distribution
+- [[horizontal-scalability|Horizontal Scalability]] — adding more servers
 - [[Caching]] — storing copies for faster access
-- [[Single Point of Failure]] — eliminating SPOFs
+- [[single-point-of-failure|Single Point of Failure]] — eliminating SPOFs
 - [[Microservices]] — independent deployable services
-- [[Client-Server Architecture]] — core concept page
+- [[client-server-architecture|Client-Server Architecture]] — core concept page

@@ -35,4 +35,4 @@ The algorithm uses **randomized blending** between heuristic and ML predictions,
 - **1.8%** CPU overhead
 - Running since early 2022
 
-See also: [[LRB]], [[Cache Eviction Policy]], [[Pairwise Learning to Rank]], [[Impact Distribution Analysis]]
+See also: [[LRB]], [[cache-eviction|Cache Eviction Policy]], [[pairwise-learning-to-rank|Pairwise Learning to Rank]], [[impact-distribution-analysis|Impact Distribution Analysis]]

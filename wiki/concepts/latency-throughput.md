@@ -237,7 +237,7 @@ Arithmetic Intensity needed:
 
 ## Related
 
-- [[Memory Bandwidth]] — The throughput bottleneck
-- [[Computational Intensity]] — Ratio of compute to memory
-- [[GPU Computing]] — Why GPUs prioritize throughput
+- [[memory-bandwidth|Memory Bandwidth]] — The throughput bottleneck
+- [[computational-intensity|Computational Intensity]] — Ratio of compute to memory
+- [[gpu-computing|GPU Computing]] — Why GPUs prioritize throughput
 - [[Occupancy]] — Thread count for latency hiding

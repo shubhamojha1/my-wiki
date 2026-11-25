@@ -59,6 +59,6 @@ Often paired with:
 
 ## Related Concepts
 
-- [[Relational Model]]
+- [[relational-model|Relational Model]]
 - [[Embedding]]
 - [[Nearest Neighbor Search]]

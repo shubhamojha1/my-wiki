@@ -60,5 +60,5 @@ Prefix sum is a fundamental parallel primitive. It demonstrates:
 
 ## Related
 
-- [[GPU Computing]] — Where parallel prefix sum runs
-- [[CS179 Recitation 1 - GPU Overview and Prefix Sum]] — Source recitation
+- [[gpu-computing|GPU Computing]] — Where parallel prefix sum runs
+- [[cs179_recitation01|CS179 Recitation 1 - GPU Overview and Prefix Sum]] — Source recitation

@@ -32,7 +32,7 @@ An event-driven pattern where a provider system pushes data to a receiver system
 ## Receiver Requirements
 
 - **Dedicated HTTPS endpoint** — Accept only POST + JSON
-- **[[Event Idempotency]]** — Track processed event IDs to prevent duplicate side effects
+- **[[event-idempotency|Event Idempotency]]** — Track processed event IDs to prevent duplicate side effects
 - **Signature verification** — Validate HMAC using shared secret
 - **Proper status codes** — 200 OK on success, 400 on invalid payload, avoid 5xx
 
@@ -47,7 +47,7 @@ An event-driven pattern where a provider system pushes data to a receiver system
 
 ## Scalable Architecture
 
-Production webhook systems use: queue → store → async workers → retry with backoff → [[Dead Letter Queue]] → observability.
+Production webhook systems use: queue → store → async workers → retry with backoff → [[dead-letter-queue|Dead Letter Queue]] → observability.
 
 ## Examples
 

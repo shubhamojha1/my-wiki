@@ -35,5 +35,5 @@ created: 2026-04-23
 
 ## Related
 
-- [[B+Tree]] — Index structure
+- [[b-tree|B+Tree]] — Index structure
 - [[Latch]] — Lock type used in protocol

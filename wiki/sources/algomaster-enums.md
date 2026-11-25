@@ -106,4 +106,4 @@ public class Order {
 
 ## Related Concepts
 
-[[Enum]], [[Type Safety]], [[State Machine]], [[Order Processing]]
+[[Enum]], [[type-safety|Type Safety]], [[state-machine|State Machine]], [[Order Processing]]

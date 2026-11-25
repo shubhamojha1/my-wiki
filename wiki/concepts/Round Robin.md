@@ -47,5 +47,5 @@ class RoundRobin:
 
 ## Related Concepts
 
-- [[Load Balancing Algorithms]] — Parent concept
+- [[algomaster-load-balancing-algorithms|Load Balancing Algorithms]] — Parent concept
 - [[Weighted Round Robin]] — Capacity-aware version

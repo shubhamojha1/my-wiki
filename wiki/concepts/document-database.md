@@ -39,7 +39,7 @@ A NoSQL database that stores data as documents, typically in JSON or BSON format
 
 ## Popular Systems
 
-- **MongoDB**: Most popular document DB (see [[MongoDB Atlas]])
+- **MongoDB**: Most popular document DB (see [[mongodb-atlas|MongoDB Atlas]])
 - **CouchDB**: Apache project
 - **Firebase**: Google real-time database
 
@@ -50,5 +50,5 @@ A NoSQL database that stores data as documents, typically in JSON or BSON format
 
 ## Related Concepts
 
-- [[Relational Model]]
+- [[relational-model|Relational Model]]
 - [[NoSQL]]

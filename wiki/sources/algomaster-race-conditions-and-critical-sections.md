@@ -56,7 +56,7 @@ From AlgoMaster: "A critical section is any piece of code that reads or writes s
 
 ## Related Concepts
 
-- [[Race Conditions]]
-- [[Critical Sections]]
-- [[Thread Safety]]
-- [[algomaster-Thread Lifecycle and States]]
+- [[race-conditions|Race Conditions]]
+- [[critical-sections|Critical Sections]]
+- [[thread-safety|Thread Safety]]
+- [[algomaster-thread-lifecycle-and-states|algomaster-Thread Lifecycle and States]]

@@ -67,6 +67,6 @@ Broadly supported by major browsers since 2015. Requires TLS in practice (browse
 ## Related Concepts
 
 - [[HTTP]] — HTTP/1.1 foundation
-- [[HTTP/3]] — QUIC-based successor that eliminates TCP HoL blocking
+- [[HTTP 3|HTTP/3]] — QUIC-based successor that eliminates TCP HoL blocking
 - [[TLS]] — required by all major browsers for HTTP/2
 - [[gRPC]] — uses HTTP/2 for multiplexed RPC streams

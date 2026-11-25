@@ -8,11 +8,11 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Lecture 11. Making the Agent's Runtime Observable
 
-Source: [[Learn Harness Engineering]] by [[Walking Labs]]. Eleventh in the series, following [[Lecture 10. Only a Full Pipeline Run Counts as Real Verification]].
+Source: [[learn-harness-engineering|Learn Harness Engineering]] by [[walking-labs|Walking Labs]]. Eleventh in the series, following [[harness-engineering-lecture-10-only-full-pipeline-run-counts|Lecture 10. Only a Full Pipeline Run Counts as Real Verification]].
 
 ## Thesis
 
-Without observability into runtime state, agents make decisions under uncertainty. Observability has to be built into the harness architecture itself, not left for agents to improvise — echoing but going deeper than Lecture 02's Feedback Subsystem (see [[Harness Engineering]]).
+Without observability into runtime state, agents make decisions under uncertainty. Observability has to be built into the harness architecture itself, not left for agents to improvise — echoing but going deeper than Lecture 02's Feedback Subsystem (see [[harness-engineering|Harness Engineering]]).
 
 ## Why Agents Can't Self-Solve Observability
 
@@ -34,13 +34,13 @@ Two layers, designed together rather than bolted on separately:
 - **Runtime observability** — system-level signals (logs, traces, process events, health checks) answering "what did the system do."
 - **Process observability** — harness decision artifacts (plans, scoring rubrics, acceptance criteria) answering "why should this change be accepted."
 
-See [[Layered Observability]].
+See [[layered-observability|Layered Observability]].
 
 ## Core Artifacts
 
-- **[[Task Trace]]**: a complete decision-path record from start to completion — explicitly analogous to distributed-systems request tracing (the lecture cites Google's Dapper paper, Sigelman et al., as the foundational reference).
-- **[[Sprint Contract]]**: a pre-coding agreement specifying task scope, verification standards, and exclusions, negotiated before implementation starts.
-- **[[Evaluator Rubric]]**: turns evaluation from subjective judgment into evidence-based structured scoring across named dimensions with explicit thresholds — the mechanism that makes [[Worker/Checker Separation]] (Lecture 09) actually reliable rather than just "a second opinion."
+- **[[task-trace|Task Trace]]**: a complete decision-path record from start to completion — explicitly analogous to distributed-systems request tracing (the lecture cites Google's Dapper paper, Sigelman et al., as the foundational reference).
+- **[[sprint-contract|Sprint Contract]]**: a pre-coding agreement specifying task scope, verification standards, and exclusions, negotiated before implementation starts.
+- **[[evaluator-rubric|Evaluator Rubric]]**: turns evaluation from subjective judgment into evidence-based structured scoring across named dimensions with explicit thresholds — the mechanism that makes [[worker-checker-separation|Worker/Checker Separation]] (Lecture 09) actually reliable rather than just "a second opinion."
 
 ## Building It: Four Steps
 
@@ -55,7 +55,7 @@ Without observability: a planner-generator-evaluator workflow flounders on vague
 
 ## Case Study: Anthropic's Three-Agent DAW Experiment (March 2026)
 
-**This is a distinct experiment from the 2D-game-editor case study already in this wiki from [[Lecture 01. Strong Models Don't Mean Reliable Execution|Lecture 01]] and [[Lecture 09. Preventing Agents from Declaring Victory Too Early|Lecture 09]]** — different task, different roles, different numbers. Building a browser-based DAW (Digital Audio Workstation) using the Web Audio API, with three specialized roles:
+**This is a distinct experiment from the 2D-game-editor case study already in this wiki from [[harness-engineering-lecture-01-strong-models-dont-mean-reliable-execution|Lecture 01]] and [[harness-engineering-lecture-09-preventing-premature-victory-declarations|Lecture 09]]** — different task, different roles, different numbers. Building a browser-based DAW (Digital Audio Workstation) using the Web Audio API, with three specialized roles:
 
 - **Planner** — expands a 1-4 sentence requirement into a full product spec, staying at product-context level rather than jumping to premature technical detail.
 - **Generator** — implements feature by feature, negotiating a sprint contract before each sprint, self-evaluating before handoff.
@@ -72,18 +72,18 @@ Without observability: a planner-generator-evaluator workflow flounders on vague
 | QA round 3 | 9.6 min | $4.06 |
 | **Total** | **3 hr 50 min** | **$124.70** |
 
-Early evaluator versions dismissed real issues prematurely; the fix was analyzing logs where the evaluator's judgment diverged from human judgment, then refining the QA prompts against that gap — after which evaluator scoring became reliable. Sample evidence-backed QA feedback: "Visually impressive but DAW features are presentational only — clips can't be dragged, no instrument UI panel, no visual effects editor." An eleventh capability-gap data point. See [[Capability Gap]] and [[Anthropic]].
+Early evaluator versions dismissed real issues prematurely; the fix was analyzing logs where the evaluator's judgment diverged from human judgment, then refining the QA prompts against that gap — after which evaluator scoring became reliable. Sample evidence-backed QA feedback: "Visually impressive but DAW features are presentational only — clips can't be dragged, no instrument UI panel, no visual effects editor." An eleventh capability-gap data point. See [[capability-gap|Capability Gap]] and [[Anthropic]].
 
 ## Related Pages
 
-- [[Harness Engineering]]
-- [[Layered Observability]]
-- [[Task Trace]]
-- [[Sprint Contract]]
-- [[Evaluator Rubric]]
-- [[Worker/Checker Separation]]
+- [[harness-engineering|Harness Engineering]]
+- [[layered-observability|Layered Observability]]
+- [[task-trace|Task Trace]]
+- [[sprint-contract|Sprint Contract]]
+- [[evaluator-rubric|Evaluator Rubric]]
+- [[worker-checker-separation|Worker/Checker Separation]]
 - [[Anthropic]]
-- [[Capability Gap]]
-- [[Learn Harness Engineering]]
-- [[Walking Labs]]
-- [[Lecture 10. Only a Full Pipeline Run Counts as Real Verification]]
+- [[capability-gap|Capability Gap]]
+- [[learn-harness-engineering|Learn Harness Engineering]]
+- [[walking-labs|Walking Labs]]
+- [[harness-engineering-lecture-10-only-full-pipeline-run-counts|Lecture 10. Only a Full Pipeline Run Counts as Real Verification]]

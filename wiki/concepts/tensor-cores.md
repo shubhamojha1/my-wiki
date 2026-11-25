@@ -108,8 +108,8 @@ Since Ampere, Tensor Cores support **structured sparsity**:
 
 ## Related
 
-- [[GPU Deep Learning Guide]] — Tim Dettmers' comprehensive GPU analysis
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Tim Dettmers' comprehensive GPU analysis
 - [[H100]] — GPU with most advanced Tensor Cores
-- [[Memory Bandwidth]] — Why it matters more than raw FLOPS
-- [[Sparse Network Training]] — Uses sparse Tensor Core feature
+- [[memory-bandwidth|Memory Bandwidth]] — Why it matters more than raw FLOPS
+- [[sparse-network-training|Sparse Network Training]] — Uses sparse Tensor Core feature
 - [[BF16]], [[TF32]], [[FP8]] — Precision formats for Tensor Cores

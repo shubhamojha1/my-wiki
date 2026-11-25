@@ -12,7 +12,7 @@ An open-source stream processing framework that provides advanced capabilities f
 
 ## Role in EDA
 
-Flink brings SQL-capable stream processing to the [[Event-Driven Architecture]] pattern. It processes, filters, and augments event streams from [[Apache Kafka]] before delivering results to downstream consumers and microservices.
+Flink brings SQL-capable stream processing to the [[event-driven-architecture|Event-Driven Architecture]] pattern. It processes, filters, and augments event streams from [[apache-kafka|Apache Kafka]] before delivering results to downstream consumers and microservices.
 
 ## Key Features
 
@@ -28,6 +28,6 @@ In the Confluent managed platform, Flink is offered as a fully managed service a
 
 ## Related Concepts
 
-- [[Apache Kafka]] — Primary event source/sink for Flink pipelines
+- [[apache-kafka|Apache Kafka]] — Primary event source/sink for Flink pipelines
 - [[Confluent]] — Managed platform offering Flink-as-a-service
-- [[Event-Driven Architecture]] — The architectural pattern Flink enables at scale
+- [[event-driven-architecture|Event-Driven Architecture]] — The architectural pattern Flink enables at scale

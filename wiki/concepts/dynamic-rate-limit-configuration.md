@@ -33,7 +33,7 @@ Trade-off: lower propagation delay but more operational complexity. The system m
 
 ## Related Concepts
 
-- [[Rate Limit Rule]]
-- [[Distributed Rate Limiter]]
+- [[rate-limit-rule|Rate Limit Rule]]
+- [[distributed-rate-limiter|Distributed Rate Limiter]]
 - [[ZooKeeper]]
-- [[Pub/Sub Messaging]]
+- [[pub-sub-messaging|Pub/Sub Messaging]]

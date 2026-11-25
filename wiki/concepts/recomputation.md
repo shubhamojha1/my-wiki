@@ -290,8 +290,8 @@ model = torch.utils.checkpoint.checkpoint_sequential(
 
 ## Related
 
-- [[FlashAttention]] — Recomputation for attention
+- [[wiki/concepts/flash-attention|FlashAttention]] — Recomputation for attention
 - [[Gradient Checkpointing]] — General recomputation technique
 - [[IO-Awareness]] — Why recomputation helps
 - [[Tiling]] — Enables efficient recomputation
-- [[Memory Bandwidth]] — Bottleneck recomputation addresses
+- [[memory-bandwidth|Memory Bandwidth]] — Bottleneck recomputation addresses

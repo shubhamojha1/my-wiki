@@ -52,7 +52,7 @@ Schema evolution, high throughput handling, ordering guarantees, security and co
 
 - [[Change Data Capture (CDC)]] — Core pattern
 - [[Event Sourcing]] — Recording state changes as events
-- [[Apache Kafka]] — Streaming platform for CDC events
+- [[apache-kafka|Apache Kafka]] — Streaming platform for CDC events
 - [[Debezium]] — Open-source CDC tool
 
 ## Source

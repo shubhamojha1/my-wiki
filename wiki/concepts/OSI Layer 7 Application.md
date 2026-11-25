@@ -35,7 +35,7 @@ sources: ["algomaster-osi-model"]
 
 ## Related Concepts
 
-- [[OSI Model]] — The 7-layer framework this layer belongs to
+- [[algomaster-osi-model|OSI Model]] — The 7-layer framework this layer belongs to
 - [[DNS]] — Domain Name System
 - [[HTTP]] — Hypertext Transfer Protocol
-- [[OSI Layer 6: Presentation]] — The layer below
+- [[OSI Layer 6 Presentation|OSI Layer 6: Presentation]] — The layer below

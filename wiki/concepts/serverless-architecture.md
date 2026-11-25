@@ -64,11 +64,11 @@ Serverless is centered on **[[FaaS]] (Functions as a Service)** :
 - Minimize cold starts (small packages, provisioned concurrency, optimal memory allocation)
 - Apply least privilege security (IAM roles, encrypted communication)
 - Monitor and optimize costs (track execution time, reduce unnecessary invocations)
-- Implement observability (logging, metrics, [[Distributed Tracing]])
+- Implement observability (logging, metrics, [[distributed-tracing|Distributed Tracing]])
 
 ## See Also
 
 - [[FaaS]] — Functions as a Service, the core serverless mechanism
 - [[Microservices]] — serverless is a natural fit for microservice deployment
-- [[Event-Driven Architecture]]
-- [[Distributed Tracing]]
+- [[event-driven-architecture|Event-Driven Architecture]]
+- [[distributed-tracing|Distributed Tracing]]

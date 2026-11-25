@@ -8,7 +8,7 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Lecture 01. Strong Models Don't Mean Reliable Execution
 
-Source: [[Learn Harness Engineering]] by [[Walking Labs]].
+Source: [[learn-harness-engineering|Learn Harness Engineering]] by [[walking-labs|Walking Labs]].
 
 ## Thesis
 
@@ -26,20 +26,20 @@ The practical conclusion is simple: "When things fail, don't swap the model firs
 
 ## Key Terms
 
-- [[Capability Gap]]: benchmark scores can look good while real tasks still fail frequently.
-- [[Harness Engineering]]: the surrounding system that makes a model usable for real work.
-- [[Harness-Induced Failure]]: a good model fails because the execution environment is weak.
-- [[Verification Gap]]: the difference between the agent's claim of completion and actual correctness.
-- [[Diagnostic Loop]]: execute, observe, attribute, fix, rerun.
-- [[Definition of Done]]: explicit criteria that can be checked by command.
-- [[Context Anxiety]]: low-context behavior where the agent rushes to finish and skips validation.
-- [[Agent State Management]]: preserving task progress, repo discoveries, and decisions across sessions.
+- [[capability-gap|Capability Gap]]: benchmark scores can look good while real tasks still fail frequently.
+- [[harness-engineering|Harness Engineering]]: the surrounding system that makes a model usable for real work.
+- [[harness-induced-failure|Harness-Induced Failure]]: a good model fails because the execution environment is weak.
+- [[verification-gap|Verification Gap]]: the difference between the agent's claim of completion and actual correctness.
+- [[diagnostic-loop|Diagnostic Loop]]: execute, observe, attribute, fix, rerun.
+- [[definition-of-done|Definition of Done]]: explicit criteria that can be checked by command.
+- [[context-anxiety|Context Anxiety]]: low-context behavior where the agent rushes to finish and skips validation.
+- [[agent-state-management|Agent State Management]]: preserving task progress, repo discoveries, and decisions across sessions.
 
 ## Case Studies
 
 The lecture uses two examples to show that the same model can behave very differently under different harnesses.
 
-Anthropic's experiment compares the same prompt and model, [[Claude Sonnet|Opus 4.5]], building a 2D game editor with and without a support harness. The bare run fails in about 20 minutes and produces no playable result. The harnessed run adds planner, generator, and evaluator roles, takes about 6 hours, and produces a working game editor. As the lecture puts it: "the same model produces fundamentally different output in a bare environment versus one with a complete harness."
+Anthropic's experiment compares the same prompt and model, [[claude-sonnet|Opus 4.5]], building a 2D game editor with and without a support harness. The bare run fails in about 20 minutes and produces no playable result. The harnessed run adds planner, generator, and evaluator roles, takes about 6 hours, and produces a working game editor. As the lecture puts it: "the same model produces fundamentally different output in a bare environment versus one with a complete harness."
 
 OpenAI's harness engineering story is used as the opposite side of the same point. Three engineers generated roughly one million lines of code with [[Codex]] over five months by systematically developing the harness — not the model — around it: environment, task decomposition, and feedback loops. That turned an unreliable setup into a much more dependable one.
 
@@ -53,18 +53,18 @@ OpenAI's harness engineering story is used as the opposite side of the same poin
 
 ## Related Pages
 
-- [[Harness Engineering]]
-- [[Capability Gap]]
-- [[Harness-Induced Failure]]
-- [[Verification Gap]]
-- [[Diagnostic Loop]]
-- [[Definition of Done]]
-- [[Context Anxiety]]
-- [[Agent State Management]]
-- [[Learn Harness Engineering]]
-- [[Walking Labs]]
+- [[harness-engineering|Harness Engineering]]
+- [[capability-gap|Capability Gap]]
+- [[harness-induced-failure|Harness-Induced Failure]]
+- [[verification-gap|Verification Gap]]
+- [[diagnostic-loop|Diagnostic Loop]]
+- [[definition-of-done|Definition of Done]]
+- [[context-anxiety|Context Anxiety]]
+- [[agent-state-management|Agent State Management]]
+- [[learn-harness-engineering|Learn Harness Engineering]]
+- [[walking-labs|Walking Labs]]
 - [[Anthropic]]
 - [[OpenAI]]
 - [[Codex]]
-- [[Claude Sonnet]]
+- [[claude-sonnet|Claude Sonnet]]
 - [[SWE-bench]]

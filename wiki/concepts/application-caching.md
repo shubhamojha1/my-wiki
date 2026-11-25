@@ -90,4 +90,4 @@ Assemble data into objects (class instances, data structures):
 
 ## Related Concepts
 
-[[Caching]], [[Read-Through Cache]], [[Cache-Aside]], [[Write-Through Cache]], [[Write-Behind Cache]], [[Refresh-Ahead Cache]], [[Cache Invalidation]], [[In-Memory Cache]], [[Memcached]]
+[[Caching]], [[read-through-cache|Read-Through Cache]], [[Cache-Aside]], [[write-through-cache|Write-Through Cache]], [[write-behind-cache|Write-Behind Cache]], [[refresh-ahead-cache|Refresh-Ahead Cache]], [[cache-invalidation|Cache Invalidation]], [[in-memory-cache|In-Memory Cache]], [[Memcached]]

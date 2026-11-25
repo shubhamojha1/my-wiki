@@ -48,7 +48,7 @@ Every cluster is deployed as a **replica set** with minimum 3 nodes across separ
 
 ## Related
 
-- [[Document Database]] — MongoDB is the leading document DB
-- [[Database Sharding]] — Horizontal scaling via sharding
-- [[RPO and RTO]] — Recovery metrics for DR planning
-- [[Replication (Distributed)]] — Replica set replication
+- [[document-database|Document Database]] — MongoDB is the leading document DB
+- [[database-sharding|Database Sharding]] — Horizontal scaling via sharding
+- [[rpo-rto|RPO and RTO]] — Recovery metrics for DR planning
+- [[replication-distributed|Replication (Distributed)]] — Replica set replication

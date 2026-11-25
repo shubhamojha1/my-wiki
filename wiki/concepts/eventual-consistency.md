@@ -64,8 +64,8 @@ This temporary inconsistency is acceptable because correctness doesn't depend on
 
 ## Related
 
-- [[Consistency Model]] — The broader contract
-- [[CAP Theorem]] — Why eventual consistency trades C for A and P
+- [[consistency-model|Consistency Model]] — The broader contract
+- [[cap-theorem|CAP Theorem]] — Why eventual consistency trades C for A and P
 - [[CRDT]] — Mathematical guarantee of convergence
 - [[Consensus]] — What strong consistency requires
 - [[Dynamo]] — Amazon's eventually consistent key-value store (R+W > N)

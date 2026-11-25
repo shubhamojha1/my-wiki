@@ -9,7 +9,7 @@ sources: [medium-consensus-distributed-system]
 
 # Practical Byzantine Fault Tolerance (pBFT)
 
-**pBFT** (Castro & Liskov, 1999) is a consensus algorithm designed to reach agreement even when up to 1/3 of nodes act maliciously or arbitrarily ([[Byzantine Failure]]). It was the first BFT algorithm practical enough for real systems, reducing BFT overhead from exponential to polynomial in the number of nodes.
+**pBFT** (Castro & Liskov, 1999) is a consensus algorithm designed to reach agreement even when up to 1/3 of nodes act maliciously or arbitrarily ([[byzantine-failure|Byzantine Failure]]). It was the first BFT algorithm practical enough for real systems, reducing BFT overhead from exponential to polynomial in the number of nodes.
 
 ## Assumptions
 
@@ -69,7 +69,7 @@ This ensures **liveness** — the system makes progress even if the leader is By
 
 ## Related Concepts
 
-- [[Byzantine Failure]] — the failure model pBFT tolerates
-- [[Consensus Problem]] — the goal: agreement despite faults
+- [[byzantine-failure|Byzantine Failure]] — the failure model pBFT tolerates
+- [[consensus-problem|Consensus Problem]] — the goal: agreement despite faults
 - [[Byzantine Generals Problem]] — theoretical foundation
 - [[Raft]] — simpler crash-fault-tolerant (non-BFT) alternative

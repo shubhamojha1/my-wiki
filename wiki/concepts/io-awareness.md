@@ -281,8 +281,8 @@ void io_aware_kernel(float* slow_mem, int N, int block_size) {
 
 ## Related Concepts
 
-- [[FlashAttention]] — IO-aware attention algorithm
+- [[wiki/concepts/flash-attention|FlashAttention]] — IO-aware attention algorithm
 - [[Tiling]] — Block-based memory access
 - [[Kernel Fusion]] — Combining operations
-- [[Computational Intensity]] — FLOPs/byte ratio
-- [[Memory Hierarchy]] — Where IO happens
+- [[computational-intensity|Computational Intensity]] — FLOPs/byte ratio
+- [[memory-hierarchy|Memory Hierarchy]] — Where IO happens

@@ -54,4 +54,4 @@ Strategies for CDN, database, and microservices cache layers — with performanc
 
 ## Related Pages
 
-- [[Cache Invalidation]], [[Write-Through Cache]], [[Write-Behind Cache]], [[Write-Around Cache]], [[Cache-Aside]], [[Cache Stampede]], [[Cache Warming]], [[Tag-Based Invalidation]], [[Version-Based Invalidation]], [[Cache Eviction Policy]]
+- [[cache-invalidation|Cache Invalidation]], [[write-through-cache|Write-Through Cache]], [[write-behind-cache|Write-Behind Cache]], [[write-around-cache|Write-Around Cache]], [[Cache-Aside]], [[cache-stampede|Cache Stampede]], [[cache-warming|Cache Warming]], [[tag-based-invalidation|Tag-Based Invalidation]], [[version-based-invalidation|Version-Based Invalidation]], [[cache-eviction|Cache Eviction Policy]]

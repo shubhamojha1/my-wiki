@@ -44,9 +44,9 @@ Popular brokers: Apache Kafka, RabbitMQ, Google Cloud Pub/Sub, Amazon SNS/SQS.
 
 ## Related Concepts
 
-- [[Pub/Sub Messaging]] — Core pattern concept
-- [[Apache Kafka]] — Popular pub/sub implementation
-- [[Message Queue]] — Point-to-point alternative
+- [[pub-sub-messaging|Pub/Sub Messaging]] — Core pattern concept
+- [[apache-kafka|Apache Kafka]] — Popular pub/sub implementation
+- [[message-queue|Message Queue]] — Point-to-point alternative
 
 ## Source
 

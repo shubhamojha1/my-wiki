@@ -306,5 +306,5 @@ Registers: 64 → Threads: 16 → Occupancy: 25% (+ spilling)
 
 - [[Registers (GPU)]] — What spilling replaces
 - [[Local Memory]] — Where spilled data goes
-- [[Shared Memory]] — Alternative for large arrays
+- [[shared-memory|Shared Memory]] — Alternative for large arrays
 - [[Occupancy]] — Trade-off with register pressure

@@ -34,6 +34,6 @@ A **sequential scan** reads all pages of a table from disk, checking each tuple 
 
 ## Related
 
-- [[Index Scan]] — Alternative access method
-- [[Query Plan]] — Where sequential scan appears
-- [[Heap File]] — Data source
+- [[index-scan|Index Scan]] — Alternative access method
+- [[query-plan|Query Plan]] — Where sequential scan appears
+- [[heap-file|Heap File]] — Data source

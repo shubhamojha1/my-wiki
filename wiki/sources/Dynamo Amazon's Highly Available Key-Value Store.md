@@ -44,4 +44,4 @@ Dynamo is Amazon's internal highly available key-value storage system that power
 - Multi-datacenter replication
 - Zero-hop DHT (local routing for latency)
 
-See also: [[Dynamo]], [[Consistent Hashing]], [[Vector Clocks]], [[Sloppy Quorum]], [[Merkle Tree]], [[Gossip Protocol]]
+See also: [[Dynamo]], [[consistent-hashing|Consistent Hashing]], [[vector-clocks|Vector Clocks]], [[sloppy-quorum|Sloppy Quorum]], [[merkle-tree|Merkle Tree]], [[gossip-protocol|Gossip Protocol]]

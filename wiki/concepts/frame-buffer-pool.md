@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Frame (Buffer Pool)
 
-A **frame** is a fixed-size memory slot inside the [[Buffer Pool]]. The buffer pool is simply an array of frames; each frame can hold exactly one [[Database Page]] at a time.
+A **frame** is a fixed-size memory slot inside the [[buffer-pool|Buffer Pool]]. The buffer pool is simply an array of frames; each frame can hold exactly one [[database-page|Database Page]] at a time.
 
 ## Frame Metadata
 
@@ -47,8 +47,8 @@ When a transaction modifies data in a frame it sets the dirty bit. Before the fr
 
 ## Related Concepts
 
-- [[Buffer Pool]] — manages the array of frames and the replacement policy
-- [[Database Page]] — the unit of data stored in a frame
-- [[Page Table]] — the hash map from page_id → frame index
+- [[buffer-pool|Buffer Pool]] — manages the array of frames and the replacement policy
+- [[database-page|Database Page]] — the unit of data stored in a frame
+- [[page-table|Page Table]] — the hash map from page_id → frame index
 - [[LRU]] — common frame replacement policy
-- [[Dirty Page]] — a frame whose page has been modified but not yet written to disk
+- [[dirty-page|Dirty Page]] — a frame whose page has been modified but not yet written to disk

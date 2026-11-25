@@ -40,8 +40,8 @@ An **API Gateway** is a central entry point between clients and backend services
 
 ## Related Concepts
 
-- [[API Gateway (concept)]] — Existing concept page
-- [[API]] — Parent concept
+- [[API Gateway|API Gateway (concept)]] — Existing concept page
+- [[algomaster-api|API]] — Parent concept
 - [[Authentication]] — Identity verification
 - [[Rate Limiting]] — Request throttling
 

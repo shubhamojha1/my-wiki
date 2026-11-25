@@ -56,4 +56,4 @@ For lower-latency interactive broadcasts, Facebook implemented **RTMP**:
 
 ## Related Pages
 
-- [[Cache Stampede]], [[Edge Cache]], [[CDN]], [[Caching]]
+- [[cache-stampede|Cache Stampede]], [[edge-cache|Edge Cache]], [[CDN]], [[Caching]]

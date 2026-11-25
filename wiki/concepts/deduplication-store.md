@@ -11,7 +11,7 @@ sources: [algomaster-idempotency.md]
 
 A **deduplication store** is a shared, persistent data structure that records which operations have already been processed, so that duplicate requests (retries, replayed messages, network duplicates) can be detected and suppressed.
 
-It is the implementation mechanism behind [[Idempotency Key]] patterns.
+It is the implementation mechanism behind [[idempotency-key|Idempotency Key]] patterns.
 
 ## Problem It Solves
 
@@ -70,7 +70,7 @@ Request arrives with key K:
 
 ## Related Concepts
 
-- [[Idempotency Key]] — the unique identifier tracked by the dedup store
+- [[idempotency-key|Idempotency Key]] — the unique identifier tracked by the dedup store
 - [[Idempotency]] — the broader property the store helps enforce
-- [[Event Idempotency]] — dedup at the message/event consumer level
-- [[Dead Letter Queue]] — handles messages that fail repeatedly despite dedup
+- [[event-idempotency|Event Idempotency]] — dedup at the message/event consumer level
+- [[dead-letter-queue|Dead Letter Queue]] — handles messages that fail repeatedly despite dedup

@@ -35,7 +35,7 @@ The article frames the OSI model as a **factory assembly line** where each stati
 ## Key Concepts
 
 - [[Encapsulation and Decapsulation]] — How data flows through the stack
-- [[OSI vs TCP/IP Model]] — Comparison of theoretical vs deployed models
+- [[OSI vs TCP IP Model|OSI vs TCP/IP Model]] — Comparison of theoretical vs deployed models
 - [[MAC Address]] — Layer 2 hardware address for local delivery
 - [[IP Address]] — Layer 3 logical address for cross-network routing
 - [[Port (Network)]] — Layer 4 identifier for specific applications

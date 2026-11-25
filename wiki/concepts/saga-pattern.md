@@ -12,7 +12,7 @@ A way to maintain data consistency across multiple shards or services without a 
 
 ## Why It Exists
 
-[[Two-Phase Commit (2PC)|Two-Phase Commit]] guarantees atomicity across nodes but is blocking — a coordinator or participant failure can leave the system stuck holding locks until recovery. Sagas trade strict atomicity for availability: each step commits locally and immediately, and failures are handled by rolling forward through compensations rather than blocking until every participant agrees.
+[[two-phase-commit|Two-Phase Commit]] guarantees atomicity across nodes but is blocking — a coordinator or participant failure can leave the system stuck holding locks until recovery. Sagas trade strict atomicity for availability: each step commits locally and immediately, and failures are handled by rolling forward through compensations rather than blocking until every participant agrees.
 
 ## How It Works
 
@@ -48,7 +48,7 @@ Sagas fit multi-shard or multi-service workflows where availability matters more
 
 ## Related Concepts
 
-- [[Two-Phase Commit (2PC)]] — the alternative this pattern avoids the blocking cost of
-- [[Cross-Shard Query]] — the read-side counterpart to this write-side consistency problem
-- [[Database Sharding]] — the context where cross-shard transaction consistency becomes a design decision
-- [[Eventual Consistency]] — the consistency model sagas implicitly accept between steps
+- [[two-phase-commit|Two-Phase Commit (2PC)]] — the alternative this pattern avoids the blocking cost of
+- [[cross-shard-query|Cross-Shard Query]] — the read-side counterpart to this write-side consistency problem
+- [[database-sharding|Database Sharding]] — the context where cross-shard transaction consistency becomes a design decision
+- [[eventual-consistency|Eventual Consistency]] — the consistency model sagas implicitly accept between steps

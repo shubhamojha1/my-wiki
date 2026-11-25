@@ -9,7 +9,7 @@ sources: [algomaster-sharding]
 
 # Cross-Shard Query
 
-A **cross-shard query** is a query that must access data spread across multiple shards — typically involving joins, aggregations, or WHERE clauses that don't align with the shard key. It is the primary operational cost of [[Database Sharding]].
+A **cross-shard query** is a query that must access data spread across multiple shards — typically involving joins, aggregations, or WHERE clauses that don't align with the shard key. It is the primary operational cost of [[database-sharding|Database Sharding]].
 
 ## The Problem
 
@@ -53,7 +53,7 @@ Works well for simple aggregations; expensive for joins.
 
 ## Related Concepts
 
-- [[Database Sharding]] — the partitioning strategy that creates this problem
-- [[Shard Key]] — choosing a good shard key minimizes cross-shard queries
-- [[Data Denormalization]] — a mitigation strategy
-- [[Map Reduce]] — distributed aggregation pattern
+- [[database-sharding|Database Sharding]] — the partitioning strategy that creates this problem
+- [[shard-key|Shard Key]] — choosing a good shard key minimizes cross-shard queries
+- [[data-denormalization|Data Denormalization]] — a mitigation strategy
+- [[map-reduce|Map Reduce]] — distributed aggregation pattern

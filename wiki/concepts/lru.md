@@ -42,7 +42,7 @@ Standard implementation: **HashMap + Doubly-Linked List**
 | **LRU-1** (basic) | Evict least recently used | Simple |
 | **LRU-K** | Use last K accesses (not just 1) | More robust to sequential scans |
 | **2Q** | Separate hot and cold queues | Resists one-time-access pollution |
-| **[[Clock Replacement]]** | Reference bit + clock hand | O(1) approximate LRU, cache-friendly |
+| **[[clock-replacement\|Clock Replacement]]** | Reference bit + clock hand | O(1) approximate LRU, cache-friendly |
 
 ## Vulnerability: Sequential Scans
 
@@ -59,7 +59,7 @@ The DBMS buffer pool uses LRU (or variants) to decide which disk pages to evict 
 
 ## Related Concepts
 
-- [[Buffer Pool]] — the DB cache that uses LRU
-- [[Cache Eviction]] — the general category
-- [[Clock Replacement]] — efficient approximation
+- [[buffer-pool|Buffer Pool]] — the DB cache that uses LRU
+- [[cache-eviction|Cache Eviction]] — the general category
+- [[clock-replacement|Clock Replacement]] — efficient approximation
 - [[ARC]] — adaptive algorithm combining LRU + LFU

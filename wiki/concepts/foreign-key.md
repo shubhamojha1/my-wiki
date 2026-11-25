@@ -44,7 +44,7 @@ Every insert/update against a foreign-keyed column requires the database to vali
 
 ## Related
 
-- [[Primary Key]]
-- [[Relational Model]]
-- [[Relational Algebra]]
-- [[Data Modeling]]
+- [[primary-key|Primary Key]]
+- [[relational-model|Relational Model]]
+- [[relational-algebra|Relational Algebra]]
+- [[data-modeling|Data Modeling]]

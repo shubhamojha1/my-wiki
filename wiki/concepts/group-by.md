@@ -43,4 +43,4 @@ GROUP BY cid;
 
 - [[HAVING]] — Filter groups after aggregation
 - [[SQL]]
-- [[Window Functions]]
+- [[window-function|Window Functions]]

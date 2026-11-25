@@ -42,6 +42,6 @@ created: 2026-04-23
 
 ## Related
 
-- [[Hash Table]] — The data structure
-- [[Hash Function]] — Computing initial position
+- [[hash-table|Hash Table]] — The data structure
+- [[hash-function|Hash Function]] — Computing initial position
 - [[Collision]] — Problem being solved

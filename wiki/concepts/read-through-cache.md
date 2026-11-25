@@ -70,4 +70,4 @@ def get_user(user_id):
 
 ## Related Concepts
 
-[[Caching]], [[Write-Through Cache]], [[Cache Invalidation]], [[Application Caching]]
+[[Caching]], [[write-through-cache|Write-Through Cache]], [[cache-invalidation|Cache Invalidation]], [[application-caching|Application Caching]]

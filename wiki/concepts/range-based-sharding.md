@@ -61,8 +61,8 @@ If the shard key is `created_at` or a monotonically increasing ID, all new write
 
 ## Related Concepts
 
-- [[Database Sharding]] — general sharding concepts
-- [[Shard Key]] — the column whose value determines the range
-- [[Hash-Based Sharding]] — uniform distribution at the cost of range query efficiency
-- [[Cross-Shard Query]] — required when a range spans multiple shards
-- [[Consistent Hashing]] — hash ring variant that minimizes resharding cost
+- [[database-sharding|Database Sharding]] — general sharding concepts
+- [[shard-key|Shard Key]] — the column whose value determines the range
+- [[hash-based-sharding|Hash-Based Sharding]] — uniform distribution at the cost of range query efficiency
+- [[cross-shard-query|Cross-Shard Query]] — required when a range spans multiple shards
+- [[consistent-hashing|Consistent Hashing]] — hash ring variant that minimizes resharding cost

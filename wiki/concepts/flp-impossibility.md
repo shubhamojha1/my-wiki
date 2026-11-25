@@ -47,7 +47,7 @@ Real consensus algorithms escape FLP by weakening one assumption:
 
 ## Relationship to CAP
 
-FLP and [[CAP Theorem]] are complementary:
+FLP and [[cap-theorem|CAP Theorem]] are complementary:
 - CAP says: cannot have C + A + P simultaneously
 - FLP says: cannot have consensus in fully async systems with any failure
 
@@ -55,8 +55,8 @@ Both point to the same fundamental limit: distributed systems must make trade-of
 
 ## Related Concepts
 
-- [[Consensus Problem]] — what FLP proves is impossible
-- [[Asynchronous System Model]] — the model in which FLP applies
-- [[CAP Theorem]] — related impossibility for distributed storage
+- [[consensus-problem|Consensus Problem]] — what FLP proves is impossible
+- [[asynchronous-system-model|Asynchronous System Model]] — the model in which FLP applies
+- [[cap-theorem|CAP Theorem]] — related impossibility for distributed storage
 - [[Raft]] — practical consensus algorithm that lives with FLP via partial synchrony
 - [[Paxos]] — another practical consensus algorithm

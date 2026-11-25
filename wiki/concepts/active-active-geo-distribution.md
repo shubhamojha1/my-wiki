@@ -39,7 +39,7 @@ Available in Redis Cloud and Redis Software.
 
 ## Related
 
-- [[Data Replication]] — General concept
+- [[data-replication|Data Replication]] — General concept
 - [[CRDT]] — Automatic merge data structures
-- [[Merge Replication]] — Offline variant of independent writes
+- [[merge-replication|Merge Replication]] — Offline variant of independent writes
 - [[Redis]] — Implementation platform

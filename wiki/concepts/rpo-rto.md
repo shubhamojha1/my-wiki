@@ -8,7 +8,7 @@ sources: [redis-data-replication]
 
 # RPO and RTO
 
-**Recovery Point Objective (RPO)** and **Recovery Time Objective (RTO)** are the two key metrics defining [[Disaster Recovery]] quality.
+**Recovery Point Objective (RPO)** and **Recovery Time Objective (RTO)** are the two key metrics defining [[disaster-recovery|Disaster Recovery]] quality.
 
 ## RPO (Recovery Point Objective)
 
@@ -34,7 +34,7 @@ How long the system can be offline before the business impact becomes unacceptab
 
 ## Related
 
-- [[Data Replication]] — General concept
-- [[Replication Lag]] — Directly affects RPO in async setups
-- [[Synchronous Replication]] — Near-zero RPO
-- [[Active-Active Geo Distribution]] — Best of both
+- [[data-replication|Data Replication]] — General concept
+- [[replication-lag|Replication Lag]] — Directly affects RPO in async setups
+- [[replication-sync|Synchronous Replication]] — Near-zero RPO
+- [[active-active-geo-distribution|Active-Active Geo Distribution]] — Best of both

@@ -8,7 +8,7 @@ sources: ["lethain.com/introduction-to-architecting-systems-for-scale/", "https:
 
 # Cache Invalidation
 
-> *"There are only two hard things in Computer Science: cache invalidation and naming things."* — Phil Karlton (~1996), popularized by [[Martin Fowler]]
+> *"There are only two hard things in Computer Science: cache invalidation and naming things."* — Phil Karlton (~1996), popularized by [[martin-fowler|Martin Fowler]]
 
 **Definition:** The process of removing or updating cached data when the source of truth changes, maintaining consistency between cache and database.
 
@@ -88,13 +88,13 @@ subscribe("user.updated", lambda event: cache.delete(f"user:{event['user_id']}")
 Provides near real-time consistency. Requires additional infrastructure (message broker).
 
 ### Write-Through
-Write to cache and database synchronously. See [[Write-Through Cache]].
+Write to cache and database synchronously. See [[write-through-cache|Write-Through Cache]].
 
 ### Write-Around
-Write directly to database, bypassing cache. See [[Write-Around Cache]].
+Write directly to database, bypassing cache. See [[write-around-cache|Write-Around Cache]].
 
 ### Write-Behind
-Write to cache, asynchronously flush to database. See [[Write-Behind Cache]].
+Write to cache, asynchronously flush to database. See [[write-behind-cache|Write-Behind Cache]].
 
 ### Lazy Loading (Cache-Aside)
 Check cache first; on miss, load from database and populate cache. See [[Cache-Aside]].
@@ -102,17 +102,17 @@ Check cache first; on miss, load from database and populate cache. See [[Cache-A
 ## Advanced Invalidation Patterns
 
 ### Tag-Based Invalidation
-Group related cache entries under descriptive tags for bulk invalidation (e.g., "category:electronics"). When data changes, invalidate all entries matching the tag. See [[Tag-Based Invalidation]].
+Group related cache entries under descriptive tags for bulk invalidation (e.g., "category:electronics"). When data changes, invalidate all entries matching the tag. See [[tag-based-invalidation|Tag-Based Invalidation]].
 
 ### Dependency-Based Invalidation
 Track data dependencies explicitly. If resource A depends on resource B, any change to B triggers invalidation of all cache entries derived from B. Requires a dependency graph.
 
 ### Version-Based Invalidation
-Use monotonically increasing version counters per resource. Cache entries include the version; on read, compare against the current version. No explicit purge needed. See [[Version-Based Invalidation]].
+Use monotonically increasing version counters per resource. Cache entries include the version; on read, compare against the current version. No explicit purge needed. See [[version-based-invalidation|Version-Based Invalidation]].
 
 ## Cache Stampede
 
-When a popular cache entry expires, multiple concurrent requests may all miss and query the database simultaneously — overwhelming it. See [[Cache Stampede]] for mitigations (locking, probabilistic early expiration, stale-while-revalidate).
+When a popular cache entry expires, multiple concurrent requests may all miss and query the database simultaneously — overwhelming it. See [[cache-stampede|Cache Stampede]] for mitigations (locking, probabilistic early expiration, stale-while-revalidate).
 
 ## Multi-Datacenter Challenges
 
@@ -126,4 +126,4 @@ Multiple datacenters: significant engineering effort required — often solved w
 
 ## Related Concepts
 
-[[Caching]], [[Write-Through Cache]], [[Write-Around Cache]], [[Write-Behind Cache]], [[Read-Through Cache]], [[Cache-Aside]], [[Tag-Based Invalidation]], [[Version-Based Invalidation]], [[Cache Stampede]], [[Cache Warming]], [[Eventual Consistency]], [[Martin Fowler]]
+[[Caching]], [[write-through-cache|Write-Through Cache]], [[write-around-cache|Write-Around Cache]], [[write-behind-cache|Write-Behind Cache]], [[read-through-cache|Read-Through Cache]], [[Cache-Aside]], [[tag-based-invalidation|Tag-Based Invalidation]], [[version-based-invalidation|Version-Based Invalidation]], [[cache-stampede|Cache Stampede]], [[cache-warming|Cache Warming]], [[eventual-consistency|Eventual Consistency]], [[martin-fowler|Martin Fowler]]

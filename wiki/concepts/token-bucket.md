@@ -43,7 +43,7 @@ Bucket capacity: 10 tokens, refill: 1 token/second
 
 ## Distributed Implementation
 
-In a [[Distributed Rate Limiter]], every gateway must see the same bucket state for a client. If each gateway stores buckets locally, load-balanced requests can split a client's usage across gateways and allow more traffic than intended.
+In a [[distributed-rate-limiter|Distributed Rate Limiter]], every gateway must see the same bucket state for a client. If each gateway stores buckets locally, load-balanced requests can split a client's usage across gateways and allow more traffic than intended.
 
 A Redis-backed token bucket stores two fields per client:
 
@@ -57,5 +57,5 @@ The full read-refill-decrement-write sequence must be atomic. Wrapping only the 
 ## Related Concepts
 
 - [[Rate Limiting]]
-- [[Distributed Rate Limiter]]
+- [[distributed-rate-limiter|Distributed Rate Limiter]]
 - [[Redis]]

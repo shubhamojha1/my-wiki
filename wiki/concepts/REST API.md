@@ -80,4 +80,4 @@ GET    /users/42/posts → posts belonging to user 42
 - [[Under-fetching]] — structural weakness of REST
 - [[Idempotency]] — critical property for safe retries
 - [[Rate Limiting]] — common REST API protection mechanism
-- [[REST API Design Best Practices]] — conventions for clean REST design
+- [[wiki/concepts/rest-api-design-best-practices|REST API Design Best Practices]] — conventions for clean REST design

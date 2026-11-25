@@ -101,9 +101,9 @@ Where:
 
 ## Related
 
-- [[FlashAttention]] — The algorithm
+- [[wiki/concepts/flash-attention|FlashAttention]] — The algorithm
 - [[IO-Awareness]] — The core principle
 - [[Tiling]] — Block-based computation
 - [[Recomputation]] — Gradient checkpointing for attention
-- [[Block-Sparse Attention]] — Approximate variant
+- [[block-sparse-attention|Block-Sparse Attention]] — Approximate variant
 - [[Attention]] — Standard attention mechanism

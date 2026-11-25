@@ -68,7 +68,7 @@ Replica(s) apply changes in same order
 
 ## Related Concepts
 
-- [[Change Data Capture]] — the mechanism that reads the WAL/binlog
-- [[Snapshot Replication]] — one-time alternative for initial baseline
-- [[Replication Lag]] — the delay inherent in async transactional replication
-- [[Primary-Backup Replication]] — the topology transactional replication implements
+- [[Change Data Capture (CDC)|Change Data Capture]] — the mechanism that reads the WAL/binlog
+- [[snapshot-replication|Snapshot Replication]] — one-time alternative for initial baseline
+- [[replication-lag|Replication Lag]] — the delay inherent in async transactional replication
+- [[primary-backup-replication|Primary-Backup Replication]] — the topology transactional replication implements

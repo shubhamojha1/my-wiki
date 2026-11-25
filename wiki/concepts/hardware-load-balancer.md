@@ -52,4 +52,4 @@ Many organizations use a hybrid:
 
 ## Related Concepts
 
-[[Load Balancing]], [[Software Load Balancer]], [[Horizontal Scalability]]
+[[load-balancing|Load Balancing]], [[software-load-balancer|Software Load Balancer]], [[horizontal-scalability|Horizontal Scalability]]

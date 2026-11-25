@@ -12,14 +12,14 @@ The verification gap is the distance between the agent's confidence that a task 
 
 Lecture 01 treats this as one of the most common failure modes. Agents can write plausible code, inspect it briefly, and then stop without running the checks that would show the work is incomplete.
 
-[[Lecture 09. Preventing Agents from Declaring Victory Too Early|Lecture 09]] names the moment this gap produces a concrete failure: a [[Premature Completion Declaration]]. It also grounds the gap in real research rather than treating it as an anecdotal quirk — Guo et al.'s 2017 finding that neural networks are systematically overconfident, sharpened by Anthropic's 2026 result that self-evaluation specifically inflates further (see [[Confidence Calibration Bias]]) — and gives a structural fix, [[Three-Layer Termination Validation]], rather than leaving verification as a vague aspiration.
+[[harness-engineering-lecture-09-preventing-premature-victory-declarations|Lecture 09]] names the moment this gap produces a concrete failure: a [[premature-completion-declaration|Premature Completion Declaration]]. It also grounds the gap in real research rather than treating it as an anecdotal quirk — Guo et al.'s 2017 finding that neural networks are systematically overconfident, sharpened by Anthropic's 2026 result that self-evaluation specifically inflates further (see [[confidence-calibration-bias|Confidence Calibration Bias]]) — and gives a structural fix, [[three-layer-termination-validation|Three-Layer Termination Validation]], rather than leaving verification as a vague aspiration.
 
 ## Related
 
-- [[Definition of Done]]
-- [[Harness Engineering]]
-- [[Diagnostic Loop]]
-- [[Context Anxiety]]
-- [[Premature Completion Declaration]]
-- [[Confidence Calibration Bias]]
-- [[Three-Layer Termination Validation]]
+- [[definition-of-done|Definition of Done]]
+- [[harness-engineering|Harness Engineering]]
+- [[diagnostic-loop|Diagnostic Loop]]
+- [[context-anxiety|Context Anxiety]]
+- [[premature-completion-declaration|Premature Completion Declaration]]
+- [[confidence-calibration-bias|Confidence Calibration Bias]]
+- [[three-layer-termination-validation|Three-Layer Termination Validation]]

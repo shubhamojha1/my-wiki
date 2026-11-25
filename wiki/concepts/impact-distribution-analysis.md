@@ -41,4 +41,4 @@ With denoising: 9.1% average byte miss reduction with negligible regression
 
 This enables accurate measurement of ML algorithm impact in production.
 
-See: [[HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]
+See: [[halp-youtube-cdn|HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]

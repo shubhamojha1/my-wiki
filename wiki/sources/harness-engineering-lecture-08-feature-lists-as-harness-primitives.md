@@ -8,25 +8,25 @@ sources: ["https://walkinglabs.github.io/learn-harness-engineering/en/lectures/l
 
 # Lecture 08. Use Feature Lists to Constrain What the Agent Does
 
-Source: [[Learn Harness Engineering]] by [[Walking Labs]]. Eighth in the series, following [[Lecture 07. Draw Clear Task Boundaries for Agents]].
+Source: [[learn-harness-engineering|Learn Harness Engineering]] by [[walking-labs|Walking Labs]]. Eighth in the series, following [[harness-engineering-lecture-07-draw-clear-task-boundaries|Lecture 07. Draw Clear Task Boundaries for Agents]].
 
 ## Thesis
 
 An agent can claim an e-commerce site is complete while payment processing is still unimplemented — because "you never told it what 'done' means." A feature list isn't a human planning checklist; it's "the foundational structure the entire harness is built on," the thing the scheduler, verifier, and handoff reporter all read from. Per Anthropic and OpenAI guidance cited here, artifacts like this must be externalized into machine-readable repo files, not left in conversation text.
 
-This lecture's Feature State Machine is the same underlying artifact as Lecture 07's [[Scope Surface]] — a DAG of task states externalized to a repo file — described with more precision: it names the four actual states and adds the rule that gates movement between them. Rather than treat it as a separate structure, this ingest folds the added detail directly into [[Scope Surface]].
+This lecture's Feature State Machine is the same underlying artifact as Lecture 07's [[scope-surface|Scope Surface]] — a DAG of task states externalized to a repo file — described with more precision: it names the four actual states and adds the rule that gates movement between them. Rather than treat it as a separate structure, this ingest folds the added detail directly into [[scope-surface|Scope Surface]].
 
 ## Documents vs. Primitives
 
-The lecture's sharpest new distinction: "documents are for humans to read; primitives are for systems to execute." A primitive can't be quietly bypassed the way an application-layer check can — it functions more like a database-level constraint than a linted convention. This reframes why a feature list has to be externalized and machine-enforced rather than left as prose: see [[Harness Primitive]].
+The lecture's sharpest new distinction: "documents are for humans to read; primitives are for systems to execute." A primitive can't be quietly bypassed the way an application-layer check can — it functions more like a database-level constraint than a linted convention. This reframes why a feature list has to be externalized and machine-enforced rather than left as prose: see [[harness-primitive|Harness Primitive]].
 
 ## The Feature State Machine (folded into Scope Surface)
 
-- Each feature carries a **triple structure**: behavior description, verification command, current state. See [[Completion Evidence]] for the concrete schema.
+- Each feature carries a **triple structure**: behavior description, verification command, current state. See [[completion-evidence|Completion Evidence]] for the concrete schema.
 - States: `not_started` → `active` → `blocked` → `passing`.
 - **Pass-state gating**: only a successful verification command moves a feature to `passing` — the agent cannot set its own state.
 - **Single source of truth**: all scope information comes from this one list, not from scattered conversation or comments.
-- **Back-pressure**: unresolved features create pressure against starting new ones, which is the same mechanism [[WIP Limit]] relies on from the other direction.
+- **Back-pressure**: unresolved features create pressure against starting new ones, which is the same mechanism [[wip-limit|WIP Limit]] relies on from the other direction.
 
 ## Four Harness Components That Depend on the Feature List
 
@@ -53,16 +53,16 @@ Harness control, not agent autonomy, governs state changes — the agent can't d
 
 ## Case Study
 
-Unstructured tracking produced 20-minute diagnostic periods at the start of each new session and duplicate implementations of already-built functionality. Structured feature lists cut that resume time to 3 minutes with zero rework, and delivered 45% higher feature completion than free-form tracking — an eighth capability-gap data point in this series. See [[Capability Gap]].
+Unstructured tracking produced 20-minute diagnostic periods at the start of each new session and duplicate implementations of already-built functionality. Structured feature lists cut that resume time to 3 minutes with zero rework, and delivered 45% higher feature completion than free-form tracking — an eighth capability-gap data point in this series. See [[capability-gap|Capability Gap]].
 
 ## Related Pages
 
-- [[Harness Engineering]]
-- [[Harness Primitive]]
-- [[Scope Surface]]
-- [[Completion Evidence]]
-- [[WIP Limit]]
-- [[Capability Gap]]
-- [[Learn Harness Engineering]]
-- [[Walking Labs]]
-- [[Lecture 07. Draw Clear Task Boundaries for Agents]]
+- [[harness-engineering|Harness Engineering]]
+- [[harness-primitive|Harness Primitive]]
+- [[scope-surface|Scope Surface]]
+- [[completion-evidence|Completion Evidence]]
+- [[wip-limit|WIP Limit]]
+- [[capability-gap|Capability Gap]]
+- [[learn-harness-engineering|Learn Harness Engineering]]
+- [[walking-labs|Walking Labs]]
+- [[harness-engineering-lecture-07-draw-clear-task-boundaries|Lecture 07. Draw Clear Task Boundaries for Agents]]

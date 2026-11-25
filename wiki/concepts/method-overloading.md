@@ -78,4 +78,4 @@ public class User {
 
 ## Related Concepts
 
-[[Polymorphism]], [[Method Overriding]], [[Compile-Time]]
+[[Polymorphism]], [[method-overriding|Method Overriding]], [[Compile-Time]]

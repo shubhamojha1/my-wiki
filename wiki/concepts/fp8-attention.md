@@ -375,7 +375,7 @@ def flash_attention_3_fp8(Q, K, V):
 
 ## Related
 
-- [[FlashAttention-3]] — Uses FP8 attention
+- [[wiki/concepts/flash-attention-3|FlashAttention-3]] — Uses FP8 attention
 - [[FP8]] — FP8 format details
 - [[Block Quantization]] — Per-block scaling
 - [[Incoherent Processing]] — Orthogonal transform

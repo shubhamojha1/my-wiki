@@ -36,6 +36,6 @@ created: 2026-04-23
 ## Related
 
 - [[OLTP]] — Transaction processing
-- [[Column Store]] — Better suited for OLAP
+- [[column-store|Column Store]] — Better suited for OLAP
 - [[Data Warehouse]] — Storage system for OLAP
 - [[Aggregation]] — Common OLAP operation

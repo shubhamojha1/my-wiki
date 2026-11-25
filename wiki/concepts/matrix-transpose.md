@@ -28,7 +28,7 @@ Matrix transpose on GPUs is a classic optimization problem: achieving memory-cop
 
 ### Step 3: Store to Shared Memory with Padding
 - Add 1 value padding every 64 values
-- Prevents [[Bank Conflicts]]
+- Prevents [[bank-conflicts|Bank Conflicts]]
 
 ### Step 4: Read Transposed from Shared Memory
 - Each thread reads from transposed position in shared memory
@@ -43,7 +43,7 @@ Goal: match memory copy bandwidth (not compute-bound)
 ## Related Concepts
 
 - [[Tiling]]
-- [[Memory Coalescing]]
-- [[Shared Memory (GPU)]]
-- [[Bank Conflicts]]
-- [[Warp (CUDA)]]
+- [[memory-coalescing|Memory Coalescing]]
+- [[shared-memory|Shared Memory (GPU)]]
+- [[bank-conflicts|Bank Conflicts]]
+- [[warp|Warp (CUDA)]]

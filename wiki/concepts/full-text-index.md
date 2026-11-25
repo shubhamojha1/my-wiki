@@ -19,7 +19,7 @@ Full-text indexing pre-processes text at write time:
 2. **Normalization** — lowercase, strip punctuation
 3. **Stop word removal** — filter common words ("the", "a", "is") that add noise
 4. **Stemming / Lemmatization** — reduce words to their root form (running → run; runs → run)
-5. **Build [[Inverted Index]]** — map each token to the list of document IDs that contain it
+5. **Build [[inverted-index|Inverted Index]]** — map each token to the list of document IDs that contain it
 
 At query time, the query terms are similarly processed and looked up in the inverted index.
 
@@ -53,6 +53,6 @@ At query time, the query terms are similarly processed and looked up in the inve
 
 ## Related Concepts
 
-- [[Inverted Index]] — the underlying data structure
-- [[Database Index]] — general index concepts
-- [[Vector Index]] — semantic search alternative (embeddings)
+- [[inverted-index|Inverted Index]] — the underlying data structure
+- [[database-index|Database Index]] — general index concepts
+- [[vector-index|Vector Index]] — semantic search alternative (embeddings)

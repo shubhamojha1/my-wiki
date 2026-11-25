@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Database Page
 
-A **database page** (also called a **block**) is the fundamental unit of I/O and memory management in a DBMS. All disk reads and writes happen in page-sized units; the [[Buffer Pool]] caches pages in RAM.
+A **database page** (also called a **block**) is the fundamental unit of I/O and memory management in a DBMS. All disk reads and writes happen in page-sized units; the [[buffer-pool|Buffer Pool]] caches pages in RAM.
 
 ## Size and Alignment
 
@@ -43,7 +43,7 @@ Pages are aligned to the OS page size (4 KB) so a single database page fetch = 1
 
 | Type | Contents |
 |------|---------|
-| **Heap (data) page** | Row tuples in [[Slotted Page]] format |
+| **Heap (data) page** | Row tuples in [[slotted-page\|Slotted Page]] format |
 | **Index page** | B+Tree interior or leaf nodes |
 | **Overflow page** | Large variable-length values (TOAST in PostgreSQL, row overflow in InnoDB) |
 | **Free space map** | Which pages have free space |
@@ -70,8 +70,8 @@ Pages are aligned to the OS page size (4 KB) so a single database page fetch = 1
 
 ## Related Concepts
 
-- [[Buffer Pool]] — caches pages in RAM to avoid repeated disk I/O
-- [[Slotted Page]] — the standard layout for data pages
+- [[buffer-pool|Buffer Pool]] — caches pages in RAM to avoid repeated disk I/O
+- [[slotted-page|Slotted Page]] — the standard layout for data pages
 - [[Tuple]] — the rows stored inside data pages
-- [[Heap File]] — an unordered collection of data pages
-- [[Frame (Buffer Pool)]] — the in-memory slot that holds one page
+- [[heap-file|Heap File]] — an unordered collection of data pages
+- [[frame-buffer-pool|Frame (Buffer Pool)]] — the in-memory slot that holds one page

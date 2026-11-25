@@ -61,4 +61,4 @@ return {"status": "posted"}
 
 ## Related Concepts
 
-[[Message Queue]], [[Offline Processing]], [[Scheduling Periodic Tasks]], [[Load Balancing]]
+[[message-queue|Message Queue]], [[offline-processing|Offline Processing]], [[scheduling-periodic-tasks|Scheduling Periodic Tasks]], [[load-balancing|Load Balancing]]

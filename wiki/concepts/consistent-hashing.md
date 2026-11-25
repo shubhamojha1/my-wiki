@@ -54,9 +54,9 @@ Physical servers get **multiple positions** (virtual nodes) on the ring:
 
 - **[[Dynamo]]** — each node owns a range of the hash ring; vnodes spread replicas across failure domains
 - **Distributed caches** — Memcached, Redis clusters use consistent hashing to route keys to cache nodes
-- **[[Database Sharding]]** — minimizes data movement during shard rebalancing
+- **[[database-sharding|Database Sharding]]** — minimizes data movement during shard rebalancing
 - **CDN routing** — consistent hashing directs requests for the same URL to the same edge node (cache locality)
-- **[[Distributed Rate Limiter]]** - routes all checks for a user ID, IP address, or API key to the same Redis shard so rate-limit state is not split
+- **[[distributed-rate-limiter|Distributed Rate Limiter]]** - routes all checks for a user ID, IP address, or API key to the same Redis shard so rate-limit state is not split
 
 ## Limitations
 
@@ -66,8 +66,8 @@ Physical servers get **multiple positions** (virtual nodes) on the ring:
 
 ## Related Concepts
 
-- [[Hash-Based Sharding]] — consistent hashing is the standard implementation
-- [[Data Rebalancing]] — consistent hashing minimizes rebalancing cost
+- [[hash-based-sharding|Hash-Based Sharding]] — consistent hashing is the standard implementation
+- [[data-rebalancing|Data Rebalancing]] — consistent hashing minimizes rebalancing cost
 - [[Virtual Node (Vnode)]] — the technique for even distribution
 - [[Dynamo]] — canonical use case
-- [[Hash Slot]] — Redis's fixed-slot alternative to consistent hashing
+- [[hash-slot|Hash Slot]] — Redis's fixed-slot alternative to consistent hashing

@@ -71,7 +71,7 @@ FROM orders o JOIN customers c ON o.customer_id = c.customer_id;
 
 ## Related Concepts
 
-- [[Hash Join]] — usually faster for equijoins when tables fit in memory
-- [[Nested Loop Join]] — O(N×M); good for small inner table or indexed lookup
+- [[hash-join|Hash Join]] — usually faster for equijoins when tables fit in memory
+- [[nested-loop-join|Nested Loop Join]] — O(N×M); good for small inner table or indexed lookup
 - [[External Sort]] — the on-disk sort used when data exceeds memory
-- [[Clustered Index]] — pre-sorts data by the key; enables O(N+M) merge join
+- [[clustered-index|Clustered Index]] — pre-sorts data by the key; enables O(N+M) merge join

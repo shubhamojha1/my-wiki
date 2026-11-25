@@ -25,4 +25,4 @@ URL versioning is the safer default to state in an interview: it's unambiguous a
 ## Related Concepts
 
 - [[REST API]] — the primary context where versioning strategy matters
-- [[URI Naming Conventions]] — versioning is one convention among several for URL structure
+- [[uri-naming-conventions|URI Naming Conventions]] — versioning is one convention among several for URL structure

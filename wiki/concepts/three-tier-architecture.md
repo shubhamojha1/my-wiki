@@ -39,7 +39,7 @@ Ideal for web apps, SaaS products, and large internal tools.
 
 ## See Also
 
-- [[One-Tier Architecture]]
-- [[Two-Tier Architecture]]
-- [[N-Tier Architecture]]
-- [[Client-Server Architecture]]
+- [[one-tier-architecture|One-Tier Architecture]]
+- [[two-tier-architecture|Two-Tier Architecture]]
+- [[ntier-architecture|N-Tier Architecture]]
+- [[client-server-architecture|Client-Server Architecture]]

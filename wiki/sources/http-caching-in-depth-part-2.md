@@ -77,4 +77,4 @@ Responses:
 
 ## Related Pages
 
-- [[Cache-Control]], [[Vary Header]], [[Conditional Request]], [[ETag]], [[HTTP Caching]], [[Browser Caching]], [[Proxy Cache]], [[CDN]]
+- [[Cache-Control]], [[vary-header|Vary Header]], [[conditional-request|Conditional Request]], [[ETag]], [[http-caching|HTTP Caching]], [[browser-caching|Browser Caching]], [[proxy-cache|Proxy Cache]], [[CDN]]

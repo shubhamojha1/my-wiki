@@ -88,4 +88,4 @@ A resource can be fresh (within TTL) but outdated in content — the cache will 
 
 ## Related Pages
 
-- [[ETag]], [[Cache-Control]], [[HTTP Caching]], [[Vary Header]], [[Browser Caching]], [[Proxy Cache]]
+- [[ETag]], [[Cache-Control]], [[http-caching|HTTP Caching]], [[vary-header|Vary Header]], [[browser-caching|Browser Caching]], [[proxy-cache|Proxy Cache]]

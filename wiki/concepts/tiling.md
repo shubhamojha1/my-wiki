@@ -310,8 +310,8 @@ The key innovation: tiling enables:
 
 ## Related
 
-- [[FlashAttention]] — Tiling applied to attention
+- [[wiki/concepts/flash-attention|FlashAttention]] — Tiling applied to attention
 - [[IO-Awareness]] — Why tiling matters
 - [[Kernel Fusion]] — Combining tiled operations
-- [[Memory Coalescing]] — Efficient memory access
-- [[Shared Memory]] — Where tiles live
+- [[memory-coalescing|Memory Coalescing]] — Efficient memory access
+- [[shared-memory|Shared Memory]] — Where tiles live

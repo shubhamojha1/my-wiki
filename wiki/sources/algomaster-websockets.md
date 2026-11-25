@@ -17,7 +17,7 @@ WebSockets are a communication protocol enabling full-duplex, bidirectional real
 ## Key Takeaways
 
 ### Connection Lifecycle
-1. **Handshake** — Client sends HTTP GET with `Upgrade: websocket` header; server responds with [[HTTP 101]] status code switching protocols
+1. **Handshake** — Client sends HTTP GET with `Upgrade: websocket` header; server responds with [[http-101|HTTP 101]] status code switching protocols
 2. **Connection** — Persistent connection stays open until explicitly closed
 3. **Data Transfer** — Messages sent in small frames with minimal overhead (as small as 2-byte headers)
 4. **Closure** — Either party can close with a "close" frame indicating reason

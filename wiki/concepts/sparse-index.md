@@ -51,7 +51,7 @@ The extra block-level scan is cheap when blocks are small (one disk I/O per bloc
 
 ## Related Concepts
 
-- [[Dense Index]] — indexes every row; larger but no within-block scan
-- [[Database Index]] — general index concepts
-- [[B+Tree]] — leaf level is effectively a dense index over sorted pages
+- [[dense-index|Dense Index]] — indexes every row; larger but no within-block scan
+- [[database-index|Database Index]] — general index concepts
+- [[b-tree|B+Tree]] — leaf level is effectively a dense index over sorted pages
 - [[LSM Tree]] — uses sparse indexes over SSTables

@@ -36,10 +36,10 @@ Horizontal scalability requires:
 
 ## Enabling Technologies
 
-- [[Load Balancing]] — Distributes requests across machines
+- [[load-balancing|Load Balancing]] — Distributes requests across machines
 - [[Caching]] — Enables better resource utilization
-- [[Database Sharding]] — Partition data across nodes
-- [[Message Queues]] — Decouple processing for parallel workers
+- [[database-sharding|Database Sharding]] — Partition data across nodes
+- [[algomaster-message-queues|Message Queues]] — Decouple processing for parallel workers
 
 ## When to Choose Horizontal Over Vertical
 
@@ -54,8 +54,8 @@ Horizontal scalability requires:
 
 ## Combining with Vertical
 
-Many systems use both: powerful individual machines (vertical) as nodes in a horizontally-scaled cluster (horizontal). Example: [[Database Sharding]] partitions data across horizontally-scaled DB servers, while each server is vertically scaled for performance.
+Many systems use both: powerful individual machines (vertical) as nodes in a horizontally-scaled cluster (horizontal). Example: [[database-sharding|Database Sharding]] partitions data across horizontally-scaled DB servers, while each server is vertically scaled for performance.
 
 ## Related Concepts
 
-[[Scalability]], [[Redundancy]], [[Load Balancing]], [[Caching]], [[Database Sharding]]
+[[Scalability]], [[Redundancy]], [[load-balancing|Load Balancing]], [[Caching]], [[database-sharding|Database Sharding]]

@@ -60,6 +60,6 @@ Reads changes directly from the database's write-ahead log (WAL) or binary log (
 ## Related Concepts
 
 - [[Event Sourcing]] — Pattern for recording state changes as event sequences
-- [[Apache Kafka]] — Streaming platform commonly used with CDC
+- [[apache-kafka|Apache Kafka]] — Streaming platform commonly used with CDC
 - [[Debezium]] — Open-source log-based CDC tool
-- [[Message Queue]] — Delivering change events to consumers
+- [[message-queue|Message Queue]] — Delivering change events to consumers

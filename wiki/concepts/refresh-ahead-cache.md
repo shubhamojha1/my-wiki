@@ -55,4 +55,4 @@ The cache tracks access patterns and preemptively refreshes entries that are:
 
 ## Related Pages
 
-- [[Caching]], [[Cache-Aside]], [[Write-Through Cache]], [[Write-Behind Cache]], [[Read-Through Cache]]
+- [[Caching]], [[Cache-Aside]], [[write-through-cache|Write-Through Cache]], [[write-behind-cache|Write-Behind Cache]], [[read-through-cache|Read-Through Cache]]

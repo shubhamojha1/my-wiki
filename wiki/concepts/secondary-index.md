@@ -35,7 +35,7 @@ A **secondary index** is an index that is not the clustered index. It provides a
 
 ## Related
 
-- [[Clustered Index]] — The primary/index table order
-- [[Index Scan]] — Access method
-- [[Covering Index]] — Query answered from index alone
-- [[Database Index]] — General concept
+- [[clustered-index|Clustered Index]] — The primary/index table order
+- [[index-scan|Index Scan]] — Access method
+- [[covering-index|Covering Index]] — Query answered from index alone
+- [[database-index|Database Index]] — General concept

@@ -61,8 +61,8 @@ Most on-disk key-value stores use an **LSM tree** (Log-Structured Merge-tree): w
 
 ## Related Concepts
 
-- [[Document Database]] — values are structured documents with queryable fields
-- [[Hash Table]] — the in-memory data structure key-value stores resemble
+- [[document-database|Document Database]] — values are structured documents with queryable fields
+- [[hash-table|Hash Table]] — the in-memory data structure key-value stores resemble
 - [[LSM Tree]] — common storage engine for on-disk key-value stores
-- [[Consistent Hashing]] — used to shard keys across nodes
+- [[consistent-hashing|Consistent Hashing]] — used to shard keys across nodes
 - [[Redis]] — the most popular key-value store, with extended data types

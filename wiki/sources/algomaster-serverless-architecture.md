@@ -10,7 +10,7 @@ status: draft
 
 # AlgoMaster: Serverless Architecture
 
-**Author:** [[Ashish Pratap Singh]]
+**Author:** [[ashish-pratap-singh|Ashish Pratap Singh]]
 **Source:** AlgoMaster Newsletter (Substack)
 **Status:** Unpublished draft (retrieved 2026-05-11)
 **Word Count:** ~1,689
@@ -68,8 +68,8 @@ Design for event-driven architecture, minimize cold starts, least privilege secu
 
 ## Related Wiki Pages
 
-- [[Serverless Architecture]] — core concept page
+- [[serverless-architecture|Serverless Architecture]] — core concept page
 - [[FaaS]] — Functions as a Service
 - [[Microservices]] — serverless is well-suited for microservices
-- [[Distributed Tracing]] — observability for serverless apps
-- [[Event-Driven Architecture]] — triggering pattern
+- [[distributed-tracing|Distributed Tracing]] — observability for serverless apps
+- [[event-driven-architecture|Event-Driven Architecture]] — triggering pattern

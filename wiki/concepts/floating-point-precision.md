@@ -344,4 +344,4 @@ loss.backward()  // No scaler needed!
 - [[BF16]] — Range-extended FP16
 - [[TF32]] — NVIDIA's fast FP32
 - [[FP8]] — Low precision format
-- [[Tensor Cores]] — Hardware with precision modes
+- [[tensor-cores|Tensor Cores]] — Hardware with precision modes

@@ -37,11 +37,11 @@ Like a book's index: sorted alphabetically with page numbers, it tells you exact
 
 ## Related
 
-- [[Primary Index]] — Index on the primary key
-- [[Clustered Index]] — Data physically ordered by index key
-- [[Secondary Index]] — Non-clustered alternate access path
-- [[Dense Index]] — Entry for every search key
-- [[Sparse Index]] — Entry for some search keys
-- [[B+Tree]] — Most common underlying structure
-- [[Hash Index]] — For exact-match lookups
-- [[Bitmap Index]] — For low-cardinality columns
+- [[primary-index|Primary Index]] — Index on the primary key
+- [[clustered-index|Clustered Index]] — Data physically ordered by index key
+- [[secondary-index|Secondary Index]] — Non-clustered alternate access path
+- [[dense-index|Dense Index]] — Entry for every search key
+- [[sparse-index|Sparse Index]] — Entry for some search keys
+- [[b-tree|B+Tree]] — Most common underlying structure
+- [[hash-index|Hash Index]] — For exact-match lookups
+- [[bitmap-index|Bitmap Index]] — For low-cardinality columns

@@ -39,5 +39,5 @@ Attention score: `softmax(QK^T / sqrt(d_k)) * V`
 ## Related
 
 - [[Transformer]] — Uses self-attention
-- [[Multi-Head Attention]] — Parallel attention heads
-- [[FlashAttention]] — Efficient implementation
+- [[multi-head-attention|Multi-Head Attention]] — Parallel attention heads
+- [[wiki/concepts/flash-attention|FlashAttention]] — Efficient implementation

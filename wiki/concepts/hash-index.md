@@ -55,7 +55,7 @@ key = 55  →  h(55) = 7  →  bucket[7] → [(42, page5, slot2), (55, page8, sl
 
 ## Related Concepts
 
-- [[Hash Table]] — the underlying data structure
-- [[B+Tree]] — supports range queries; preferred general-purpose index
-- [[Database Index]] — general index concepts
-- [[Hash Function]] — determines bucket placement and collision rates
+- [[hash-table|Hash Table]] — the underlying data structure
+- [[b-tree|B+Tree]] — supports range queries; preferred general-purpose index
+- [[database-index|Database Index]] — general index concepts
+- [[hash-function|Hash Function]] — determines bucket placement and collision rates

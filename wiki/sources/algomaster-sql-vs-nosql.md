@@ -42,4 +42,4 @@ Compares relational (SQL) and non-relational (NoSQL) databases across seven dime
 
 ## Related Pages
 
-- [[SQL]], [[NoSQL]], [[ACID Transactions]], [[Relational Model]], [[Document Database]], [[Key-Value Store]]
+- [[SQL]], [[NoSQL]], [[acid-transactions|ACID Transactions]], [[relational-model|Relational Model]], [[document-database|Document Database]], [[key-value-store|Key-Value Store]]

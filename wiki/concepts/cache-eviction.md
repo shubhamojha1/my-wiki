@@ -39,7 +39,7 @@ Considers object size and access frequency.
 Uses regression to predict time to next access. Requires 64 eviction candidates (~19% CPU overhead).
 
 ### HALP (Heuristic Augmented Learned Preferences)
-[[HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]
+[[halp-youtube-cdn|HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube CDN]]
 
 Augments LRU with ML using only 4 candidates:
 - Lower CPU overhead (~1.8%)
@@ -55,4 +55,4 @@ Uses reinforcement learning for cache decisions.
 2. **Regression risk** — ML may hurt some locations
 3. **Production noise** — Hard to measure impact via A/B testing
 
-See also: [[Impact Distribution Analysis]]
+See also: [[impact-distribution-analysis|Impact Distribution Analysis]]

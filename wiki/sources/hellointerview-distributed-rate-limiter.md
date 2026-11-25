@@ -8,11 +8,11 @@ sources: ["https://www.hellointerview.com/learn/system-design/problem-breakdowns
 
 # Design a Distributed Rate Limiter
 
-Source: [[Hello Interview]] system design problem breakdown, published/updated June 24, 2026.
+Source: [[hello-interview|Hello Interview]] system design problem breakdown, published/updated June 24, 2026.
 
 ## Problem Scope
 
-The article designs a request-level [[Distributed Rate Limiter]] for a social media API. The limiter controls individual HTTP requests such as posting updates, fetching timelines, and uploading photos. It focuses on server-side enforcement because clients cannot be trusted to self-regulate; client-side throttling is useful only as a cooperative complement.
+The article designs a request-level [[distributed-rate-limiter|Distributed Rate Limiter]] for a social media API. The limiter controls individual HTTP requests such as posting updates, fetching timelines, and uploading photos. It focuses on server-side enforcement because clients cannot be trusted to self-regulate; client-side throttling is useful only as a cooperative complement.
 
 Functional requirements:
 
@@ -31,7 +31,7 @@ Out of scope: complex analytics over rate-limit data and long-term persistence o
 
 ## Core Model
 
-The core entities are [[Rate Limit Rule]], clients, and requests. A rule defines the limit, window/refill policy, target client type, and endpoint scope. A client can be a user ID, IP address, API key, or a combination. A request supplies the context needed to identify the client and choose applicable rules.
+The core entities are [[rate-limit-rule|Rate Limit Rule]], clients, and requests. A rule defines the limit, window/refill policy, target client type, and endpoint scope. A client can be a user ID, IP address, API key, or a combination. A request supplies the context needed to identify the client and choose applicable rules.
 
 The conceptual interface is:
 
@@ -53,7 +53,7 @@ The article compares three placements:
 - Dedicated rate-limiter service: centralizes state and can receive rich application context such as subscription tier, account status, endpoint, or special business rules. The trade-off is an extra network hop on every request, another critical service to operate, and explicit fail-open/fail-closed decisions during outages.
 - [[API Gateway]] or load-balancer limiter: places enforcement at the edge before requests hit application servers. This is the recommended approach because blocked requests never consume backend capacity and no extra service hop is added after the gateway. The main limitation is that the limiter only sees request-visible data such as headers, path, IP address, API key, and JWT claims.
 
-The chosen architecture is gateway-based rate limiting backed by shared state in [[Redis]] or [[Redis Cluster]].
+The chosen architecture is gateway-based rate limiting backed by shared state in [[Redis]] or [[redis-cluster|Redis Cluster]].
 
 ## Client Identification
 
@@ -69,12 +69,12 @@ Real systems layer several rules. A request may be constrained by per-user, per-
 
 The article reviews four production algorithms:
 
-- [[Fixed Window Counter]]: simple counter per fixed time bucket, but window boundaries allow bursts such as 100 requests at 12:00:59 and another 100 at 12:01:00.
-- [[Sliding Window Log]]: exact by storing every request timestamp, but memory and scanning costs grow with request volume.
-- [[Sliding Window Counter]]: stores current and previous counters, weighting the previous window by overlap; more accurate than fixed windows but approximate.
-- [[Token Bucket]]: stores current tokens and last refill timestamp, allowing bursts up to bucket capacity while enforcing an average refill rate.
+- [[fixed-window-counter|Fixed Window Counter]]: simple counter per fixed time bucket, but window boundaries allow bursts such as 100 requests at 12:00:59 and another 100 at 12:01:00.
+- [[sliding-window-log|Sliding Window Log]]: exact by storing every request timestamp, but memory and scanning costs grow with request volume.
+- [[sliding-window-counter|Sliding Window Counter]]: stores current and previous counters, weighting the previous window by overlap; more accurate than fixed windows but approximate.
+- [[token-bucket|Token Bucket]]: stores current tokens and last refill timestamp, allowing bursts up to bucket capacity while enforcing an average refill rate.
 
-The chosen algorithm is [[Token Bucket]] because it is simple, memory efficient, and fits bursty API traffic. Each client bucket stores only `tokens` and `last_refill`.
+The chosen algorithm is [[token-bucket|Token Bucket]] because it is simple, memory efficient, and fits bursty API traffic. Each client bucket stores only `tokens` and `last_refill`.
 
 ## Redis State And Atomicity
 
@@ -108,13 +108,13 @@ The shard key must be the same identifier used for enforcement: user ID, IP addr
 The article describes two approaches:
 
 - Consistent hashing in the gateways, using the client identifier to choose the Redis shard.
-- [[Redis Cluster]], which divides keys into 16,384 hash slots and handles routing/failover for clients.
+- [[redis-cluster|Redis Cluster]], which divides keys into 16,384 hash slots and handles routing/failover for clients.
 
 With 10 Redis shards, each handling about 100k checks/second, the design can reach the 1M requests/second target.
 
 ## Availability And Failure Mode
 
-The article frames Redis outage behavior as a [[Rate Limiter Failure Mode]] decision:
+The article frames Redis outage behavior as a [[rate-limiter-failure-mode|Rate Limiter Failure Mode]] decision:
 
 - Fail-closed: reject requests when Redis cannot be reached. This preserves backend protection but can make a healthy API appear down.
 - Fail-open: allow requests when Redis cannot be reached. This preserves availability but can remove protection exactly when traffic is already high.
@@ -136,7 +136,7 @@ The article warns that local caching of rate-limit state is risky because stale 
 
 ## Hot Keys
 
-[[Rate Limiter Hot Key]] scenarios can come from abusive clients or legitimate high-volume clients. A single user/IP/API key would need to generate tens of thousands of checks per second to overload one Redis shard, so many hot keys imply abuse, misconfigured clients, or unusual shared-IP scenarios.
+[[rate-limiter-hot-key|Rate Limiter Hot Key]] scenarios can come from abusive clients or legitimate high-volume clients. A single user/IP/API key would need to generate tens of thousands of checks per second to overload one Redis shard, so many hot keys imply abuse, misconfigured clients, or unusual shared-IP scenarios.
 
 Mitigations differ by cause:
 
@@ -147,7 +147,7 @@ The article notes that IP-based rules should account for corporate NATs and publ
 
 ## Dynamic Configuration
 
-Production systems need [[Dynamic Rate Limit Configuration]] so limits can change without redeploying code.
+Production systems need [[dynamic-rate-limit-configuration|Dynamic Rate Limit Configuration]] so limits can change without redeploying code.
 
 Poll-based configuration stores rules in a database or config service and has gateways refresh on a schedule such as every 30 seconds. This is simple and often enough, but emergency changes are delayed.
 
@@ -163,13 +163,13 @@ Staff+ candidates should move quickly through fundamentals and focus on producti
 
 ## Related Pages
 
-- [[Distributed Rate Limiter]]
+- [[distributed-rate-limiter|Distributed Rate Limiter]]
 - [[Rate Limiting]]
-- [[Token Bucket]]
+- [[token-bucket|Token Bucket]]
 - [[API Gateway]]
 - [[Redis]]
-- [[Redis Cluster]]
-- [[Consistent Hashing]]
-- [[Rate Limiter Failure Mode]]
-- [[Dynamic Rate Limit Configuration]]
-- [[Rate Limiter Hot Key]]
+- [[redis-cluster|Redis Cluster]]
+- [[consistent-hashing|Consistent Hashing]]
+- [[rate-limiter-failure-mode|Rate Limiter Failure Mode]]
+- [[dynamic-rate-limit-configuration|Dynamic Rate Limit Configuration]]
+- [[rate-limiter-hot-key|Rate Limiter Hot Key]]

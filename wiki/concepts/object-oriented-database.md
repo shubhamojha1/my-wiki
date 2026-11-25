@@ -67,6 +67,6 @@ Object-oriented databases peaked in the 1990s and never displaced relational dat
 
 ## Related Concepts
 
-- [[Relational Model]] — the dominant alternative; requires ORM for OOP languages
-- [[Document Database]] — the modern heir to OODB concepts
-- [[Embedded Database]] — common deployment model for OODBs
+- [[relational-model|Relational Model]] — the dominant alternative; requires ORM for OOP languages
+- [[document-database|Document Database]] — the modern heir to OODB concepts
+- [[embedded-database|Embedded Database]] — common deployment model for OODBs

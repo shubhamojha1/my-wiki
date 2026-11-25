@@ -47,7 +47,7 @@ Before: shard = hash(k) % 3
 After:  shard = hash(k) % 4
 ```
 
-Most records must move. **[[Consistent Hashing]]** solves this by organizing the hash space as a ring — adding a node only remaps the fraction of keys between the new node and its predecessor.
+Most records must move. **[[consistent-hashing|Consistent Hashing]]** solves this by organizing the hash space as a ring — adding a node only remaps the fraction of keys between the new node and its predecessor.
 
 ## Choosing a Good Shard Key
 
@@ -67,8 +67,8 @@ Most records must move. **[[Consistent Hashing]]** solves this by organizing the
 
 ## Related Concepts
 
-- [[Consistent Hashing]] — hash ring variant that minimizes resharding
-- [[Database Sharding]] — general sharding concepts
-- [[Shard Key]] — the column passed to the hash function
-- [[Hash Slot]] — Redis Cluster's variant (CRC16 % 16384)
-- [[Cross-Shard Query]] — scatter-gather problem for range queries
+- [[consistent-hashing|Consistent Hashing]] — hash ring variant that minimizes resharding
+- [[database-sharding|Database Sharding]] — general sharding concepts
+- [[shard-key|Shard Key]] — the column passed to the hash function
+- [[hash-slot|Hash Slot]] — Redis Cluster's variant (CRC16 % 16384)
+- [[cross-shard-query|Cross-Shard Query]] — scatter-gather problem for range queries

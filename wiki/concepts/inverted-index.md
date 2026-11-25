@@ -70,6 +70,6 @@ Postings lists can be huge (the word "the" may appear in every document). Compre
 
 ## Related Concepts
 
-- [[Full-Text Index]] — the database-level concept backed by an inverted index
+- [[full-text-index|Full-Text Index]] — the database-level concept backed by an inverted index
 - [[TF-IDF]] — the classic ranking algorithm that uses term frequency from postings
-- [[Bloom Filter]] — often used to test if a term exists before hitting the index
+- [[bloom-filter|Bloom Filter]] — often used to test if a term exists before hitting the index

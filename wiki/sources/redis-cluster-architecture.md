@@ -33,4 +33,4 @@ Redis Cluster uses:
 
 ## Related Entities
 - [[Redis]] in-memory data store
-- [[Redis Cluster]] distributed implementation
+- [[redis-cluster|Redis Cluster]] distributed implementation

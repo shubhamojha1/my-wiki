@@ -42,5 +42,5 @@ An e-commerce `product` table split into:
 ## Related
 
 - [[Partitioning]] — General partitioning concept
-- [[Database Sharding]] — Horizontal splitting (by rows)
-- [[Column Store]] — Extreme vertical partitioning
+- [[database-sharding|Database Sharding]] — Horizontal splitting (by rows)
+- [[column-store|Column Store]] — Extreme vertical partitioning

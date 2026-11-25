@@ -76,5 +76,5 @@ Examples:
 - [[Redundancy]] — the duplication mechanism enabling fault tolerance
 - [[Failover]] — the action of switching to a replica when primary fails
 - [[High Availability]] — the availability guarantee fault tolerance enables
-- [[Quorum (Distributed)]] — the voting mechanism for consistent decisions
-- [[Byzantine Failure]] — the hardest fault model to tolerate
+- [[quorum-distributed|Quorum (Distributed)]] — the voting mechanism for consistent decisions
+- [[byzantine-failure|Byzantine Failure]] — the hardest fault model to tolerate

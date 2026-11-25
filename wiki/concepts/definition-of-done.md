@@ -12,7 +12,7 @@ A definition of done is a set of explicit acceptance criteria that can be checke
 
 In Lecture 01, a good definition of done includes the intended endpoint, behavior requirements, and the exact tests or checks that prove completion. Without that, the agent invents its own stopping rule.
 
-[[Lecture 02. What a Harness Actually Is|Lecture 02]] operationalizes this as the [[Harness Engineering|Feedback Subsystem]]: list the actual verification commands in the repo's instruction file, e.g.
+[[harness-engineering-lecture-02-what-a-harness-actually-is|Lecture 02]] operationalizes this as the [[harness-engineering|Feedback Subsystem]]: list the actual verification commands in the repo's instruction file, e.g.
 
 ```
 Verification commands:
@@ -22,13 +22,13 @@ Verification commands:
 - Full verification: make check (includes all above)
 ```
 
-The lecture calls this subsystem typically the highest-ROI harness investment — cheap to write, and it directly closes the [[Verification Gap]].
+The lecture calls this subsystem typically the highest-ROI harness investment — cheap to write, and it directly closes the [[verification-gap|Verification Gap]].
 
-[[Lecture 07. Draw Clear Task Boundaries for Agents|Lecture 07]] pushes this down a level of granularity, from "the feature is done" to "this specific atomic task is done" — see [[Completion Evidence]]. Per-task completion evidence is what makes a [[WIP Limit]] enforceable rather than aspirational.
+[[harness-engineering-lecture-07-draw-clear-task-boundaries|Lecture 07]] pushes this down a level of granularity, from "the feature is done" to "this specific atomic task is done" — see [[completion-evidence|Completion Evidence]]. Per-task completion evidence is what makes a [[wip-limit|WIP Limit]] enforceable rather than aspirational.
 
 ## Related
 
-- [[Harness Engineering]]
-- [[Verification Gap]]
-- [[Diagnostic Loop]]
-- [[Completion Evidence]]
+- [[harness-engineering|Harness Engineering]]
+- [[verification-gap|Verification Gap]]
+- [[diagnostic-loop|Diagnostic Loop]]
+- [[completion-evidence|Completion Evidence]]

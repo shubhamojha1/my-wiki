@@ -60,7 +60,7 @@ All nodes have writable replicas. Merging happens on reconnect or on a schedule.
 
 ## Related Concepts
 
-- [[Primary-Backup Replication]] — single-writer alternative, no conflicts
+- [[primary-backup-replication|Primary-Backup Replication]] — single-writer alternative, no conflicts
 - [[CRDT]] — data structures that enable conflict-free automatic merging
-- [[Vector Clocks]] — track causality to detect concurrent (conflicting) writes
-- [[Data Replication]] — general replication concepts
+- [[vector-clocks|Vector Clocks]] — track causality to detect concurrent (conflicting) writes
+- [[data-replication|Data Replication]] — general replication concepts

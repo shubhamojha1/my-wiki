@@ -352,7 +352,7 @@ atomicAdd(&x, b);
 
 ## Related
 
-- [[CUDA Synchronization]] — Related synchronization
-- [[Instruction Dependencies]] — Why atomics serialize
+- [[cuda-synchronization|CUDA Synchronization]] — Related synchronization
+- [[instruction-dependencies|Instruction Dependencies]] — Why atomics serialize
 - [[Occupancy]] — Contention affects occupancy
-- [[Bank Conflicts]] — Similar serialization issues
+- [[bank-conflicts|Bank Conflicts]] — Similar serialization issues

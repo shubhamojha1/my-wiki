@@ -35,6 +35,6 @@ WHERE updated_at > last_replication_timestamp;
 
 ## Related
 
-- [[Data Replication]] — General concept
+- [[data-replication|Data Replication]] — General concept
 - [[Change Data Capture (CDC)]] — Log-based alternative
-- [[Transactional Replication]] — Can use CDC or key-based
+- [[transactional-replication|Transactional Replication]] — Can use CDC or key-based

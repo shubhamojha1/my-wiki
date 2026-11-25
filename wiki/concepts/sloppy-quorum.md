@@ -16,7 +16,7 @@ A **sloppy quorum** is a quorum variant used in highly available systems (notabl
 | | Strict Quorum | Sloppy Quorum |
 |--|---------------|---------------|
 | Node selection | Must include the designated N replicas | Any N healthy nodes from the ring |
-| Behavior on failure | Blocks until designated nodes respond | Routes to stand-in nodes with [[Hinted Handoff]] |
+| Behavior on failure | Blocks until designated nodes respond | Routes to stand-in nodes with [[hinted-handoff\|Hinted Handoff]] |
 | Consistency guarantee | Stronger (overlap guaranteed) | Weaker (temporary divergence possible) |
 | Availability | Lower during failures | Higher |
 
@@ -35,7 +35,7 @@ If 2 of the 3 designated replicas for key `k` are unavailable:
 
 1. Coordinator selects the next 2 healthy nodes from the ring as stand-ins
 2. Writes proceed to the 2 stand-ins plus any available designated replica
-3. Each stand-in stores the replica with a [[Hinted Handoff]] hint pointing to the true owner
+3. Each stand-in stores the replica with a [[hinted-handoff|Hinted Handoff]] hint pointing to the true owner
 4. When the designated replica recovers, the stand-in delivers and deletes its copy
 
 ## Trade-off
@@ -44,8 +44,8 @@ Sloppy quorum maximizes write availability ("always writeable") at the cost of p
 
 ## Related Concepts
 
-- [[Quorum (Distributed)]] — the strict quorum baseline
-- [[Hinted Handoff]] — the mechanism that delivers deferred writes
+- [[quorum-distributed|Quorum (Distributed)]] — the strict quorum baseline
+- [[hinted-handoff|Hinted Handoff]] — the mechanism that delivers deferred writes
 - [[Dynamo]] — the system where sloppy quorum was popularized
-- [[Eventual Consistency]] — the consistency model that results
-- [[CAP Theorem]] — sloppy quorum favors A over C during partitions
+- [[eventual-consistency|Eventual Consistency]] — the consistency model that results
+- [[cap-theorem|CAP Theorem]] — sloppy quorum favors A over C during partitions

@@ -17,12 +17,12 @@ An entry file is a short (50-200 line) top-level instruction document — `AGENT
 
 Everything else — API patterns, database rules, testing standards — belongs in topic documents (50-150 lines each, typically under `docs/`), pulled in only when relevant ("Reveal on Demand"). Information that's naturally expressed in code (type definitions, interface comments) should live there instead of being duplicated into prose.
 
-This is the concrete implementation of Lecture 02's "maps, not manuals" principle (see [[Harness Engineering]]) and directly counters [[Instruction Bloat]]: an entry file that stays small keeps its most important lines out of the [[Lost in the Middle]] danger zone and keeps its [[Instruction Signal-to-Noise Ratio]] high.
+This is the concrete implementation of Lecture 02's "maps, not manuals" principle (see [[harness-engineering|Harness Engineering]]) and directly counters [[instruction-bloat|Instruction Bloat]]: an entry file that stays small keeps its most important lines out of the [[lost-in-the-middle|Lost in the Middle]] danger zone and keeps its [[instruction-signal-to-noise-ratio|Instruction Signal-to-Noise Ratio]] high.
 
 ## Related
 
-- [[Instruction Bloat]]
-- [[Lost in the Middle]]
-- [[Instruction Signal-to-Noise Ratio]]
-- [[Harness Engineering]]
-- [[System of Record]]
+- [[instruction-bloat|Instruction Bloat]]
+- [[lost-in-the-middle|Lost in the Middle]]
+- [[instruction-signal-to-noise-ratio|Instruction Signal-to-Noise Ratio]]
+- [[harness-engineering|Harness Engineering]]
+- [[system-of-record|System of Record]]

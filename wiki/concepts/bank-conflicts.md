@@ -265,7 +265,7 @@ Look for:
 
 ## Related
 
-- [[Shared Memory]] — Where bank conflicts occur
-- [[Memory Coalescing]] — Similar concept for global memory
-- [[Memory Hierarchy (GPU)]] — Context for shared memory
-- [[GPU Deep Learning Guide]] — Memory optimization for DL
+- [[shared-memory|Shared Memory]] — Where bank conflicts occur
+- [[memory-coalescing|Memory Coalescing]] — Similar concept for global memory
+- [[memory-hierarchy|Memory Hierarchy (GPU)]] — Context for shared memory
+- [[gpu-deep-learning-guide|GPU Deep Learning Guide]] — Memory optimization for DL

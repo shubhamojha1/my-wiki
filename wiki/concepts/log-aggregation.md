@@ -41,5 +41,5 @@ Log aggregation with Kafka enabled:
 
 ## Related
 
-- [[Apache Kafka]]
+- [[apache-kafka|Apache Kafka]]
 - [[Log Processing]]

@@ -8,7 +8,7 @@ updated: 2026-05-20
 
 # Page Table (Buffer Pool)
 
-The **page table** is the in-memory hash map that tracks which disk pages are currently loaded in the [[Buffer Pool]] and in which frame. It is the index into the buffer pool.
+The **page table** is the in-memory hash map that tracks which disk pages are currently loaded in the [[buffer-pool|Buffer Pool]] and in which frame. It is the index into the buffer pool.
 
 > **Note**: Do not confuse with the OS virtual memory page table (maps virtual → physical memory addresses). The DBMS page table maps *disk page IDs* → *buffer pool frame indices*.
 
@@ -66,9 +66,9 @@ The page table is shared across all threads. It is protected by a **latch** (lig
 
 ## Related Concepts
 
-- [[Buffer Pool]] — the array of frames the page table indexes
-- [[Frame (Buffer Pool)]] — the in-memory slot for one page
-- [[Database Page]] — the unit mapped by the page table
+- [[buffer-pool|Buffer Pool]] — the array of frames the page table indexes
+- [[frame-buffer-pool|Frame (Buffer Pool)]] — the in-memory slot for one page
+- [[database-page|Database Page]] — the unit mapped by the page table
 - [[Latch]] — the synchronization primitive protecting the page table
 - [[LRU]] — replacement policy that uses the page table's ref/pin fields
-- [[Dirty Page]] — a page table entry with dirty=true
+- [[dirty-page|Dirty Page]] — a page table entry with dirty=true

@@ -57,5 +57,5 @@ The survey identifies multiple recurring patterns in successful innovations:
 - [[Self-Attention]] — Core transformer mechanism
 - [[GPT]] — Generative pre-trained transformer
 - [[BERT]] — Bidirectional encoder representation
-- [[Vision Transformer]] — Transformers for images
-- [[Self-Supervised Learning]] — Pretraining paradigm
+- [[vision-transformer|Vision Transformer]] — Transformers for images
+- [[self-supervised-learning|Self-Supervised Learning]] — Pretraining paradigm

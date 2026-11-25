@@ -53,8 +53,8 @@ Layer 2 only works within a single **broadcast domain** (one LAN/VLAN). To cross
 
 ## Related Concepts
 
-- [[OSI Model]] — the 7-layer framework
+- [[algomaster-osi-model|OSI Model]] — the 7-layer framework
 - [[MAC Address]] — the 48-bit hardware identifier used at Layer 2
-- [[OSI Layer 1: Physical]] — provides bits that Layer 2 frames
-- [[OSI Layer 3: Network]] — adds IP addressing for inter-network routing
+- [[OSI Layer 1 Physical|OSI Layer 1: Physical]] — provides bits that Layer 2 frames
+- [[OSI Layer 3 Network|OSI Layer 3: Network]] — adds IP addressing for inter-network routing
 - [[CRC]] — the error-detection code in Ethernet frame FCS

@@ -54,4 +54,4 @@ Use both together:
 
 ## Related Concepts
 
-[[Caching]], [[Application Caching]], [[In-Memory Cache]], [[Buffer Pool]]
+[[Caching]], [[application-caching|Application Caching]], [[in-memory-cache|In-Memory Cache]], [[buffer-pool|Buffer Pool]]

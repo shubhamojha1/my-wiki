@@ -52,4 +52,4 @@ Ad-hoc SQL queries may suffice for smaller systems, but MapReduce becomes necess
 
 ## Related Concepts
 
-[[Map-Reduce]], [[Offline Processing]], [[Scalability]], [[Horizontal Scalability]]
+[[Map-Reduce]], [[offline-processing|Offline Processing]], [[Scalability]], [[horizontal-scalability|Horizontal Scalability]]

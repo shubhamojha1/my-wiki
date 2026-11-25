@@ -34,5 +34,5 @@ The request should be denied if any applicable rule is exhausted. In practice, t
 ## Related Concepts
 
 - [[Rate Limiting]]
-- [[Distributed Rate Limiter]]
-- [[Dynamic Rate Limit Configuration]]
+- [[distributed-rate-limiter|Distributed Rate Limiter]]
+- [[dynamic-rate-limit-configuration|Dynamic Rate Limit Configuration]]

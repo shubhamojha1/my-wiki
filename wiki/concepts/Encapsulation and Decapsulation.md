@@ -54,8 +54,8 @@ The reverse of encapsulation: each layer strips its own header, reads required m
 
 ## Related Concepts
 
-- [[OSI Model]] — The framework this process operates in
-- [[OSI Layer 1: Physical]]
-- [[OSI Layer 2: Data Link]]
-- [[OSI Layer 3: Network]]
-- [[OSI Layer 4: Transport]]
+- [[algomaster-osi-model|OSI Model]] — The framework this process operates in
+- [[OSI Layer 1 Physical|OSI Layer 1: Physical]]
+- [[OSI Layer 2 Data Link|OSI Layer 2: Data Link]]
+- [[OSI Layer 3 Network|OSI Layer 3: Network]]
+- [[OSI Layer 4 Transport|OSI Layer 4: Transport]]

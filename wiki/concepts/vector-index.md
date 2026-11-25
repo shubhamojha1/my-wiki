@@ -73,6 +73,6 @@ Compress high-dimensional vectors by splitting each into M sub-vectors and quant
 ## Related Concepts
 
 - [[Embeddings]] — the dense vectors that vector indexes search over
-- [[Vector Database]] — a database built around vector indexes
+- [[vector-database|Vector Database]] — a database built around vector indexes
 - [[Semantic Search]] — the primary use case: find similar meaning, not exact matches
 - [[Approximate Nearest Neighbor]] — the search problem vector indexes solve

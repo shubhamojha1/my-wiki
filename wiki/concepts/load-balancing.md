@@ -62,4 +62,4 @@ Load balancers must:
 
 ## Related Concepts
 
-[[Horizontal Scalability]], [[Redundancy]], [[Software Load Balancer]], [[Hardware Load Balancer]], [[Smart Client]], [[HAProxy]]
+[[horizontal-scalability|Horizontal Scalability]], [[Redundancy]], [[software-load-balancer|Software Load Balancer]], [[hardware-load-balancer|Hardware Load Balancer]], [[smart-client|Smart Client]], [[HAProxy]]

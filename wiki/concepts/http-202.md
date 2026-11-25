@@ -70,4 +70,4 @@ Alternatively, use webhooks or SSE to push completion notification instead of po
 
 - [[REST API]] — the design principles that 202 supports for async patterns
 - [[Webhooks]] — push-based alternative to polling after 202
-- [[Message Queue]] — common backend implementation for 202 workflows
+- [[message-queue|Message Queue]] — common backend implementation for 202 workflows
