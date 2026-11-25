@@ -48,6 +48,8 @@ An operation is idempotent if re-applying it has no additional side effects.
 ### Best Practices
 - Design for idempotency from the start
 - Use locks (Redis Redlock) or optimistic concurrency control for concurrent safety
+  - > [!warning] Conflicts with [[kleppmann-distributed-locking|Kleppmann on distributed locking]]
+    > Redlock has no [[fencing-token|fencing tokens]] and depends on bounded clock drift and process pauses, so a client whose lease silently expired can still write. Idempotency is a correctness concern, which is the case where Kleppmann says not to use Redlock. Prefer an atomic `INSERT ... ON CONFLICT` / `SET NX` on the idempotency key (see [[deduplication-store|Deduplication Store]]), or a consensus-backed lock (ZooKeeper, etcd) with fencing tokens. See [[redlock|Redlock]].
 - Implement retry with [[exponential-backoff|Exponential Backoff]]
 - Document which API operations are idempotent
 - Test thoroughly with edge cases and failure scenarios
