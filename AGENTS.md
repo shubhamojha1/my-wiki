@@ -26,7 +26,14 @@ created: YYYY-MM-DD
 sources: []          # list of raw source filenames that informed this page
 ---
 
-Use `[[WikiLinks]]` for all cross-references. Never use bare filenames.
+Use `[[WikiLinks]]` for all cross-references. Obsidian resolves links by
+filename, not by `title:`, so link to the file stem and put the readable
+name after a pipe: `[[load-balancing|Load Balancing]]`, not `[[Load Balancing]]`.
+Inside a markdown table, escape the pipe: `[[load-balancing\|Load Balancing]]`.
+If two pages share a stem (e.g. `concepts/flash-attention` and
+`sources/flash-attention`), use the full path: `[[wiki/sources/flash-attention|...]]`.
+Before linking, check the target file exists; if it doesn't, either create
+the page or accept that the link is a placeholder for a future page.
 
 ## Operations
 
