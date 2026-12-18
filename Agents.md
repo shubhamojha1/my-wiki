@@ -12,6 +12,7 @@ modify them.
 - `wiki/entities/` — pages for people, papers, systems, projects
 - `wiki/concepts/` — pages for ideas, patterns, mechanisms, frameworks
 - `wiki/queries/` — saved answers to questions worth keeping
+- `wiki/blogs/` — personal notes on blog posts, one page per post; `wiki/blogs/index.md` is the master table. Template: `wiki/blogs/_blog-template.md`
 - `wiki/problems/` — one page per solved LeetCode/interview problem; `wiki/problems/index.md` is the master table (all solved problems, one row each)
 
 ## Page format
@@ -20,7 +21,7 @@ Every wiki page should include YAML frontmatter:
 
 ---
 title: "Page Title"
-type: entity | concept | source | query | problem
+type: entity | concept | source | query | problem | blog
 tags: []
 created: YYYY-MM-DD
 sources: []          # list of raw source filenames that informed this page
@@ -96,6 +97,17 @@ A single chapter ingest should touch 3–8 wiki pages (source page + entity/
 concept pages). When the last chapter is done, update the book entity
 page's status to `complete` and append a final log entry summarizing the
 whole book.
+
+### Log a blog
+When I give a blog URL (use the `ingest-url` skill's Step 0 to fetch it):
+1. Create `wiki/blogs/<slug>.md` from `wiki/blogs/_blog-template.md`. Tags: always `blog`, plus topic tags reused from existing pages (check existing tags first; don't invent near-duplicates)
+2. Fill Summary so the page stands in for the post, then Key ideas. Leave "My take" for me unless I give it
+3. Link to existing concept/entity pages in Related (these links are what connect the note to the graph). Link or create the author entity page. Create concept pages only for ideas that deserve their own page
+4. Add one row to `wiki/blogs/index.md`
+5. Add the page to `wiki/index.md` only if it introduces new concept/entity pages (list those, not the blog)
+6. Append to `wiki/log.md`
+
+**Follow-up questions:** when I ask clarifying questions about a blog, answer them and append each Q&A to that blog page's `## Q&A` section so the page stays the single consolidated record. If an answer reveals a reusable idea, also update or create the concept page. Add one line to `wiki/log.md` per Q&A session (`## [YYYY-MM-DD] qa | <blog title>`), not the full answer.
 
 ### Log a problem
 When I give a solved problem (LeetCode/interview):

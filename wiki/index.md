@@ -726,6 +726,10 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[Cleanup Loop]] — Dual-mode maintenance (immediate + periodic), idempotent operations, reversing default entropy growth
 - [[Harness Simplification]] — Periodically removing harness constraints as model capability improves, not just adding more
 
+## Blogs
+
+- [[Blogs Index]] — personal notes on blogs I read: summary, my take, and Q&A per post
+
 ## Problems
 
 - [[Problems Index]] — master table of solved LeetCode/interview problems, pattern + optimal approach per entry
