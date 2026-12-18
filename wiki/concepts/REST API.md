@@ -79,5 +79,7 @@ GET    /users/42/posts → posts belonging to user 42
 - [[Over-fetching]] — structural weakness of REST
 - [[Under-fetching]] — structural weakness of REST
 - [[Idempotency]] — critical property for safe retries
+- [[optimistic-concurrency-control|Optimistic Concurrency Control]] — conditional writes guard against stale replacements
+- [[resource-version|Resource Version]] — how Kubernetes uses a revision for reads, watches and writes
 - [[Rate Limiting]] — common REST API protection mechanism
 - [[REST API Design Best Practices]] — conventions for clean REST design

@@ -37,3 +37,7 @@ Principles and conventions for designing clean, predictable, and consumer-friend
 - Handle trailing slashes gracefully (redirect, don't error)
 - Communicate rate limits via response headers
 - Use REST-specific frameworks (Falcon, DRF, Restify)
+
+## Related
+
+- [[server-side-apply|Server-Side Apply]] — Kubernetes uses a PATCH media type to declare field ownership

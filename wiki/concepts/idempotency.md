@@ -41,6 +41,6 @@ In distributed systems, network failures are common. If a client times out waiti
 
 - Design for idempotency from the start
 - Use [[Exponential Backoff]] for retries
-- Use locks or optimistic concurrency control for concurrent safety
+- Use locks or [[optimistic-concurrency-control|Optimistic Concurrency Control]] to prevent concurrent writers from losing updates
 - Document idempotent operations in API specs
 - Test with simulated network failures and concurrent requests

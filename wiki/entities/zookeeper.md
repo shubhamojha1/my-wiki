@@ -22,3 +22,4 @@ The trade-off is operational complexity: gateways must handle session loss, miss
 - [[Distributed Lock]]
 - [[Fencing Token]]
 - [[ZAB]]
+- [[list-watch-pattern|List-Watch Pattern]] — Compare how Kubernetes recovers missed changes using a collection checkpoint

@@ -807,3 +807,7 @@ Key concepts: loosely coupled services, independent deployment, fault isolation,
 Ingested unpublished Substack draft by Ashish Pratap Singh on serverless architecture (tagged System Design, ~1689 words).
 Created 1 source summary, 2 concept pages (Serverless Architecture, FaaS). Updated Microservices concept page with serverless cross-link.
 Key concepts: FaaS model, event-driven stateless functions, pay-per-use billing, auto-scaling, cold start latency, vendor lock-in, use cases (APIs, data processing, microservices, CI/CD).
+
+## [2026-12-19] ingest | Kubernetes API Concepts
+
+Added [[kubernetes-api-concepts|Kubernetes API Concepts]] to the blog index, created the [[Kubernetes]] project page and five concepts, and connected them to service discovery, replication, pagination and REST API design. Clarified when a cursor preserves a consistent snapshot.

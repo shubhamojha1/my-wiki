@@ -13,3 +13,4 @@ See [[_blog-template]] for the page layout.
 
 | Post | Author | Topics | Status | One-line take |
 |------|--------|--------|--------|---------------|
+| [[kubernetes-api-concepts\|Kubernetes API Concepts]] | [[Kubernetes]] | REST, pagination, distributed systems | read | List a snapshot, watch from its version and guard writes against conflicts. |

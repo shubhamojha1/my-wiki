@@ -184,6 +184,7 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[Martin Fowler]] — Software engineer, author of Refactoring, popularized the "two hard things" quote
 - [[Hello Interview]] — Interview-preparation publisher of system design problem breakdowns
 - [[ZooKeeper]] — Distributed coordination service for configuration, watches, leader election, and coordination
+- [[Kubernetes]] — Container orchestration through API objects and controllers
 - [[Learn Harness Engineering]] — Lecture series on making coding agents reliable via harness design
 - [[Walking Labs]] — Publisher/host of the Learn Harness Engineering lecture series
 - [[Anthropic]] — AI company; source of the planner/generator/evaluator harness case study
@@ -219,6 +220,10 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 ## Distributed Systems Mechanisms
 
 - [[Service Discovery]] — Dynamic service-to-service communication without hardcoded addresses
+- [[list-watch-pattern|List-Watch Pattern]] — Keep a local copy current by following changes from a snapshot
+- [[resource-version|Resource Version]] — Distinguish an object revision from a collection checkpoint
+- [[optimistic-concurrency-control|Optimistic Concurrency Control]] — Prevent lost updates by checking a write precondition
+- [[server-side-apply|Server-Side Apply]] — Coordinate declarative changes through field ownership in Kubernetes
 - [[Consensus]] — Agreement on common values across non-faulty nodes
 - [[Byzantine Failure]] — Arbitrary/malicious node behavior in distributed systems
 - [[Practical Byzantine Fault Tolerance]] — Consensus algorithm tolerating Byzantine faults
@@ -572,7 +577,8 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[URI Naming Conventions]] — Plural nouns, no verbs, no nesting, trailing slash handling
 - [[Query String Filtering]] — Filter resource collections via URL query parameters
 - [[Page Pagination]] — Numbered pages with page + page_size parameters
-- [[Cursor-Based Pagination]] — Opaque pointer-based pagination, stable under real-time writes
+- [[cursor-based-pagination|Cursor-Based Pagination]] — Resume from a position in an ordered result
+- [[consistent-snapshot-pagination|Consistent Snapshot Pagination]] — Read every page from the same point in time
 - [[API Versioning]] — URL vs. header strategies for evolving an API contract
 - [[Authentication vs. Authorization]] — Verifying identity vs. verifying permission
 - [[API Key]] — Application/service credential for server-to-server and developer access

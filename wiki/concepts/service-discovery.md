@@ -63,3 +63,4 @@ The client sends requests to a load balancer or API gateway, which queries the r
 - [[API Gateway]] — Often used in server-side discovery
 - [[Load Balancer]] — Routes to discovered instances
 - [[Kubernetes]] — Built-in service discovery via DNS
+- [[list-watch-pattern|List-Watch Pattern]] — Keep a local set of service endpoints current as instances come and go

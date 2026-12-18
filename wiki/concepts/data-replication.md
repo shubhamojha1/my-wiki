@@ -45,6 +45,8 @@ If the link between primary and replica breaks, only missed commands replay from
 
 ## Related
 
+- [[resource-version|Resource Version]] — How Kubernetes marks the point a client has synchronized through
+
 - [[Replication (Distributed)]] — From Mixu's distributed systems
 - [[Synchronous Replication]] — Strong consistency, higher latency
 - [[Asynchronous Replication]] — High performance, eventual consistency

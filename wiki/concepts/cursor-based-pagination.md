@@ -39,7 +39,7 @@ The cursor typically encodes a stable sort key (e.g. an ID or timestamp) rather 
 ## Trade-offs
 
 **Pros**
-- Stable under real-time/high-write data — no duplicate or skipped records as the underlying set changes.
+- A stable, unique sort key avoids offset shifts. Changes to sort keys or membership can still affect later pages. [[consistent-snapshot-pagination|Consistent Snapshot Pagination]] fixes the result at one point in time.
 - Cursor can be indexed directly (e.g. `WHERE id > :cursor ORDER BY id LIMIT :n`), which tends to perform better than large-offset `OFFSET`/`LIMIT` queries on big tables.
 
 **Cons**

@@ -58,6 +58,8 @@ Redis uses snapshot replication as the first phase of primary–replica sync:
 
 ## Related Concepts
 
+- [[consistent-snapshot-pagination|Consistent Snapshot Pagination]] — Preserve one baseline across multiple API reads
+
 - [[Transactional Replication]] — continuous, change-level replication
 - [[Primary-Backup Replication]] — topology that uses snapshot for initial sync
 - [[Data Replication]] — general replication concepts
