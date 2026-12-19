@@ -740,6 +740,11 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 
 - [[Problems Index]] — master table of solved LeetCode/interview problems, pattern + optimal approach per entry
 
+## Quizzes
+
+- [Quizzes Index](quizzes/index.md) — dated questions, original answers, scores and review topics
+- [Quiz 1 · 18 December 2026](quizzes/2026-12-18-quiz-01.md) — circuit breakers, cache stampedes and idempotency
+
 ## Queries
 
 - [[kubernetes-api-concepts-explained|How does the Kubernetes API keep clients in sync and prevent conflicting writes?]] — Follow a payment service dashboard from snapshot pagination to watch recovery, reconciliation and safe updates

@@ -819,3 +819,8 @@ Added a Pod dashboard example to [[kubernetes-api-concepts|Kubernetes API Concep
 ## [2026-12-19] query | Kubernetes API concepts explained
 
 Saved [[kubernetes-api-concepts-explained|the full Kubernetes API walkthrough]] with diagrams, worked examples and a system design interview reference. Linked it from the blog Q&A and master index.
+
+
+## [2026-12-19] quiz | Start the midnight quiz archive
+
+Added [Quizzes Index](quizzes/index.md) and [[2026-12-18-quiz-01|Quiz 1]] for 18 December 2026. Saved the original answers, assessments and review priority. Linked both pages from the wiki index.
