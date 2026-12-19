@@ -811,3 +811,7 @@ Key concepts: FaaS model, event-driven stateless functions, pay-per-use billing,
 ## [2026-12-19] ingest | Kubernetes API Concepts
 
 Added [[kubernetes-api-concepts|Kubernetes API Concepts]] to the blog index, created the [[Kubernetes]] project page and five concepts, and connected them to service discovery, replication, pagination and REST API design. Clarified when a cursor preserves a consistent snapshot.
+
+## [2026-12-19] qa | Kubernetes API Concepts
+
+Added a Pod dashboard example to [[kubernetes-api-concepts|Kubernetes API Concepts]] explaining snapshot pagination, watch recovery and write conflicts.

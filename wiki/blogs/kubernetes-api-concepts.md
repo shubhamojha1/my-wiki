@@ -101,6 +101,14 @@ The API server’s watch cache can serve consistent reads after confirming it ha
 
 ## Q&A
 
+**Q. How do the key Kubernetes API concepts fit together?**
+
+**A.** Imagine a dashboard showing the Pods for a shopping service. Its first list shows A, B and C at collection version 120. The dashboard receives A and B on page one. Someone deletes C before page two arrives. Page two still includes C because the continuation token belongs to the original snapshot. A watch starting from 120 then reports the deletion. The dashboard ends up showing A and B, even though the deletion happened before the watch connected.
+
+The continuation token answers “Which page comes next?” The collection version answers “Which changes do I still need?” If the server has discarded the history, a new list restores current state but cannot reconstruct every event.
+
+Writes raise a separate question. If a user edits A, its individual version lets the server reject a stale replacement. If two tools declare different values for the same managed field, they must resolve who should control it. Rereading the object alone cannot settle that disagreement.
+
 ## Related
 
 - Author and project — [[Kubernetes]]
