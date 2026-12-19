@@ -742,4 +742,6 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 
 ## Queries
 
+- [[kubernetes-api-concepts-explained|How does the Kubernetes API keep clients in sync and prevent conflicting writes?]] — Follow a payment service dashboard from snapshot pagination to watch recovery, reconciliation and safe updates
+
 - [[How does YouTube HALP work?]] — HALP: hybrid ML + heuristic cache eviction for YouTube CDN

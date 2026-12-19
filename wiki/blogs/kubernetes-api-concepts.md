@@ -101,6 +101,8 @@ The API server’s watch cache can serve consistent reads after confirming it ha
 
 ## Q&A
 
+[[kubernetes-api-concepts-explained|Full explanation with diagrams, examples and system design interview notes]]
+
 **Q. How do the key Kubernetes API concepts fit together?**
 
 **A.** Imagine a dashboard showing the Pods for a shopping service. Its first list shows A, B and C at collection version 120. The dashboard receives A and B on page one. Someone deletes C before page two arrives. Page two still includes C because the continuation token belongs to the original snapshot. A watch starting from 120 then reports the deletion. The dashboard ends up showing A and B, even though the deletion happened before the watch connected.

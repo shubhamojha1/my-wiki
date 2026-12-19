@@ -815,3 +815,7 @@ Added [[kubernetes-api-concepts|Kubernetes API Concepts]] to the blog index, cre
 ## [2026-12-19] qa | Kubernetes API Concepts
 
 Added a Pod dashboard example to [[kubernetes-api-concepts|Kubernetes API Concepts]] explaining snapshot pagination, watch recovery and write conflicts.
+
+## [2026-12-19] query | Kubernetes API concepts explained
+
+Saved [[kubernetes-api-concepts-explained|the full Kubernetes API walkthrough]] with diagrams, worked examples and a system design interview reference. Linked it from the blog Q&A and master index.
