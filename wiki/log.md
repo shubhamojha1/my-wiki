@@ -836,3 +836,7 @@ Ingested [[kubernetes-apiserver-architecture|apiserver Architecture]] from the K
 ## [2026-12-22] ingest | LLM Inference Serving Platform
 
 Added [[llm-serving-platform-design|LLM Serving Platform Design]], [[vllm|vLLM]], [[distserve|DistServe]] and ten concepts covering scheduling, memory, routing and latency. Connected [[self-attention|Self-Attention]] to [[kv-cache|KV Cache]] and [[load-balancing|Load Balancing]] to [[token-aware-routing|Token-Aware Routing]]. Preserved the full practice document with its Heimdall exercise.
+
+## [2026-12-22] query | Prefill and Decoding Explained
+
+Moved the full [[prefill-and-decoding-explained|prefill and decoding study guide]] into Queries and linked it from [[prefill-and-decode|Prefill and Decode]] and the master index. The guide covers the token trace, GPU limits and a worked four-GPU example.

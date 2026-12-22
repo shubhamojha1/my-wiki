@@ -8,6 +8,8 @@ sources: ["system-design-practice/llm-inference-serving-platform.md"]
 
 # Prefill and Decode
 
+[[prefill-and-decoding-explained|Full study guide]] — Follow “The sky is” through the KV cache, derive the arithmetic and memory costs, and see when the bottleneck changes.
+
 For “The capital of France is”, all prompt positions are known. **Prefill** evaluates them together under causal [[self-attention|self-attention]], stores their keys and values and supplies the distribution for the first word, say “Paris”. **Decode** feeds “Paris” back in to predict what follows. The next input depends on the previous sample.
 
 ## Why batching helps

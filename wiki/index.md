@@ -771,6 +771,8 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 
 ## Queries
 
+- [[prefill-and-decoding-explained|Why is prefill often compute-bound and decoding often memory-bandwidth-bound?]] — Trace a three-token prompt through attention and calculate how batch size, context and hardware change the bottleneck.
+
 - [[kubernetes-api-server-architecture-explained|Kubernetes API Server Architecture Explained]] — Trace a scale request through routing, admission, storage, watch delivery and controller reconciliation.
 
 - [[kubernetes-api-concepts-explained|How does the Kubernetes API keep clients in sync and prevent conflicting writes?]] — Follow a payment service dashboard from snapshot pagination to watch recovery, reconciliation and safe updates
