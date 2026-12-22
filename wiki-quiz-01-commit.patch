@@ -1,0 +1,204 @@
+From 9f06d7c19136adb975e13f7705d6aa10ef605972 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Sat, 19 Dec 2026 17:58:06 +0000
+Subject: [PATCH] [2026-12-19] quiz: archive Quiz 1 from 18 December 2026
+
+---
+ wiki/index.md                      |   5 ++
+ wiki/log.md                        |   5 ++
+ wiki/quizzes/2026-12-18-quiz-01.md | 130 +++++++++++++++++++++++++++++
+ wiki/quizzes/index.md              |  16 ++++
+ 4 files changed, 156 insertions(+)
+ create mode 100644 wiki/quizzes/2026-12-18-quiz-01.md
+ create mode 100644 wiki/quizzes/index.md
+
+diff --git a/wiki/index.md b/wiki/index.md
+index 7f1c0c8..f01ef4c 100644
+--- a/wiki/index.md
++++ b/wiki/index.md
+@@ -740,6 +740,11 @@ A persistent knowledge base for LLM inference systems and distributed databases.
+ 
+ - [[Problems Index]] — master table of solved LeetCode/interview problems, pattern + optimal approach per entry
+ 
++## Quizzes
++
++- [Quizzes Index](quizzes/index.md) — dated questions, original answers, scores and review topics
++- [Quiz 1 · 18 December 2026](quizzes/2026-12-18-quiz-01.md) — circuit breakers, cache stampedes and idempotency
++
+ ## Queries
+ 
+ - [[kubernetes-api-concepts-explained|How does the Kubernetes API keep clients in sync and prevent conflicting writes?]] — Follow a payment service dashboard from snapshot pagination to watch recovery, reconciliation and safe updates
+diff --git a/wiki/log.md b/wiki/log.md
+index b710445..9eebaf9 100644
+--- a/wiki/log.md
++++ b/wiki/log.md
+@@ -819,3 +819,8 @@ Added a Pod dashboard example to [[kubernetes-api-concepts|Kubernetes API Concep
+ ## [2026-12-19] query | Kubernetes API concepts explained
+ 
+ Saved [[kubernetes-api-concepts-explained|the full Kubernetes API walkthrough]] with diagrams, worked examples and a system design interview reference. Linked it from the blog Q&A and master index.
++
++
++## [2026-12-19] quiz | Start the midnight quiz archive
++
++Added [Quizzes Index](quizzes/index.md) and [[2026-12-18-quiz-01|Quiz 1]] for 18 December 2026. Saved the original answers, assessments and review priority. Linked both pages from the wiki index.
+diff --git a/wiki/quizzes/2026-12-18-quiz-01.md b/wiki/quizzes/2026-12-18-quiz-01.md
+new file mode 100644
+index 0000000..029555e
+--- /dev/null
++++ b/wiki/quizzes/2026-12-18-quiz-01.md
+@@ -0,0 +1,130 @@
++---
++title: "Quiz 1 — Circuit breakers, cache stampedes and idempotency"
++type: quiz
++tags: [quiz, distributed-systems, caching, ai-agents]
++created: 2026-12-19
++quiz_date: 2026-12-18
++score: 24
++max_score: 30
++---
++
++# Quiz 1 · 18 December 2026
++
++[All quizzes](index.md) · Five minutes · Closed book · **24/30 (80%)**
++
++| Question | Score | Assessment |
++|---|---:|---|
++| Circuit breaker | 10/10 | Excellent |
++| Cache stampede | 6/10 | Partial understanding |
++| Idempotent cleanup | 8/10 | Strong understanding |
++
++## 1. Circuit breaker · 10/10
++
++**Recall** — Explain the three states of a circuit breaker and what triggers each transition.
++
++### My answer
++
++> Closed (normal traffic), open (fail-fast isolation), half-open (recovery probing)
++>
++> Closed -> Open: Triggered when errors, timeouts or slow-call metrics cross the configured failure threshold
++>
++> Open -> Half-open: Triggered after a wait/cooldown timer elapses, either automatically on a timer or based on the first request that arrives after the wait period
++>
++> Half-open -> closed: Triggered when the permitted trial/probe requests succeed within recovery threshold.
++>
++> Half-open -> open: Triggered when trial requests fail resetting the cooldown timer.
++
++### Assessment
++
++You identified all three states and all four transitions. The strongest details were slow-call thresholds, timer-driven versus request-driven recovery, and configurable thresholds for probes. These show how the state machine behaves in an implementation. No immediate revision needed.
++
++[Review the circuit breaker pattern](../concepts/circuit-breaker-pattern.md)
++
++## 2. Cache stampede · 6/10
++
++**Application** — A popular product's cached price expires during a flash sale. Suddenly, 50,000 requests hit your database simultaneously. How would you prevent this while maintaining reasonable data freshness?
++
++### My answer
++
++> Following ways-
++>
++> - Rate Limit the requests using pg-connector or some other tool. Let the requests come in at a lower rate. Then, while handling these requests, update the cache, and increase the ttl to the end of the flash sale. Assuming the price remains constant throughout the sale at a reduced price. Once cached price is updated, direct all requests to the cache. Ideal way is to keep the new data asynchronously ready before the ttl expires in cache.
++
++### Assessment
++
++You identified three useful defenses. Rate limiting protects the database, a sale-aware TTL fits your assumption of a fixed price, and asynchronous refresh before expiry is **refresh-ahead**.
++
++The gap is **request coalescing**. Even at 1,000 requests per second, many callers can miss the same key before the first database query finishes. Those callers can share one in-flight result.
++
++```mermaid
++flowchart TD
++    A["Price request"] --> B{"Valid cache entry?"}
++    B -->|Yes| C["Return price"]
++    B -->|No| D{"Become refresh owner?"}
++    D -->|Yes| E["Recheck cache and fetch if needed"]
++    D -->|No| F["Wait briefly for shared result"]
++    E --> G["Publish price and notify waiters"]
++    G --> C
++    F -->|Ready| C
++    F -->|Timeout| H["Apply bounded fallback"]
++```
++
++In the ideal case, 50,000 concurrent misses for one key produce one database read. Go's `singleflight` coordinates callers within a process. Across replicas, use a shared coordination mechanism such as a per-key lease. Recheck the cache after acquiring the lease and bound how long callers wait.
++
++| Technique | Purpose |
++|---|---|
++| Request coalescing | Share one refresh among concurrent callers for a key |
++| Refresh-ahead | Refresh a hot entry before expiry |
++| Stale-while-revalidate | Serve a bounded stale value during refresh when permitted |
++| TTL jitter | Spread expiry times across different keys |
++| Rate limiting | Cap pressure on downstream services |
++
++For a flash sale, prevent stale discounts from crossing the sale boundary and validate the authoritative price at checkout.
++
++[Review cache stampedes](../concepts/cache-stampede.md)
++
++## 3. Idempotent cleanup · 8/10
++
++**Connection** — How does the principle of idempotency in distributed systems apply to an AI coding agent's automated cleanup loop? Give a concrete example of what could go wrong without it.
++
++### My answer
++
++> Idempotency in distributed systems means the system produces the same final state, every single time it is ran. AI coding agents run the automated cleanup loop once the task it was doing is completed and any extra/temporary files it had generated for the task are deleted, or closes temp containers or pods, or anything it used for debugging code. The final state is that the worktree is clean off all the extra files every time. Idempotency is important as it guarantees the same state every time even if the coding agent crashes, times out due to some reason, or its request is requeued in the scheduler. The cleanup loop should ensure the final state is constant
++
++### Assessment
++
++You connected retries, crashes and requeued tasks to cleanup of resources owned by a session. Two details would complete the answer.
++
++**Define the effect precisely.** For the same operation on the relevant state, `f(f(x)) = f(x)`. A retry may return a different response. Idempotency alone guarantees neither atomicity nor completion after a crash.
++
++**Show a concrete failure.** Suppose a cleanup job deletes a container, decrements a counter and crashes before acknowledging the job. The scheduler retries it. If deletion tolerates a missing container, this code decrements the counter twice.
++
++```python
++delete_container(container_id)
++active_containers -= 1
++```
++
++Instead, track active IDs and remove the specific ID. Repeating either operation leaves the relevant state unchanged after the first successful cleanup.
++
++```python
++delete_if_exists(container_id)
++active_container_ids.discard(container_id)
++```
++
++A crash between the two steps can still leave partial state. A retry can finish the cleanup safely.
++
++[Review idempotency](../concepts/idempotency.md) · [Review cleanup loops](../concepts/cleanup-loop.md)
++
++## Engineering takeaway
++
++In the flash-sale answer, you protected the infrastructure before looking for duplicate work. For database queries, inference requests and CPU optimization, try these questions in order.
++
++1. Can I eliminate the work entirely?
++2. Can concurrent callers share the work?
++3. Can I reuse an earlier result?
++4. Can I execute the remaining work more efficiently?
++5. Can I limit or distribute the remaining load?
++
++**Next review** — Request coalescing and distributed cache coordination.
++
++Related notes — [[circuit-breaker-pattern|Circuit Breaker Pattern]] · [[cache-stampede|Cache Stampede]] · [[idempotency|Idempotency]] · [[cleanup-loop|Cleanup Loop]]
+diff --git a/wiki/quizzes/index.md b/wiki/quizzes/index.md
+new file mode 100644
+index 0000000..c2cd8ca
+--- /dev/null
++++ b/wiki/quizzes/index.md
+@@ -0,0 +1,16 @@
++---
++title: "Quizzes Index"
++type: index
++tags: [quiz]
++created: 2026-12-19
++---
++
++# Midnight wiki quizzes
++
++[Back to the wiki](../index.md)
++
++Each entry uses the original quiz date in IST and preserves the questions, my answers, feedback and next review topic.
++
++| Date | Quiz | Score | Revisit |
++|---|---|---:|---|
++| 18 Dec 2026 | [Quiz 1 · Circuit breakers, cache stampedes and idempotency](2026-12-18-quiz-01.md) | 24/30 (80%) | Request coalescing across replicas |
+-- 
+2.56.1
+
