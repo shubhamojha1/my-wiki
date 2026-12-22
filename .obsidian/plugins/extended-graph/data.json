@@ -95,6 +95,13 @@
         }
       },
       {
+        "query": "tag:#blog",
+        "color": {
+          "a": 1,
+          "rgb": 3900150
+        }
+      },
+      {
         "query": "",
         "color": {
           "a": 1,
