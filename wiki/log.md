@@ -832,3 +832,7 @@ Saved [[kubernetes-api-server-architecture-explained|Kubernetes API Server Archi
 ## [2026-12-22] ingest | apiserver Architecture
 
 Ingested [[kubernetes-apiserver-architecture|apiserver Architecture]] from the Kubernetes repository. Added [[kube-apiserver]] and [[etcd]] plus five concept pages covering watch caching, admission, aggregation, custom resource definitions and request prioritization. Updated [[Kubernetes]] and the master index while keeping the [[kubernetes-api-server-architecture-explained|worked example]] separate.
+
+## [2026-12-22] ingest | LLM Inference Serving Platform
+
+Added [[llm-serving-platform-design|LLM Serving Platform Design]], [[vllm|vLLM]], [[distserve|DistServe]] and ten concepts covering scheduling, memory, routing and latency. Connected [[self-attention|Self-Attention]] to [[kv-cache|KV Cache]] and [[load-balancing|Load Balancing]] to [[token-aware-routing|Token-Aware Routing]]. Preserved the full practice document with its Heimdall exercise.

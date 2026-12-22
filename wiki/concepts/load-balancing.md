@@ -3,7 +3,7 @@ title: "Load Balancing"
 type: concept
 tags: [infrastructure, scalability, distribution]
 created: 2026-04-23
-sources: ["lethain.com/introduction-to-architecting-systems-for-scale/"]
+sources: ["lethain.com/introduction-to-architecting-systems-for-scale/", "system-design-practice/llm-inference-serving-platform.md"]
 ---
 
 # Load Balancing
@@ -61,5 +61,7 @@ Load balancers must:
 - Handle adding new hosts dynamically
 
 ## Related Concepts
+
+[[token-aware-routing|Token-Aware Routing]] shows when a replica with a longer queue can answer sooner because it has already processed most of the prompt.
 
 [[Horizontal Scalability]], [[Redundancy]], [[Software Load Balancer]], [[Hardware Load Balancer]], [[Smart Client]], [[HAProxy]]

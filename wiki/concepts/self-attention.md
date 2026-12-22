@@ -3,6 +3,7 @@ title: "Self-Attention"
 type: concept
 tags: [deep-learning, nlp, attention]
 created: 2026-04-23
+sources: ["system-design-practice/llm-inference-serving-platform.md"]
 ---
 
 # Self-Attention
@@ -41,3 +42,4 @@ Attention score: `softmax(QK^T / sqrt(d_k)) * V`
 - [[Transformer]] — Uses self-attention
 - [[Multi-Head Attention]] — Parallel attention heads
 - [[FlashAttention]] — Efficient implementation
+- [[kv-cache|KV Cache]] — Why generation retains earlier keys and values and can discard earlier queries

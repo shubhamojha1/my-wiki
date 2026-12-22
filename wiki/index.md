@@ -11,6 +11,7 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 
 ## Sources
 
+- [[llm-serving-platform-design|LLM Serving Platform Design]] — Design a streaming inference service and size it against latency, memory and failover constraints
 - [[kubernetes-apiserver-architecture|apiserver Architecture]] — How Kubernetes registers APIs, processes requests and coordinates storage and watches
 - [[Event-Driven Architecture (EDA): A Complete Introduction]] — Confluent: comprehensive EDA guide covering patterns, tech stack, advantages (2026)
 - [[Peer-To-Peer Networks: Features, Pros, and Cons]] — Spiceworks: P2P network architecture, features, trade-offs, and applications (2023)
@@ -147,6 +148,8 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 
 ## Entities
 
+- [[vllm|vLLM]] — Inference engine that schedules mixed token work and manages paged KV storage
+- [[distserve|DistServe]] — Research system for evaluating separate prompt and generation pools under latency constraints
 - [[MongoDB Atlas]] — Fully managed multi-cloud MongoDB service
 - [[Apache Kafka]] — The open-source distributed messaging system that evolved from the paper; core event broker for EDA
 - [[Apache Flink]] — Open-source stream processing framework for event-time and stateful computations
@@ -200,6 +203,19 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 ## Entities
 
 - [[Debezium]] — Open-source CDC platform for streaming database changes to Kafka
+
+## LLM Inference
+
+- [[prefill-and-decode|Prefill and Decode]] — Why the first token and subsequent tokens face different bottlenecks
+- [[kv-cache|KV Cache]] — Derive per-token memory from KV heads and estimate usable sequence capacity
+- [[paged-attention|PagedAttention]] — Allocate growing sequence state with logical-to-physical block tables
+- [[continuous-batching|Continuous Batching]] — Refill sequence slots each iteration and bound long prompt work with chunked prefill
+- [[prefix-caching|Prefix Caching]] — Reuse compatible prompt state and diagnose losses in prefix locality
+- [[token-aware-routing|Token-Aware Routing]] — Choose a feasible replica by queue delay, uncached prompt work and decode impact
+- [[inference-admission-control|Inference Admission Control]] — Enforce tenant budgets and protect active streams from memory exhaustion
+- [[inference-goodput|Inference Goodput]] — Count completed requests that satisfy both startup and streaming latency targets
+- [[inference-parallelism|Inference Parallelism]] — Choose how to distribute tensors, layers, requests and experts across GPUs
+- [[prefill-decode-disaggregation|Prefill-Decode Disaggregation]] — Decide when phase isolation pays for KV transfer and recovery complexity
 
 ## Concepts
 
