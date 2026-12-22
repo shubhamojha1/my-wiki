@@ -824,3 +824,11 @@ Saved [[kubernetes-api-concepts-explained|the full Kubernetes API walkthrough]] 
 ## [2026-12-19] quiz | Start the midnight quiz archive
 
 Added [Quizzes Index](quizzes/index.md) and [[2026-12-18-quiz-01|Quiz 1]] for 18 December 2026. Saved the original answers, assessments and review priority. Linked both pages from the wiki index.
+
+## [2026-12-22] query | Kubernetes API Server Architecture Explained
+
+Saved [[kubernetes-api-server-architecture-explained|Kubernetes API Server Architecture Explained]] alongside the client walkthrough in the master index. The payment service example covers the eight architecture sections, failure cases, handler ordering and conditional patches.
+
+## [2026-12-22] ingest | apiserver Architecture
+
+Ingested [[kubernetes-apiserver-architecture|apiserver Architecture]] from the Kubernetes repository. Added [[kube-apiserver]] and [[etcd]] plus five concept pages covering watch caching, admission, aggregation, custom resource definitions and request prioritization. Updated [[Kubernetes]] and the master index while keeping the [[kubernetes-api-server-architecture-explained|worked example]] separate.

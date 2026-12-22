@@ -11,6 +11,7 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 
 ## Sources
 
+- [[kubernetes-apiserver-architecture|apiserver Architecture]] — How Kubernetes registers APIs, processes requests and coordinates storage and watches
 - [[Event-Driven Architecture (EDA): A Complete Introduction]] — Confluent: comprehensive EDA guide covering patterns, tech stack, advantages (2026)
 - [[Peer-To-Peer Networks: Features, Pros, and Cons]] — Spiceworks: P2P network architecture, features, trade-offs, and applications (2023)
 - [[System Design: Top 15 Trade-Offs]] — AlgoMaster: catalog of 15 fundamental system design trade-offs with examples (2024)
@@ -185,6 +186,8 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[Hello Interview]] — Interview-preparation publisher of system design problem breakdowns
 - [[ZooKeeper]] — Distributed coordination service for configuration, watches, leader election, and coordination
 - [[Kubernetes]] — Container orchestration through API objects and controllers
+- [[kube-apiserver]] — Kubernetes control plane component that serves resource APIs and coordinates writes
+- [[etcd]] — Versioned key-value store behind Kubernetes resource writes and watch streams
 - [[Learn Harness Engineering]] — Lecture series on making coding agents reliable via harness design
 - [[Walking Labs]] — Publisher/host of the Learn Harness Engineering lecture series
 - [[Anthropic]] — AI company; source of the planner/generator/evaluator harness case study
@@ -224,6 +227,11 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [[resource-version|Resource Version]] — Distinguish an object revision from a collection checkpoint
 - [[optimistic-concurrency-control|Optimistic Concurrency Control]] — Prevent lost updates by checking a write precondition
 - [[server-side-apply|Server-Side Apply]] — Coordinate declarative changes through field ownership in Kubernetes
+- [[watch-cache|Watch Cache]] — Share storage watches and check cache freshness before serving consistent reads
+- [[admission-control|Admission Control]] — Mutate proposed Kubernetes objects and enforce policy before persistence
+- [[api-aggregation|API Aggregation]] — Expose an extension server through the Kubernetes API using APIService
+- [[custom-resource-definitions|CustomResourceDefinitions]] — Define new Kubernetes resource types with schemas, versions and standard storage
+- [[api-priority-and-fairness|API Priority and Fairness]] — Classify API traffic and allocate concurrency to protect critical requests during overload
 - [[Consensus]] — Agreement on common values across non-faulty nodes
 - [[Byzantine Failure]] — Arbitrary/malicious node behavior in distributed systems
 - [[Practical Byzantine Fault Tolerance]] — Consensus algorithm tolerating Byzantine faults
@@ -746,6 +754,8 @@ A persistent knowledge base for LLM inference systems and distributed databases.
 - [Quiz 1 · 18 December 2026](quizzes/2026-12-18-quiz-01.md) — circuit breakers, cache stampedes and idempotency
 
 ## Queries
+
+- [[kubernetes-api-server-architecture-explained|Kubernetes API Server Architecture Explained]] — Trace a scale request through routing, admission, storage, watch delivery and controller reconciliation.
 
 - [[kubernetes-api-concepts-explained|How does the Kubernetes API keep clients in sync and prevent conflicting writes?]] — Follow a payment service dashboard from snapshot pagination to watch recovery, reconciliation and safe updates
 
